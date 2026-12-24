@@ -81,7 +81,7 @@ Punctul de intrare pentru căutare: fiecare pagină, cu o descriere de un rând.
 - [[bratara-prieteniei|Brățara prieteniei]]: Prietenia prinde formă într-un obiect făcut cu mâna.
 - [[papadia|Păpădia]]: Activitatea de încheiere: numele florilor, uimirea și bucuria de a denumi lumea.
 
-## Concepte (29)
+## Concepte (33)
 
 - [[apartenenta-si-comunitate|Apartenență și comunitate]]: Apartenența locală, națională și europeană
 - [[ascultare-activa|Ascultare activă]]: Comportamentele care arată că asculți cu adevărat
@@ -89,6 +89,7 @@ Punctul de intrare pentru căutare: fiecare pagină, cu o descriere de un rând.
 - [[comunicare|Comunicare]]: Ce înseamnă să comunici și ce blochează comunicarea
 - [[comunicare-nonverbala|Comunicare nonverbală]]: Gesturi, mimică, postură și voce, punte între limbi
 - [[convietuire-pasnica|Conviețuire pașnică]]: Pacea ca practică de zi cu zi: jocuri, simboluri și reguli comune
+- [[copiii-afectati-de-razboi|Copiii afectați de război]]: Cum recunoaștem semnele de stres, ce spunem și când cerem ajutor
 - [[curaj|Curaj]]: Curajul de a vorbi, de a încerca și de a cere ajutor
 - [[diversitate|Diversitate]]: Diferențele dintre oameni și ce au ei în comun
 - [[drepturile-copilului|Drepturile copilului]]: Aceleași drepturi, indiferent de diferențe
@@ -104,13 +105,16 @@ Punctul de intrare pentru căutare: fiecare pagină, cu o descriere de un rând.
 - [[incluziunea-copiilor-refugiati|Incluziunea copiilor refugiați]]: Cum sprijină materialele primirea copiilor refugiați din Ucraina în grup
 - [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]]: Pași scurți înainte, în timpul și după activitate
 - [[prietenie|Prietenie]]: Prietenia ca valoare general-umană și punte între culturi
+- [[profesorul-ca-facilitator|Profesorul ca facilitator]]: Cum conduci o activitate în care copiii descoperă, vorbesc și decid
 - [[respect|Respect]]: Respectul explicat copiilor: ascultare, acceptare, spațiu personal
 - [[rezolvarea-conflictelor|Rezolvarea conflictelor]]: Cinci strategii în conflict și dialogul respectuos
+- [[scoala-familie-comunitate|Școală, familie, comunitate]]: Cum continuă învățarea interculturală după ce se termină activitatea
 - [[simbolistica-curcubeului|Simbolistica curcubeului]]: Mascota ghidului și culorile modulelor
 - [[solidaritate-si-altruism|Solidaritate și altruism]]: Definițiile solidarității, altruismului și comportamentului prosocial
 - [[stereotip-prejudecata-discriminare|Stereotip, prejudecată, discriminare]]: Cum trecem de la o etichetă la o nedreptate și cum oprim acest drum
 - [[stereotipuri|Stereotipuri și egalitate de gen]]: Idei preconcepute despre gen și etnii, puse la îndoială
 - [[traditii-si-etnii|Tradiții și etnii]]: Etniile din Republica Moldova și tradițiile puse în dialog
+- [[un-grup-mai-multe-limbi|Un grup, mai multe limbi]]: Cum lucrăm când copiii nu vorbesc aceeași limbă
 - [[valori|Valori]]: Valori materiale și spirituale, valoare și nonvaloare
 
 ## Tehnici (19)
@@ -135,7 +139,8 @@ Punctul de intrare pentru căutare: fiecare pagină, cu o descriere de un rând.
 - [[vas|Tehnica VAS (Văd / Aud / Simt)]]: Discuție structurată după un film
 - [[vizionare-ghidata|Vizionarea ghidată]]: Film sau desen animat, urmat de discuție
 
-## Resurse (2)
+## Resurse (3)
 
+- [[dictionar-pentru-copii|Dicționar pentru copii]]: 26 de cuvinte importante, explicate scurt, cu exemple
 - [[resurse-online|Resurse online]]: Toate linkurile din surse, cu activitatea în care se folosesc
 - [[secvente-dupa-varsta|Secvențe după vârstă]]: Secvențele din ghid, grupate după vârsta minimă recomandată

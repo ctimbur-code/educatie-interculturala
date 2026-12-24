@@ -89,7 +89,7 @@ Ghidul se adresează pedagogilor care lucrează cu copii și tineri refugiați d
 
 ## Concepte înrudite
 
-[[comunicare-nonverbala|Comunicare nonverbală]] · [[empatie|Empatie]] · [[bullying|Bullying]] · [[drepturile-copilului|Drepturile copilului]]
+[[copiii-afectati-de-razboi|Copiii afectați de război]] · [[un-grup-mai-multe-limbi|Un grup, mai multe limbi]] · [[comunicare-nonverbala|Comunicare nonverbală]] · [[empatie|Empatie]] · [[bullying|Bullying]] · [[drepturile-copilului|Drepturile copilului]]
 
 ## Surse
 

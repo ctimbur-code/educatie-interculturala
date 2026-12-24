@@ -56,3 +56,10 @@ Se adaugă doar la final. Format: `## [AAAA-LL-ZZ] operație | titlu`.
 - Surse consultate prin rezumat, nu integral: modelul de competențe al Consiliului Europei, cadrul UNESCO pentru educația artistică, Recomandarea CM/Rec(2019)1.
 - De urmărit: Legea nr. 326/2025 cu privire la activitatea de voluntariat a înlocuit Legea nr. 121/2010; textul nou nu a fost analizat.
 - Rămas de făcut: dicționarul pentru copii, pagina despre copiii afectați de război, „Un grup, mai multe limbi”, „Profesorul ca facilitator”.
+
+## [2026-12-24] teorie | Ultimele pagini din plan
+
+- Pagini noi: copiii-afectati-de-razboi, un-grup-mai-multe-limbi, profesorul-ca-facilitator, scoala-familie-comunitate și dictionar-pentru-copii (26 de cuvinte).
+- Surse consultate prin rezumat, nu integral: UNICEF Moldova, manualul „Compass”, fișa Consiliului Europei despre limbile de acasă, Platforma europeană pentru educația școlară.
+- Recomandat: psihologul proiectului citește pagina despre copiii afectați de război. Numerele 112 și 116 111 se verifică periodic.
+- Rămas de făcut, opțional: versiuni în ucraineană, verificate de un vorbitor nativ.
