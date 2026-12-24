@@ -42,7 +42,7 @@ Ce calități are un prieten adevărat și cum trece prietenia prin conflicte.
 
 **Egalitate și nediscriminare**
 
-- Desenul animat este în ucraineană. Este o șansă ca vorbitorii de ucraineană să cunoască mai bine decât ceilalți ceva. Oferă și un rezumat în română. Nu transforma un copil în traducător fără să îl întrebi.
+- Desenul animat este în ucraineană. Aici, vorbitorii de ucraineană sunt cei care înțeleg cel mai bine. Oferă și un rezumat în română. Nu transforma un copil în traducător fără să îl întrebi.
 - Formează echipele amestecat, prin tragere la sorți. Verifică să nu rămână vorbitorii aceleiași limbi mereu separat.
 - La calitățile unui prieten, evită banii, hainele și jucăriile.
 
