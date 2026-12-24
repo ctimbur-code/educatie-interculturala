@@ -1,0 +1,52 @@
+name: Publică site-ul pe GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      are-continut: ${{ steps.continut.outputs.exista }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # istoricul complet, pentru datele de creare și modificare
+      # Până când vaultul ajunge în content/, nu este nimic de construit.
+      - id: continut
+        run: |
+          if [ -f content/index.md ]; then
+            echo "exista=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::content/index.md lipsește, site-ul nu se construiește încă."
+          fi
+      - uses: quartz-community/action@v1
+        if: steps.continut.outputs.exista == 'true'
+        with:
+          quartz-version: 5.6.0
+          directory: content
+          upload-pages-artifact: ${{ github.event_name != 'pull_request' }}
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && needs.build.outputs.are-continut == 'true'
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,102 @@
+# Configurarea site-ului. Extinde setările implicite Quartz 5; aici stau doar diferențele.
+extends: default
+configuration:
+  pageTitle: Educație interculturală
+  pageTitleSuffix: " · Educație interculturală"
+  locale: ro-RO
+  baseUrl: nudoarmetudor.github.io/educatie-interculturala
+  analytics: null
+  # Doar fișierele la care trimite o pagină publicată ajung pe site.
+  publishAssets: referenced
+  slugs:
+    stripDiacritics: true
+  ignorePatterns:
+    - intern # jurnal, observații și surse brute: rămân în depozit, nu pe site
+    - private
+    - templates
+    - .obsidian
+  theme:
+    # Fonturile se descarcă la construire și se servesc de pe site, fără cereri către Google.
+    cdnCaching: false
+    typography:
+      header: Open Sans
+      body: Open Sans
+      code: IBM Plex Mono
+    colors:
+      lightMode:
+        light: "#ffffff"
+        lightgray: "#e5e5e5"
+        gray: "#6b6b6b"
+        darkgray: "#222222"
+        dark: "#191919"
+        secondary: "#1e6640" # verdele PRO DIDACTICA
+        tertiary: "#26804f"
+        highlight: rgba(30, 102, 64, 0.08)
+        textHighlight: "#f1682033"
+      darkMode:
+        light: "#16211b"
+        lightgray: "#2c3b33"
+        gray: "#93a39a"
+        darkgray: "#d9e2dd"
+        dark: "#f2f6f4"
+        secondary: "#7fd1a5"
+        tertiary: "#a5e3c2"
+        highlight: rgba(127, 209, 165, 0.12)
+        textHighlight: "#f1682066"
+plugins:
+  - source: "@quartz-community/page-title"
+    layout:
+      position: header
+      priority: 10
+  - source: "@quartz-community/search"
+    layout:
+      position: header
+      priority: 20
+      group: bara
+      groupOptions:
+        grow: true
+  - source: "@quartz-community/darkmode"
+    layout:
+      position: header
+      priority: 30
+      group: bara
+  - source: "@quartz-community/reader-mode"
+    enabled: false
+  - source: "@quartz-community/cname"
+    enabled: false
+  - source: "@quartz-community/spacer"
+    enabled: false
+  - source: "@quartz-community/latex" # nu folosim formule
+    enabled: false
+  - source: "@quartz-community/breadcrumbs"
+    options:
+      rootName: Acasă
+  - source: "@quartz-community/explorer"
+    options:
+      title: Materiale
+  - source: "@quartz-community/tag-list"
+    enabled: true
+  - source: "@quartz-community/note-properties"
+    options:
+      hidePropertiesView: true
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: null
+        Discord Community: null
+        PRO DIDACTICA: https://prodidactica.md
+        Codul sursă: https://github.com/nudoarmetudor/educatie-interculturala
+      # Căile imaginilor includ numele repozitoriului, fiindcă site-ul stă într-un subfolder.
+      message: >-
+        <span class="parteneri">
+        <a href="https://www.swiss-solidarity.org"><img src="/educatie-interculturala/static/parteneri/swiss-solidarity.png" alt="Swiss Solidarity" width="240" height="100"></a>
+        <a href="https://prodidactica.md"><img src="/educatie-interculturala/static/parteneri/pro-didactica.png" alt="Centrul Educațional PRO DIDACTICA" width="248" height="90"></a>
+        <a href="https://www.pestalozzi.ch"><img src="/educatie-interculturala/static/parteneri/pestalozzi.png" alt="Fundația pentru Copii Pestalozzi" width="237" height="88"></a>
+        </span>
+        <span class="mentiune">Materiale elaborate în cadrul proiectelor implementate de Centrul Educațional PRO DIDACTICA, cu sprijinul financiar al Swiss Solidarity și al Fundației pentru Copii „Pestalozzi” (Elveția).</span>
+layout:
+  groups:
+    bara:
+      priority: 20
+      direction: row
+      gap: 0.75rem
