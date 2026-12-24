@@ -14,12 +14,21 @@ varsta_minima: 5
 pagini: "92–94"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p093-128-cati-ani-ai.webp"
+  - "p093-129-cati-ani-ai.webp"
+  - "p093-130-cati-ani-ai.webp"
+  - "p093-131-cati-ani-ai.webp"
+  - "p094-132-cati-ani-ai.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-6-unicitatea-si-diversitatea|Unicitatea și diversitatea]]
 > - **Durată:** 2 ore · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 92–94
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/cati-ani-ai.zip)
+Conține ghidul profesorului, fișele de tipărit, ilustrațiile de proiectat și paginile originale din ghid.
 
 Vârstele diferite ca sursă de asemănări, diferențe și sprijin reciproc.
 

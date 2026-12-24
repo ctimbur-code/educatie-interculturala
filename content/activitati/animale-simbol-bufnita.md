@@ -13,12 +13,17 @@ varsta_minima: 5
 pagini: "110–112"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p112-171-animale-simbol-bufnita.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-7-fantezia-si-imaginatia|Fantezia și imaginația]]
 > - **Durată:** 2 ore · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 110–112
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/animale-simbol-bufnita.zip)
+Conține ghidul profesorului, fișele de tipărit, ilustrațiile de proiectat și paginile originale din ghid.
 
 Un animal prezent în simbolistica multor popoare.
 

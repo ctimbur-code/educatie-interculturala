@@ -21,6 +21,9 @@ actualizat: "2026-12-24"
 > - **Modul:** [[modul-3-frumusetea-din-inima|Frumusețea din inimă (credințe și valori)]]
 > - **Durată:** 1 oră · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 64–65
 
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/curajul.zip)
+Conține ghidul profesorului, ilustrațiile de proiectat și paginile originale din ghid.
+
 Curajul de a vorbi, de a cere și de a-ți recunoaște frica.
 
 ## Competențe vizate

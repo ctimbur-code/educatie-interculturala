@@ -20,6 +20,9 @@ actualizat: "2026-12-24"
 > - **Modul:** [[modul-3-frumusetea-din-inima|Frumusețea din inimă (credințe și valori)]]
 > - **Durată:** 1 oră · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 56–57
 
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/sinceritatea.zip)
+Conține ghidul profesorului, ilustrațiile de proiectat și paginile originale din ghid.
+
 Adevăr, minciună și încredere, cu ajutorul lui Pinocchio și al proverbelor.
 
 ## Competențe vizate

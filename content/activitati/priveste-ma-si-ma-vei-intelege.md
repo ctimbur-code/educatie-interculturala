@@ -15,12 +15,17 @@ varsta_minima: 5
 pagini: "76–77"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p078-111-priveste-ma-si-ma-vei-intelege.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-4-comunicarea-interculturala|Comunicarea interculturală și relaționarea pașnică]]
 > - **Durată:** 2 ore · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 76–77
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/priveste-ma-si-ma-vei-intelege.zip)
+Conține ghidul profesorului, fișele de tipărit, ilustrațiile de proiectat și paginile originale din ghid.
 
 Cum se simte un copil nou, care vorbește cu dificultate, atunci când colegii nu îl ascultă.
 

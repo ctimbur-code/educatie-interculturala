@@ -56,6 +56,17 @@ def main() -> int:
             if imagine and not descriere:
                 probleme.append(f"{rel}: imagine fără descriere „{cale}”")
 
+    for p in (CONTENT / "activitati").glob("*.md"):
+        if p.stem == "index":
+            continue
+        text = p.read_text(encoding="utf-8")
+        if f"/static/pachete/{p.stem}.zip)" not in text:
+            probleme.append(f"activitati/{p.name}: lipsește butonul pachetului descărcabil")
+        fise = re.search(r"^fise:\n((?:  - .*\n)+)", text, re.M)
+        for fisa in re.findall(r'- "?([^"\n]+)', fise.group(1)) if fise else []:
+            if f"../imagini/{fisa})" not in text:
+                probleme.append(f"activitati/{p.name}: fișa „{fisa}” nu apare în pagină")
+
     catalog = trimiteri.get("catalog", set())
     for nume in dupa_nume:
         if este_intern[nume] or nume in FARA_CATALOG:

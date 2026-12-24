@@ -15,12 +15,17 @@ varsta_minima: 5
 pagini: "44–48"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p047-064-identitate-si-etnie.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-2-locurile-dragi-inimii|Locurile dragi inimii]]
 > - **Durată:** 2 ore · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 44–48
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/identitate-si-etnie.zip)
+Conține ghidul profesorului, fișele de tipărit și paginile originale din ghid.
 
 Activitatea-cheie despre identitatea multiplă și despre etniile din Republica Moldova.
 

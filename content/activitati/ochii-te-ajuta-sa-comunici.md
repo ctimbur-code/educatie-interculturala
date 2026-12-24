@@ -14,12 +14,17 @@ varsta_minima: 5
 pagini: "78–79"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p080-115-ochii-te-ajuta-sa-comunici.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-4-comunicarea-interculturala|Comunicarea interculturală și relaționarea pașnică]]
 > - **Durată:** 2 ore · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 78–79
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/ochii-te-ajuta-sa-comunici.zip)
+Conține ghidul profesorului, fișele de tipărit, ilustrațiile de proiectat și paginile originale din ghid.
 
 Rolul privirii și al corpului în comunicare, inclusiv limbajul semnelor și sistemul Braille.
 

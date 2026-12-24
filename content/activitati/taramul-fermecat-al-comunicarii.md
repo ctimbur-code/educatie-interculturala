@@ -14,12 +14,17 @@ varsta_minima: 6
 pagini: "69–70"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p070-101-taramul-fermecat-al-comunicarii.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-4-comunicarea-interculturala|Comunicarea interculturală și relaționarea pașnică]]
 > - **Durată:** 1 oră · **Vârstă:** de la 6 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 69–70
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/taramul-fermecat-al-comunicarii.zip)
+Conține ghidul profesorului, fișele de tipărit, ilustrațiile de proiectat și paginile originale din ghid.
 
 O poveste despre vorbit și ascultat deschide modulul dedicat comunicării.
 

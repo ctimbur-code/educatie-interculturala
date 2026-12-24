@@ -21,6 +21,9 @@ actualizat: "2026-12-24"
 > - **Modul:** [[modul-5-primim-si-daruim|Lecțiile din jurul nostru: primim și dăruim]]
 > - **Durată:** 2 ore · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 81–83
 
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/invata-sa-faci-bine.zip)
+Conține ghidul profesorului și paginile originale din ghid.
+
 Hărțuirea între copii: cum o recunoști, cui spui și cum ajuți.
 
 ## Competențe vizate
