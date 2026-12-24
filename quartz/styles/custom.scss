@@ -247,6 +247,27 @@ pre,
   border-radius: 0;
 }
 
+// ---------- Listele din foldere: doar titlurile, fără dată și etichete ----------
+
+ul.section-ul {
+  padding-left: 0;
+
+  .section-li {
+    margin-bottom: 0;
+    border-bottom: 1px solid var(--lightgray);
+  }
+
+  .section-li > .section {
+    display: block;
+    padding: 0.55rem 0;
+
+    .meta,
+    .tags {
+      display: none;
+    }
+  }
+}
+
 // ---------- Subsol: partenerii pe alb, apoi banda verde ----------
 
 .page > #quartz-body footer {
@@ -413,6 +434,20 @@ pre,
 
     .lucide-menu {
       stroke: var(--secondary);
+    }
+  }
+
+  article .table-container > table {
+    width: 100%;
+    margin: 1rem 0;
+    padding: 0;
+    font-size: 0.85rem;
+
+    th,
+    td {
+      min-width: 0;
+      padding: 0.45rem 0.4rem;
+      line-height: 1.5;
     }
   }
 
