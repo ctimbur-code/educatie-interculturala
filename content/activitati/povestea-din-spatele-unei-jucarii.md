@@ -265,6 +265,14 @@ Fiecare spune, prin păpușa sa, ce a fost interesant, ce a fost util, ce i-a pl
 > - Nu mi-a plăcut...
 > - M-am simțit...
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce poveste ți-a rămas în minte? Ce au avut în comun poveștile noastre?
+- **Înțelegem:** De ce poate fi un obiect simplu foarte important pentru cineva?
+- **Aplicăm:** Cum poți avea grijă de lucrurile și de poveștile colegilor?
+
 ## Legături
 
 **Concepte:** [[identitate|Identitate]] · [[traditii-si-etnii|Tradiții și etnii]] · [[familie-si-generatii|Familie și generații]] · [[exprimare-artistica|Exprimare artistică]]

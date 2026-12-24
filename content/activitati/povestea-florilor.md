@@ -152,6 +152,14 @@ Fiecare stă lângă o petală desenată pe asfalt și sare în mijlocul ei cân
 >
 > Exemplu. Astăzi m-am simțit: acceptat, afectuos, ambițios, amuzant, bucuros, calm, curajos, determinat, energic, entuziasmat, fericit, în siguranță, liniștit, motivat, protejat, trist, furios, sensibil etc.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce te-a ajutat să ai încredere în pereche? Ce ați schimbat după prima încercare?
+- **Înțelegem:** De ce avem nevoie de acordul celuilalt într-un joc în doi?
+- **Aplicăm:** Cum poți arăta cuiva că se poate baza pe tine?
+
 ## Legături
 
 **Concepte:** [[exprimare-artistica|Exprimare artistică]] · [[prietenie|Prietenie]]

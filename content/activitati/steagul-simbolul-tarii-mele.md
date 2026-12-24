@@ -180,6 +180,14 @@ Fiecare primește steagul și completează un enunț despre cum s-a simțit, ce 
 > - Am învățat nou din această activitate...
 > - Pot folosi ceea ce am învățat în viața de zi cu zi...
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Cum ați ales simbolurile pentru steagul grupului? S-a regăsit fiecare în el?
+- **Înțelegem:** De ce poate un simbol să însemne lucruri diferite pentru oameni diferiți?
+- **Aplicăm:** Unde punem steagul grupului și ce ne va aminti el?
+
 ## Legături
 
 **Concepte:** [[apartenenta-si-comunitate|Apartenență și comunitate]] · [[traditii-si-etnii|Tradiții și etnii]] · [[identitate|Identitate]]

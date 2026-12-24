@@ -152,6 +152,14 @@ Din imagini și texte decupate din presă, copiii compun o bandă desenată și 
 >
 > Pe o coală de hârtie lungă, desenați conturul mâinii drepte la fete și a mâinii stângi la băieți. Scrieți/desenați/colorați în interior cum v-ați simțit la activitate (impresionat, curios, curajos, indignat etc.). Expuneți afișul în sală. Discutați împreună în baza celor reflectate de participanți.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce l-ar fi ajutat pe Mihai să vorbească? Ce fel de curaj ai văzut în desene?
+- **Înțelegem:** De ce este un act de curaj să ceri ajutor?
+- **Aplicăm:** Cui îi poți cere ajutor când ți-e teamă?
+
 ## Legături
 
 **Concepte:** [[curaj|Curaj]] · [[emotii|Emoții]] · [[rezolvarea-conflictelor|Rezolvarea conflictelor]]

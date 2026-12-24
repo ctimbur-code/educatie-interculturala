@@ -177,6 +177,14 @@ Copiii aleg o emoție din imagine.
 >
 > Alege o emoție pentru activitatea de astăzi .
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce a fost greu cu ochii închiși? Ce soluții ați găsit?
+- **Înțelegem:** În câte feluri pot comunica oamenii?
+- **Aplicăm:** Cum putem schimba un joc pentru un copil care nu vede sau nu aude?
+
 ## Legături
 
 **Concepte:** [[comunicare-nonverbala|Comunicare nonverbală]] · [[ascultare-activa|Ascultare activă]] · [[diversitate|Diversitate]]

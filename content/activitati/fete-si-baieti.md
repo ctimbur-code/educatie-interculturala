@@ -203,6 +203,14 @@ Copiii își descriu starea cu ajutorul unui cub ilustrat.
 >
 > Instrucțiuni Se va crea un cub (figura de mai jos). Participanții vor descrie starea emoțională, din cadrul activității, în baza figurii de mai jos.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** La ce enunț nu ați fost de acord? Ce argument te-a făcut să te gândești din nou?
+- **Înțelegem:** De unde vin ideile că unele lucruri sunt „doar pentru fete” sau „doar pentru băieți”?
+- **Aplicăm:** Ce activitate nouă ai vrea să încerci?
+
 ## Legături
 
 **Concepte:** [[stereotipuri|Stereotipuri și egalitate de gen]] · [[respect|Respect]] · [[diversitate|Diversitate]] · [[emotii|Emoții]]

@@ -194,6 +194,14 @@ La „Prrr!” copiii se mișcă și spun cum se simt; la „Pukutu!” rămân 
 >
 > Se va organiza în baza jocului „Prrr” și „Pukutu”. Se propune participanților să-și imagineze două păsări. Pe una o cheamă „Prrr”, iar pe alta „Pukutu”. Dacă spui „Prrr!”, toți trebuie să se ridice în vârful degetelor, să se miște prin sală, să-și miște coatele în părți, de parcă ar fi păsări care vor să-și întindă aripile și să-și exprime emoțiile cu voce tare „Astăzi mă simt... (fericit, bucuros, minunat, impresionat, relaxat etc.)”. Dacă spuneți „Pukutu!”, toți stau pe loc și încearcă să nu miște nici o pană.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce parte din lucru a fost mai grea? Cine te-a ajutat?
+- **Înțelegem:** Prin ce fapte mici se vede că îți pasă?
+- **Aplicăm:** De cine sau de ce vei avea grijă săptămâna aceasta?
+
 ## Legături
 
 **Concepte:** [[empatie|Empatie]] · [[solidaritate-si-altruism|Solidaritate și altruism]] · [[exprimare-artistica|Exprimare artistică]]

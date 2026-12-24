@@ -158,6 +158,14 @@ Fiecare alege și colorează fluturașul potrivit emoției sale.
 >
 > Alege și colorează fluturașul care zboară din floare în floare (păpădie) în funcție de emoția ta.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce nume al florii ți-a plăcut și în ce limbă? Ce a văzut Anicuța în grădină?
+- **Înțelegem:** De ce poate avea același lucru mai multe nume frumoase?
+- **Aplicăm:** Ce iei cu tine din întâlnirile noastre și ce le lași colegilor?
+
 ## Legături
 
 **Concepte:** [[exprimare-artistica|Exprimare artistică]] · [[emotii|Emoții]]

@@ -133,6 +133,14 @@ Pedagogul citește însușiri (prietenos, grijuliu, curios etc.), iar copiii bat
 >
 > Se prezintă un ciorchine asemănător. Pedagogul citește câte un cuvânt. Dacă participanții se identifică cu acel cuvânt, bat din palme de trei ori.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce ai observat la trandafir și la stejar? Cum a fost să bați din palme pentru calitățile tale?
+- **Înțelegem:** Cum te poți bucura de ce știi fără să îl micșorezi pe altul?
+- **Aplicăm:** Ce calitate a unui coleg vei lăuda mâine?
+
 ## Legături
 
 **Concepte:** [[valori|Valori]] · [[respect|Respect]]

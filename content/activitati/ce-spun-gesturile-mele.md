@@ -306,6 +306,14 @@ Copiii aleg figura care le exprimă starea.
 >
 > Alege figura care transmite cel mai bine emoția ta în cadrul activității de astăzi.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce gest a fost ușor de ghicit? Care a fost înțeles greșit?
+- **Înțelegem:** De ce poate același gest să însemne altceva în altă parte?
+- **Aplicăm:** Ce faci când nu ești sigur ce vrea să spună un gest?
+
 ## Legături
 
 **Concepte:** [[comunicare-nonverbala|Comunicare nonverbală]] · [[ascultare-activa|Ascultare activă]] · [[emotii|Emoții]]

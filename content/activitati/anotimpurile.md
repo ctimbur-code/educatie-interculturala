@@ -191,6 +191,14 @@ Copiii continuă enunțuri despre ce a fost ușor, dificil, interesant sau valor
 > - Mi s-a părut interesant...
 > - Lucrul cel mai valoros pe care l-am învățat este...
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce ați descoperit despre zilele de naștere din grup? Cum a fost să dirijezi?
+- **Înțelegem:** Prin ce seamănă și prin ce diferă felurile în care ne bucurăm de un anotimp?
+- **Aplicăm:** Cum putem face o zi specială pentru fiecare copil, și pentru cel care nu își sărbătorește ziua?
+
 ## Legături
 
 **Concepte:** [[exprimare-artistica|Exprimare artistică]] · [[diversitate|Diversitate]]

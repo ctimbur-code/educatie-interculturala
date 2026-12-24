@@ -361,6 +361,14 @@ Copiii notează sau desenează sentimentele zilei în două coloane, apoi grupul
 >
 > Împărțiți o coală mare de hârtie în două coloane cu titlurile „Vești plăcute” și „Vești neplăcute”. Propuneți fiecărui participant să ia un marker și să se apropie de foaie pentru a înscrie sentimentele trăite pe parcursul zilei (sesiunii) în coloana respectivă. Rugați pe cineva să citească lista creată și discutați observațiile generale care sunt. Puteți folosi fișe de 2 culori în loc de coala de hârtie. N.B.Preșcolarii, sub ghidajul pedagogului, pot desena răspunul în fiecare felie.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce ai descoperit despre numele sau familia unui coleg? Ce ți-a plăcut să povestești?
+- **Înțelegem:** Ce au în comun familiile, chiar dacă sunt diferite?
+- **Aplicăm:** Cui vrei să îi mulțumești și cum o vei face?
+
 ## Legături
 
 **Concepte:** [[familie-si-generatii|Familie și generații]] · [[identitate|Identitate]] · [[traditii-si-etnii|Tradiții și etnii]]

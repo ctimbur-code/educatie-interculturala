@@ -236,6 +236,14 @@ Fiecare marchează pe un termometru cu cinci culori cum s-a simțit, de la verde
 >
 > Se solicită participanților să completeze termometrul emoțiilor în funcție de cum s-au simțit în cadrul activității. Unde: verde (1) - foarte bine; albastru (2) bine; galben (3) - binișor; oranj (4) nu prea bine; roșu (5) - mă simt rău („am febră”)
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce obicei ți s-a părut nou? Ce seamănă cu ceva din familia ta?
+- **Înțelegem:** De ce sărbătoresc oamenii în feluri diferite?
+- **Aplicăm:** Cum putem face ca la o sărbătoare a grupului să se simtă bine fiecare?
+
 ## Legături
 
 **Concepte:** [[familie-si-generatii|Familie și generații]] · [[traditii-si-etnii|Tradiții și etnii]] · [[identitate|Identitate]]

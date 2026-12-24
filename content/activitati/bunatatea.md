@@ -272,6 +272,14 @@ Fiecare ia o piersică și completează enunțul de pe bilețel.
 > - Mi s-a părut părut interesant ...
 > - Lucrul cel mai valoros pe care l-am învățat este ...
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce faptă bună din poveste ți-a plăcut? Ce ai fi făcut tu cu piersica?
+- **Înțelegem:** Cum ajutăm pe cineva fără să îl facem să se simtă mai mic?
+- **Aplicăm:** Ce faptă bună poți face mâine, fără să te laude nimeni?
+
 ## Legături
 
 **Concepte:** [[solidaritate-si-altruism|Solidaritate și altruism]] · [[valori|Valori]] · [[empatie|Empatie]]

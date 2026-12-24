@@ -299,6 +299,14 @@ Pe razele unui soare desenat, copiii notează impresii, emoții sau simboluri.
 >
 > Reflecție: participanții sunt invitați să noteze impresiile despre activitate pe fiecare rază a Soarelui. Această tehnică poate fi racordată la un conținut rezumativ al activității cu participarea activă a educabililor. Pe razele Soarelui participanții notează impresiile, emoțiile, simboluri, imagini etc.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Cum a fost să auzi o calitate despre tine? Cine a vorbit mai puțin azi?
+- **Înțelegem:** Ce se întâmplă cu un grup când cineva este lăsat pe dinafară?
+- **Aplicăm:** Ce regulă de joc schimbăm mâine ca să poată participa toți?
+
 ## Legături
 
 **Concepte:** [[respect|Respect]] · [[diversitate|Diversitate]] · [[prietenie|Prietenie]] · [[incluziunea-copiilor-refugiati|Incluziunea copiilor refugiați]]

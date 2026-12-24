@@ -135,6 +135,14 @@ Fiecare își exprimă starea pornind de la un desen.
 >
 > Se solicită educabililor să spună cum s-au simțit în cadrul activității, în baza desenului.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Cine a ajutat în poveste și cum? Ce ajutor ți s-a părut cel mai potrivit?
+- **Înțelegem:** De ce este bine să întrebăm omul de ce are nevoie?
+- **Aplicăm:** Ce putem face împreună pentru cineva din comunitate?
+
 ## Legături
 
 **Concepte:** [[solidaritate-si-altruism|Solidaritate și altruism]] · [[empatie|Empatie]] · [[apartenenta-si-comunitate|Apartenență și comunitate]]

@@ -85,7 +85,7 @@ Limbă, religie, practici sociale și de relaționare, vestimentație, alimenta�
 
 ## Concepte înrudite
 
-[[convietuire-pasnica|Conviețuire pașnică]] · [[diversitate|Diversitate]] · [[incluziunea-copiilor-refugiati|Incluziunea copiilor refugiați]] · [[traditii-si-etnii|Tradiții și etnii]]
+[[educatia-nonformala|Educația nonformală]] · [[convietuire-pasnica|Conviețuire pașnică]] · [[diversitate|Diversitate]] · [[incluziunea-copiilor-refugiati|Incluziunea copiilor refugiați]] · [[traditii-si-etnii|Tradiții și etnii]]
 
 ## Surse
 

@@ -147,6 +147,14 @@ Copiii își desenează starea.
 >
 > Participanții vor desena starea emoțională în raport cu activitatea desfășurată (figura de mai jos).
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce cuvinte te-au ajutat la cursă? Ce ai simțit când broscuța nu a sărit?
+- **Înțelegem:** Ce putere au cuvintele spuse celor care încearcă?
+- **Aplicăm:** Ce îi vei spune unui coleg care vrea să renunțe?
+
 ## Legături
 
 **Concepte:** [[exprimare-artistica|Exprimare artistică]] · [[curaj|Curaj]]

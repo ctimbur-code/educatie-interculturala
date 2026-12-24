@@ -135,6 +135,14 @@ Fiecare adaugă o emoție sau un cuvânt și repetă tot lanțul de până atunc
 >
 > Participanții stau în cerc. Cineva începe, spunând: „A venit un tren plin de...” și specifică cu ce este încărcat trenul, de exemplu (bucurie, tristețe, prietenie, fericire, furie etc). Următorul adaugă un cuvânt la listă și repetă toate cuvintele precedente.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce a fost greu la lucrat și cine te-a ajutat? Ce culori ai ales?
+- **Înțelegem:** De ce poate valora mult un dar mic?
+- **Aplicăm:** Cum avem grijă ca nimeni să nu rămână fără brățară?
+
 ## Legături
 
 **Concepte:** [[prietenie|Prietenie]] · [[exprimare-artistica|Exprimare artistică]]

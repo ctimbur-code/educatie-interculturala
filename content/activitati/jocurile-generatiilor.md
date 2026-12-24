@@ -382,6 +382,14 @@ Pe o foaie A3 se desenează o oglindă împărțită în șase „felii” compl
 >
 > Preșcolarii, sub ghidajul pedagogului, pot desena răspunul în fiecare felie.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce te-a ajutat să înțelegi un joc nou? Când a fost greu să respecți regulile?
+- **Înțelegem:** Ce face ca un joc să fie corect pentru toți?
+- **Aplicăm:** Ce joc vei învăța pe cineva și cum îi vei arăta regulile fără cuvinte?
+
 ## Legături
 
 **Concepte:** [[familie-si-generatii|Familie și generații]] · [[convietuire-pasnica|Conviețuire pașnică]] · [[prietenie|Prietenie]] · [[traditii-si-etnii|Tradiții și etnii]]

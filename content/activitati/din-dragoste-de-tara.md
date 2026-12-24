@@ -226,6 +226,14 @@ Cel strigat prinde mingea, numește o emoție trăită la activitate și cheamă
 >
 > Jocul de debrifare va decurge rapid. Participanții stau, formând un cerc. Un voluntar care stă în centru aruncă mingea în sus, spunând un prenume, apoi intră repede în cerc. Persoana numită va prinde mingea, înainte ca aceasta să cadă jos, va spune cu glas tare o emoție pe care a trăit-o la activitate și va numi un alt coleg. Procedura se repetă. Jocul continuă până când toți au prins mingea cel puțin o dată.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce regulă a țării voastre imaginare a fost greu de stabilit? Cum ați hotărât?
+- **Înțelegem:** Cum poți să îți iubești țara și să respecți țara altcuiva?
+- **Aplicăm:** Ce lucru mic poți face pentru comunitatea în care trăiești acum?
+
 ## Legături
 
 **Concepte:** [[apartenenta-si-comunitate|Apartenență și comunitate]] · [[diversitate|Diversitate]] · [[convietuire-pasnica|Conviețuire pașnică]]

@@ -438,6 +438,14 @@ Copiii desenează un ciorchine de strugure ale cărui boabe, colorate în culori
 >
 > Spune cum te simți astăzi desenând un ciorchine de strugure, bobițele căruia să fie în culorile curcubeului și să reprezinte ce ai simțit în diferite momente ale zilei de astăzi. Fețișoarele din imagine îți pot fi de folos. Arată desenul colegilor tăi, părinților și vorbeștele despre emoțiile tale, despre activitatea ta la centru.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce ai aflat nou despre un coleg? Cum a fost să asculți culorile în mai multe limbi?
+- **Înțelegem:** De ce are nevoie curcubeul de toate culorile, iar grupul de fiecare copil?
+- **Aplicăm:** Cu ce coleg vrei să vorbești mâine și ce îl vei întreba?
+
 ## Legături
 
 **Concepte:** [[identitate|Identitate]] · [[simbolistica-curcubeului|Simbolistica curcubeului]] · [[convietuire-pasnica|Conviețuire pașnică]] · [[emotii|Emoții]]

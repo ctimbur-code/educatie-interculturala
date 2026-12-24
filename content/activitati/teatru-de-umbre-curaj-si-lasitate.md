@@ -134,6 +134,14 @@ Fiecare alege un personaj și își descrie prin el emoțiile, continuând enun�
 > - Am rămas impresionat de...
 > - Mi-aș dori să...
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce a simțit personajul tău? Ce l-a ajutat?
+- **Înțelegem:** De ce nu este corect să numim un copil „laș”?
+- **Aplicăm:** Ce îi poți spune unui coleg căruia îi este frică?
+
 ## Legături
 
 **Concepte:** [[curaj|Curaj]] · [[exprimare-artistica|Exprimare artistică]] · [[valori|Valori]]

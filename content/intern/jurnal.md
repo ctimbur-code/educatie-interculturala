@@ -36,3 +36,9 @@ Se adaugă doar la final. Format: `## [AAAA-LL-ZZ] operație | titlu`.
 - Cele șapte activități din modulul 1 au secțiunile „Pentru profesor” și „Pe înțelesul copiilor”, incluse și în pachete.
 - De urmărit: Legea nr. 121/2012 are în 2026 un proiect de modificare; definiția bullyingului este citată din versiunea Codului educației din septembrie 2023.
 - Rămas de făcut: modulele 2–7, scenariile, celelalte 14 concepte, dicționarul pentru copii.
+
+## [2026-12-24] teorie | Educația nonformală
+
+- Cerut de Cristina: educația nonformală ca instrument de implementare a educației interculturale.
+- Pagină nouă: educatia-nonformala. Secțiune nouă, „Din joc în învățare”, în toate cele 48 de activități și în pachete.
+- Rămas de făcut: profesorul ca facilitator, legătura cu școala și comunitatea, scenariile.

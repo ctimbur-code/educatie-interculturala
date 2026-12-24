@@ -111,6 +111,14 @@ Pedagogul citește comportamente de lucru (interes, cooperare, cererea de ajutor
 > - Am fost creativ
 > - Am cooperat cu ceilalți în activitățile de grup
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce ai aflat și nu știai? Pe cine ați întrebat?
+- **Înțelegem:** Ale cui povești se spun despre acest loc și ale cui lipsesc?
+- **Aplicăm:** Cui îi vei arăta locul acesta și ce îi vei povesti?
+
 ## Legături
 
 **Concepte:** [[apartenenta-si-comunitate|Apartenență și comunitate]] · [[traditii-si-etnii|Tradiții și etnii]]

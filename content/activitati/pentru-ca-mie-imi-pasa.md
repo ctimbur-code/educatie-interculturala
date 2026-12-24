@@ -134,6 +134,14 @@ Dintr-o imagine cu valori și opusele lor (altruism, cinste, zgârcenie, răutat
 >
 > Pedagogul: Selectează casetele care conțin valorile morale de care te conduci în viață. Evidențiază aceste valori morale prin exemple concrete.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce mesaj te-a încurajat? Ce te-a făcut să alegi mesajul tău?
+- **Înțelegem:** De ce are fiecare om ceva de oferit?
+- **Aplicăm:** Cui îi dăruiești pandantivul și de ce?
+
 ## Legături
 
 **Concepte:** [[solidaritate-si-altruism|Solidaritate și altruism]] · [[empatie|Empatie]] · [[valori|Valori]]

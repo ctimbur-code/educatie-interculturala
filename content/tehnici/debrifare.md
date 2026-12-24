@@ -11,6 +11,8 @@ actualizat: "2026-12-24"
 
 Aproape fiecare secvență din ghid se încheie cu analizarea, interpretarea și aprecierea activității. Debrifarea poate folosi întrebări, un obiect care circulă (microfon, minge, pălărie) sau o expoziție. Fără ea, jocul rămâne doar joc.
 
+Întrebări gata scrise sunt în secțiunea „Din joc în învățare” a fiecărei activități. Modelul în patru pași este explicat la [[educatia-nonformala|Educația nonformală]].
+
 ## Unde apare
 
 În toate activitățile din ghid și, sub formă de întrebări de reflecție, în ambele scenarii.

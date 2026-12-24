@@ -130,6 +130,14 @@ Evaluare cu jocul Wordwall „Roata emoțiilor”.
 >
 > Link: https://wordwall.net/ro/resource/7197219/roata-emo%C8%9Biilor
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Cine din poveste ar fi putut ajuta mai devreme? Ce a făcut bine elevul mai mare?
+- **Înțelegem:** Prin ce se deosebește bullyingul de o ceartă?
+- **Aplicăm:** Cărui adult îi spui dacă vezi că un copil este rănit mereu?
+
 ## Legături
 
 **Concepte:** [[bullying|Bullying (hărțuire între copii)]] · [[empatie|Empatie]] · [[solidaritate-si-altruism|Solidaritate și altruism]]
