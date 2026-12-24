@@ -134,6 +134,18 @@ body {
   }
 }
 
+// Coloanele laterale sunt fixe la derulare, iar subsolul trece peste ele la capătul paginii.
+// Căutarea și graful deschis pe tot ecranul trebuie să rămână deasupra subsolului.
+.page > #quartz-body footer {
+  position: relative;
+  z-index: 2;
+}
+
+.page-header > header:has(.search-container.active),
+.page > #quartz-body .sidebar.right:has(.global-graph-outer.active) {
+  z-index: 4 !important; // componenta grafului pune z-index: 1 direct pe coloană
+}
+
 // ---------- Text ----------
 
 article,
@@ -202,6 +214,31 @@ article a:not([role="anchor"]):hover {
   opacity: 1;
 }
 
+// ---------- Imagini: cele consecutive din același paragraf stau alăturat ----------
+
+article img {
+  max-width: 100%;
+  height: auto;
+}
+
+article p:has(> .image-embed ~ .image-embed) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1rem;
+
+  > br {
+    display: none;
+  }
+
+  img {
+    display: block;
+    margin: 0;
+    max-width: min(100%, 15rem);
+    max-height: 15rem;
+  }
+}
+
 // ---------- Tabele, citate, casete ----------
 
 article table {
@@ -233,7 +270,8 @@ article table {
 .callout[data-callout="note"],
 .callout[data-callout="abstract"],
 .callout[data-callout="tip"],
-.callout[data-callout="todo"] {
+.callout[data-callout="todo"],
+.callout[data-callout="quote"] {
   --color: var(--secondary);
   --border: var(--secondary);
   --bg: var(--highlight);
@@ -409,10 +447,6 @@ ul.section-ul {
     padding: 0;
   }
 
-  .page-header > header:has(.search-container.active) {
-    z-index: 4;
-  }
-
   .page > #quartz-body.lock-scroll > :not(.sidebar.left:has(.explorer)) {
     transform: none;
   }
@@ -449,6 +483,10 @@ ul.section-ul {
       padding: 0.45rem 0.4rem;
       line-height: 1.5;
     }
+  }
+
+  article p:has(> .image-embed ~ .image-embed) img {
+    max-width: 9.5rem;
   }
 
   h1.article-title {
