@@ -21,7 +21,7 @@ Ghidul nu trimite la un text de referință, precum Convenția ONU cu privire la
 
 ## Concepte înrudite
 
-[[diversitate|Diversitate]] · [[bullying|Bullying]] · [[incluziunea-copiilor-refugiati|Incluziunea copiilor refugiați]]
+[[egalitate-si-nediscriminare|Egalitate și nediscriminare]] · [[diversitate|Diversitate]] · [[bullying|Bullying]] · [[incluziunea-copiilor-refugiati|Incluziunea copiilor refugiați]]
 
 ---
 

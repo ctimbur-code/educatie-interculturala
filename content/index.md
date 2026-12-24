@@ -14,6 +14,7 @@ Materiale pentru pedagogii care lucrează cu grupuri în care copii refugiați d
 - **o activitate gata de folosit, de o oră:** [[scenariu-1-caciula-interculturala-a-lui-guguta|Căciula interculturală a lui Guguță]] sau [[scenariu-2-podul-prieteniei-dintre-culturi|Podul prieteniei dintre culturi]]
 - **un program pe mai multe întâlniri:** cele șapte module de mai jos
 - **ceva potrivit unei vârste:** [[secvente-dupa-varsta|Secvențe după vârstă]]
+- **teorie, înainte de activitate:** [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc]], [[etnie|etnia]], [[bullying|bullyingul]], [[stereotip-prejudecata-discriminare|stereotip, prejudecată, discriminare]], [[egalitate-si-nediscriminare|egalitate și nediscriminare]]
 - **o metodă:** [[debrifare|debrifare]], [[vas|VAS]], [[turul-galeriei|Turul galeriei]], [[evaluarea-emotiilor|evaluarea emoțiilor]]
 - **filme, muzică și jocuri online:** [[resurse-online|Resurse online]]
 

@@ -33,6 +33,40 @@ Copiii explorează istoria familiei, originea numelui și legătura dintre gener
 - Determinarea particularităților culturii materiale și spirituale ale familiilor etniilor conlocuitoare
 - Aprecierea importanței cunoașterii trecutului, prezentului familiei și a unei coexistențe amiabile
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Fiecare familie are o poveste. Familiile sunt de multe feluri și toate merită respect.
+
+**Teoria pe scurt.** [[familie-si-generatii|Familia]] este grupul de oameni care au grijă unii de alții. Arborele genealogic arată legăturile de rudenie. **Copacul oamenilor importanți** arată legăturile de grijă și este mai potrivit când un copil a pierdut pe cineva, este adoptat, locuiește într-un centru sau este departe de un părinte. Numele face parte din [[identitate|identitate]]: dreptul la nume și la păstrarea identității apare în Convenția cu privire la drepturile copilului (art. 7 și 8).
+
+**Egalitate și nediscriminare**
+
+- Prezintă ambele modele de copac tuturor, ca alegeri la fel de bune. Astfel, niciun copil nu este scos în evidență.
+- Spune „adulții care au grijă de tine”, nu „mama și tata”.
+- Nu cere fotografii. Un desen sau un simbol este de ajuns.
+- La prenume, nu râdeți de sunete necunoscute. Exersați împreună pronunția fiecărui nume.
+
+**La ce să fii atent**
+
+- **Drumul către casa mea** și **O familie fericită** pot răni un copil care și-a pierdut casa. Alternative: „Drumul spre un loc drag” și „O zi bună împreună”.
+- **Povestea „Батько та син”** cere un traducător. Întreabă dinainte dacă cineva dorește, nu numi un copil pe loc.
+- **Cartea familiei:** datele și fotografiile rămân în grup. Pentru varianta digitală ai nevoie de acordul părinților sau al tutorelui.
+- Dacă un copil se închide în sine sau plânge, oferă-i o pauză și vorbește apoi cu psihologul.
+
+**O întrebare grea: „De ce nu are Ana tată în copac?”** Răspuns posibil: „Fiecare își face copacul așa cum dorește. Sunt familii de multe feluri. Ana povestește doar dacă vrea.”
+
+*Text al redacției; definițiile și sursele sunt în paginile noțiunilor. Articolele 7 și 8 sunt citate din [Convenția cu privire la drepturile copilului](https://www.unicef.org/moldova/media/1401/file/Conventia-cu-privire-la-drepturile-copilului.pdf). Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Un copac are rădăcini și ramuri. Și familia ta este ca un copac. În el pui oamenii care te iubesc. Copacii sunt diferiți. Toți sunt frumoși.”
+
+**8–11 ani.** „Fiecare familie are o poveste: nume, locuri, cântece, oameni care s-au mutat, oameni care s-au întâlnit. În copacul tău pot sta părinți, bunici, frați, o mătușă, un părinte adoptiv sau un prieten al familiei. Unii sunt departe sau nu mai trăiesc, dar pot avea loc în copac. Tu hotărăști pe cine pui și ce povestești.”
+
+**Întrebare de discuție.** Ce ai învățat de la un om important pentru tine?
+
+**12 ani și peste.** Ce vrei să ducă mai departe familia ta și ce vrei să faci altfel?
+
 ## Desfășurare
 
 ### 1. Cuvertura

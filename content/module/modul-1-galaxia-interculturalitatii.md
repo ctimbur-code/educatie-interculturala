@@ -30,4 +30,4 @@ Identitatea personală, familia, jocul și prietenia.
 
 ## Concepte principale
 
-[[identitate|Identitate]] · [[traditii-si-etnii|Tradiții și etnii]] · [[familie-si-generatii|Familie și generații]] · [[prietenie|Prietenie]] · [[convietuire-pasnica|Conviețuire pașnică]] · [[respect|Respect]]
+[[identitate|Identitate]] · [[traditii-si-etnii|Tradiții și etnii]] · [[familie-si-generatii|Familie și generații]] · [[prietenie|Prietenie]] · [[convietuire-pasnica|Conviețuire pașnică]] · [[respect|Respect]] · [[egalitate-si-nediscriminare|Egalitate și nediscriminare]]

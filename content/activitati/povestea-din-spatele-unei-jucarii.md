@@ -32,6 +32,37 @@ Jucăria devine pretext pentru povești personale și pentru comparații între 
 - Determinarea unor trăsături specifice culturii materiale și spirituale ale celui diferit de mine
 - Manifestarea interesului față de cultura celui de alături, prin comportamente constructive, amicale
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Obiectele dragi păstrează amintiri. Când ascultăm povestea unui obiect, cunoaștem omul.
+
+**Teoria pe scurt.** O jucărie este un obiect și, în același timp, o parte din [[identitate|identitatea]] copilului: îi amintește de cine i-a dăruit-o și de locul în care s-a jucat. Jocul este un drept al fiecărui copil, prevăzut de Convenția cu privire la drepturile copilului (art. 31), nu o răsplată. Copiii se joacă în toate culturile, cu jucării cumpărate, făcute de mână sau doar imaginate.
+
+**Egalitate și nediscriminare**
+
+- Spune de la început că un desen sau o amintire este la fel de bună ca o jucărie adusă de acasă. Unii copii nu au luat jucăria cu ei sau nu își permit una.
+- Nu compara prețul sau noutatea jucăriilor.
+- Nu există jucării „de fete” și „de băieți”. Păpușa și mașina sunt pentru oricine.
+- **Textul din ghid despre „copiii din Africa” (p. 12) generalizează.** Africa are peste 50 de țări, cu orașe, sate și vieți foarte diferite. Alege povestea unui copil anume, dintr-o țară anume.
+
+**La ce să fii atent**
+
+- **Pollyanna:** jocul bucuriei nu trebuie să devină „nu ai voie să fii trist”. Spune clar că tristețea este firească.
+- **Cârjele din poveste:** Pollyanna se bucură că nu are nevoie de ele. Dacă în grup este un copil cu dizabilitate, alege alt fragment sau explică: cârjele îl ajută pe om să meargă și nu sunt un motiv de milă.
+- **Transformarea jucăriei:** folosește doar o jucărie la care copilul renunță de bunăvoie. Tăierea unei jucării poate speria copiii mici.
+
+**O întrebare grea: „Jucăria mea a rămas acasă, în Ucraina. O mai văd?”** Răspuns posibil: „Nu știu, și îmi pare rău că ți-e dor de ea. Vrei să ne povestești cum arată sau să o desenezi? Așa o avem și noi aproape azi.”
+
+*Text al redacției; definițiile și sursele sunt în paginile noțiunilor. Articolul 31 este citat din [Convenția cu privire la drepturile copilului](https://www.unicef.org/moldova/media/1401/file/Conventia-cu-privire-la-drepturile-copilului.pdf). Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Jucăriile au povești. Poate ai primit una de la bunica. Poate ai făcut una dintr-o cutie. Când îmi povestești despre jucărie, te cunosc mai bine.”
+
+**8–11 ani.** „Copiii din toată lumea se joacă, dar nu toți cu aceleași lucruri. O jucărie poate fi valoroasă chiar dacă e veche sau ruptă, pentru că ne amintește de cineva drag. Uneori pierdem o jucărie, dar povestea ei rămâne la noi. Când asculți povestea unui coleg, ai grijă de ea ca de un secret frumos.”
+
+**Întrebare de discuție.** Ce jucărie ai inventa ca să se poată juca toți copiii din grup?
+
 ## Desfășurare
 
 ### 1. Pollyanna și jocul bucuriei
