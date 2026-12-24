@@ -45,6 +45,8 @@ Consiliul Europei recomandă profesorilor să nu pună copiilor veniți din Ucra
 4. Continuă activitatea cu ceilalți într-un ton liniștit.
 5. După activitate, anunță psihologul sau persoana responsabilă din instituție.
 
+Semnele de stres și situațiile în care ceri ajutor imediat sunt la [[copiii-afectati-de-razboi|Copiii afectați de război]].
+
 ## După
 
 - Încheie cu ceva liniștitor: un cântec, o respirație, un cuvânt bun.

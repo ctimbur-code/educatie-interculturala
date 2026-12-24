@@ -15,7 +15,9 @@ Materiale pentru pedagogii care lucrează cu grupuri în care copii refugiați d
 - **un program pe mai multe întâlniri:** cele șapte module de mai jos
 - **ceva potrivit unei vârste:** [[secvente-dupa-varsta|Secvențe după vârstă]]
 - **teorie, înainte de activitate:** [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc]], [[educatia-nonformala|educația nonformală]], [[etnie|etnia]], [[bullying|bullyingul]], [[stereotip-prejudecata-discriminare|stereotip, prejudecată, discriminare]], [[egalitate-si-nediscriminare|egalitate și nediscriminare]]
-- **o metodă:** [[debrifare|debrifare]], [[vas|VAS]], [[turul-galeriei|Turul galeriei]], [[evaluarea-emotiilor|evaluarea emoțiilor]]
+- **sprijin pentru un grup cu copii refugiați:** [[copiii-afectati-de-razboi|copiii afectați de război]], [[un-grup-mai-multe-limbi|un grup, mai multe limbi]], [[scoala-familie-comunitate|școală, familie, comunitate]]
+- **cuvinte grele, explicate simplu:** [[dictionar-pentru-copii|Dicționar pentru copii]]
+- **o metodă:** [[profesorul-ca-facilitator|profesorul ca facilitator]], [[debrifare|debrifare]], [[vas|VAS]], [[turul-galeriei|Turul galeriei]], [[evaluarea-emotiilor|evaluarea emoțiilor]]
 - **filme, muzică și jocuri online:** [[resurse-online|Resurse online]]
 
 ## Cele șapte module

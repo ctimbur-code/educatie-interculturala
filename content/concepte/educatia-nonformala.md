@@ -68,7 +68,7 @@ Vezi cele șapte întrebări de verificare din [[egalitate-si-nediscriminare|Ega
 
 ## Ce face profesorul
 
-Profesorul devine **facilitator**: pregătește experiența, ascultă și pune întrebări. Nu dă imediat răspunsul corect.
+Profesorul devine **facilitator**: pregătește experiența, ascultă și pune întrebări. Nu dă imediat răspunsul corect. Rolul este explicat la [[profesorul-ca-facilitator|Profesorul ca facilitator]].
 
 1. **Alege nivelul potrivit.** O provocare mică ajută învățarea, iar teama o oprește. Ce este ușor pentru un copil poate speria pe altul (sursa 3, p. 42–43).
 2. **Întreabă deschis:** „Ce ai observat?”, nu „Ți-a plăcut, nu-i așa?”.
@@ -82,6 +82,8 @@ Profesorul devine **facilitator**: pregătește experiența, ascultă și pune �
 - **La școală:** aceeași întrebare, reluată la dirigenție sau la literatură.
 - **În familie:** copilul învață acasă un joc sau întreabă despre un obicei.
 - **În comunitate:** o expoziție la bibliotecă, o vizită la muzeu, un joc deschis vecinilor.
+
+Idei concrete sunt la [[scoala-familie-comunitate|Școală, familie, comunitate]].
 
 ## Pe înțelesul copiilor
 
