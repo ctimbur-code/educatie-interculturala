@@ -1,0 +1,464 @@
+@use "./variables.scss" as *;
+
+// Tema vizuală, după identitatea prodidactica.md: antet alb cu logo, bară verde,
+// pagină albă pe fundal gri, titluri verzi, colțuri drepte, Open Sans.
+
+:root {
+  --pd-verde: #1e6640;
+  --pd-verde-activ: #2d9960;
+  --pd-fundal: #f0f0f0;
+  --pd-antet: 92px;
+  --pd-bara: 56px;
+}
+
+:root[saved-theme="dark"] {
+  --pd-fundal: #0f1813;
+}
+
+body {
+  background-color: var(--pd-fundal);
+  position: relative;
+}
+
+// ---------- Antet: rândul alb cu logo, apoi bara verde ----------
+
+.page > #quartz-body {
+  background-color: var(--light);
+  padding-top: calc(var(--pd-antet) + var(--pd-bara));
+}
+
+.page[data-frame="minimal"] > #quartz-body {
+  padding-top: 0;
+}
+
+.page-header > header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  margin: 0;
+  display: grid;
+  grid-template-rows: var(--pd-antet) var(--pd-bara);
+  gap: 0;
+  // Rândul alb rămâne alb și în modul întunecat, ca logoul să se vadă corect.
+  background: linear-gradient(#fff var(--pd-antet), var(--pd-verde) var(--pd-antet));
+
+  > * {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+
+  .page-title {
+    font-size: 1.75rem;
+    font-weight: 400;
+    align-self: center;
+
+    a {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+      color: var(--pd-verde);
+      font-weight: 400;
+      line-height: 1.2;
+    }
+
+    a::before {
+      content: "";
+      flex: none;
+      width: 149px;
+      height: 54px;
+      background: url("static/parteneri/pro-didactica.png") center / contain no-repeat;
+    }
+  }
+
+  .search {
+    max-width: 26rem;
+  }
+
+  .flex-component > div:first-child {
+    justify-self: start;
+  }
+
+  .search > .search-button {
+    background: rgba(255, 255, 255, 0.14);
+    border: 0;
+    border-radius: 0;
+    color: #fff;
+    height: 36px;
+
+    p {
+      color: #fff;
+    }
+
+    svg {
+      stroke: #fff;
+
+      * {
+        stroke: #fff;
+      }
+    }
+
+    &:hover {
+      background: var(--pd-verde-activ);
+    }
+  }
+
+  .darkmode svg {
+    fill: #fff;
+    stroke: none;
+  }
+}
+
+.page-header header :focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+.page-header header .page-title :focus-visible {
+  outline-color: var(--pd-verde);
+}
+
+// ---------- Coloane ----------
+
+.page > #quartz-body {
+  .sidebar {
+    padding-top: 2.5rem;
+  }
+
+  .page-header {
+    margin-top: 2.5rem;
+  }
+}
+
+// ---------- Text ----------
+
+article,
+.explorer,
+.toc {
+  line-height: 1.7;
+}
+
+h1.article-title {
+  color: var(--secondary);
+  font-weight: 700;
+  font-size: 2rem;
+  line-height: 1.3;
+}
+
+article {
+  h2,
+  h3 {
+    color: var(--secondary);
+  }
+
+  h2 {
+    border-bottom: 1px dotted var(--gray);
+    padding-bottom: 0.4rem;
+  }
+
+  h4,
+  h5,
+  h6 {
+    color: var(--dark);
+  }
+}
+
+a.internal {
+  border-radius: 0;
+}
+
+a.internal.tag-link {
+  background-color: var(--highlight);
+  border-radius: 0;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.85rem;
+}
+
+article a:not([role="anchor"]):hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+// ---------- Meniul din stânga, ca lista de secțiuni de pe prodidactica.md ----------
+
+.sidebar h2,
+.sidebar h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.explorer .explorer-ul a.active,
+.explorer .explorer-ul .is-active {
+  background-color: var(--pd-verde);
+  display: block;
+  padding: 0.15rem 0.6rem;
+  color: #fff;
+  opacity: 1;
+}
+
+// ---------- Tabele, citate, casete ----------
+
+article table {
+  border-collapse: collapse;
+
+  thead {
+    background-color: var(--pd-verde);
+
+    th {
+      color: #fff;
+      border: 0;
+      font-weight: 600;
+      text-align: left;
+    }
+  }
+
+  th,
+  td {
+    padding: 0.6rem 0.9rem;
+    vertical-align: top;
+  }
+
+  tbody tr:nth-child(even) {
+    background-color: var(--highlight);
+  }
+}
+
+.callout[data-callout="info"],
+.callout[data-callout="note"],
+.callout[data-callout="abstract"],
+.callout[data-callout="tip"],
+.callout[data-callout="todo"] {
+  --color: var(--secondary);
+  --border: var(--secondary);
+  --bg: var(--highlight);
+  border-width: 0 0 0 4px;
+}
+
+.callout,
+pre,
+.popover > .popover-inner,
+.graph > .graph-outer {
+  border-radius: 0;
+}
+
+// ---------- Listele din foldere: doar titlurile, fără dată și etichete ----------
+
+ul.section-ul {
+  padding-left: 0;
+
+  .section-li {
+    margin-bottom: 0;
+    border-bottom: 1px solid var(--lightgray);
+  }
+
+  .section-li > .section {
+    display: block;
+    padding: 0.55rem 0;
+
+    .meta,
+    .tags {
+      display: none;
+    }
+  }
+}
+
+// ---------- Subsol: partenerii pe alb, apoi banda verde ----------
+
+.page > #quartz-body footer {
+  grid-column: 1 / -1;
+  box-sizing: border-box;
+  margin: 3rem 0 0;
+  padding: 0;
+  opacity: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--pd-verde);
+  text-align: center;
+
+  p,
+  ul,
+  li,
+  a {
+    color: #fff;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  > p:not(.footer-message) {
+    order: 3;
+    margin: 0;
+    padding: 0.25rem 2rem 1.5rem;
+    font-size: 0.85rem;
+  }
+
+  > ul {
+    order: 2;
+    justify-content: center;
+    margin: 0;
+    padding: 1.25rem 2rem 0.25rem;
+  }
+
+  .footer-message {
+    order: 1;
+    margin: 0;
+    padding: 2rem;
+    background-color: #fff;
+    border-top: 1px dotted #aaa;
+  }
+
+  .parteneri {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem 4rem;
+
+    a {
+      display: block;
+    }
+
+    img {
+      display: block;
+      height: 56px;
+      width: auto;
+      margin: 0;
+    }
+  }
+
+  .mentiune {
+    display: block;
+    max-width: 46rem;
+    margin: 1.5rem auto 0;
+    color: #444;
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+}
+
+// ---------- Tabletă și telefon ----------
+
+@media all and not ($desktop) {
+  .page > #quartz-body {
+    padding-left: 0;
+    padding-right: 0;
+
+    .center,
+    .sidebar.right {
+      box-sizing: border-box;
+      padding: 0 1.25rem;
+    }
+
+    .backlinks > ul.overflow {
+      max-height: none;
+      mask-image: none;
+    }
+  }
+}
+
+@media all and ($mobile) {
+  :root {
+    --pd-antet: 76px;
+  }
+
+  .page-header > header {
+    > * {
+      padding: 0 1.25rem;
+    }
+
+    // Loc pentru butonul meniului, așezat în bara verde.
+    > .flex-component {
+      padding-left: 4rem;
+    }
+
+    .page-title {
+      font-size: 1.05rem;
+
+      a {
+        gap: 0.9rem;
+      }
+
+      a::before {
+        width: 105px;
+        height: 38px;
+      }
+    }
+  }
+
+  .page > #quartz-body {
+    .sidebar.left {
+      padding: 0;
+    }
+
+    .page-header {
+      margin-top: 1.5rem;
+    }
+  }
+
+  // Butonul meniului stă în bara verde; meniul deschis acoperă tot ecranul.
+  .page > #quartz-body .sidebar.left:has(.explorer) {
+    position: static;
+    z-index: 3; // peste antet
+    padding: 0;
+  }
+
+  .page-header > header:has(.search-container.active) {
+    z-index: 4;
+  }
+
+  .page > #quartz-body.lock-scroll > :not(.sidebar.left:has(.explorer)) {
+    transform: none;
+  }
+
+  .explorer .mobile-explorer {
+    position: absolute;
+    top: var(--pd-antet);
+    left: 0.9rem;
+    height: var(--pd-bara);
+
+    .lucide-menu {
+      stroke: #fff;
+    }
+  }
+
+  .explorer:not(.collapsed) > .mobile-explorer {
+    position: fixed;
+    top: 0;
+
+    .lucide-menu {
+      stroke: var(--secondary);
+    }
+  }
+
+  article .table-container > table {
+    width: 100%;
+    margin: 1rem 0;
+    padding: 0;
+    font-size: 0.85rem;
+
+    th,
+    td {
+      min-width: 0;
+      padding: 0.45rem 0.4rem;
+      line-height: 1.5;
+    }
+  }
+
+  h1.article-title {
+    font-size: 1.6rem;
+  }
+}
+
+// ---------- Căutare: potrivirile se văd pe orice fundal ----------
+
+.search .highlight {
+  background-color: rgba(241, 104, 32, 0.25);
+  border-radius: 0;
+}
