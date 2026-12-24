@@ -24,7 +24,7 @@ actualizat: "2026-12-24"
 > - **Modul:** [[modul-6-unicitatea-si-diversitatea|Unicitatea și diversitatea]]
 > - **Durată:** 2 ore · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 95–96
 
-[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/stilul-meu-vestimentar.zip)
+[Descarcă pachetul activității (ZIP)](https://ctimbur-code.github.io/educatie-interculturala/static/pachete/stilul-meu-vestimentar.zip)
 Conține ghidul profesorului, fișele de tipărit, ilustrațiile de proiectat și paginile originale din ghid.
 
 Hainele ca expresie personală și ca motiv de batjocură care trebuie oprit.

@@ -38,7 +38,7 @@ Limba de lucru: română, cu diacritice corecte (ș, ț cu virgulă).
 - Frontmatter obligatoriu: `title`, `description`, `tags`, `tip`, `actualizat`. Valori pentru `tip`: `activitate`, `modul`, `scenariu`, `concept`, `tehnica`, `resursa`, `sursa`, `index`, `intern`.
 - Activitățile au în plus `modul`, `ore`, `varsta_minima`, `pagini`, `surse`.
 - Opțional, `fise`: imaginile din pagină care se tipăresc sau se decupează. Intră în pachet la „fișe de tipărit”; celelalte intră la „ilustrații de proiectat”.
-- Sub caseta „Pe scurt”, fiecare activitate are butonul `[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/<nume-fisier>.zip)` și un rând cu ce conține. Pachetul se generează din pagină la publicare (`scripts/pachete.py`); nu se încarcă manual. Imaginile din ghid care nu se redistribuie sunt în `IMAGINI_OMISE`, în același script.
+- Sub caseta „Pe scurt”, fiecare activitate are butonul `[Descarcă pachetul activității (ZIP)](https://ctimbur-code.github.io/educatie-interculturala/static/pachete/<nume-fisier>.zip)` și un rând cu ce conține. Pachetul se generează din pagină la publicare (`scripts/pachete.py`); nu se încarcă manual. Imaginile din ghid care nu se redistribuie sunt în `IMAGINI_OMISE`, în același script.
 - Paginile publice nu trimit către `intern/`.
 
 ## Operații

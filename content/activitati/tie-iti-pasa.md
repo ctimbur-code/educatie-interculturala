@@ -21,7 +21,7 @@ actualizat: "2026-12-24"
 > - **Modul:** [[modul-3-frumusetea-din-inima|Frumusețea din inimă (credințe și valori)]]
 > - **Durată:** 1 oră · **Vârstă:** de la 3 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 58–60
 
-[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/tie-iti-pasa.zip)
+[Descarcă pachetul activității (ZIP)](https://ctimbur-code.github.io/educatie-interculturala/static/pachete/tie-iti-pasa.zip)
 Conține ghidul profesorului, ilustrațiile de proiectat și paginile originale din ghid.
 
 Grija față de ceilalți, exersată prin grija față de păsări.

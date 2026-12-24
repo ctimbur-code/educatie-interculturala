@@ -23,7 +23,7 @@ actualizat: "2026-12-24"
 > - **Modul:** [[modul-7-fantezia-si-imaginatia|Fantezia și imaginația]]
 > - **Durată:** 2 ore · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 102–104
 
-[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/un-strop-de-culoare.zip)
+[Descarcă pachetul activității (ZIP)](https://ctimbur-code.github.io/educatie-interculturala/static/pachete/un-strop-de-culoare.zip)
 Conține ghidul profesorului, fișele de tipărit, ilustrațiile de proiectat și paginile originale din ghid.
 
 Curcubeul revine, de data aceasta ca experiment și ca paletă.

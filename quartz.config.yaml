@@ -4,7 +4,7 @@ configuration:
   pageTitle: Educație interculturală
   pageTitleSuffix: " · Educație interculturală"
   locale: ro-RO
-  baseUrl: nudoarmetudor.github.io/educatie-interculturala
+  baseUrl: ctimbur-code.github.io/educatie-interculturala
   analytics: null
   # Doar fișierele la care trimite o pagină publicată ajung pe site.
   publishAssets: referenced
@@ -85,7 +85,7 @@ plugins:
         GitHub: null
         Discord Community: null
         PRO DIDACTICA: https://prodidactica.md
-        Codul sursă: https://github.com/nudoarmetudor/educatie-interculturala
+        Codul sursă: https://github.com/ctimbur-code/educatie-interculturala
       # Căile imaginilor includ numele repozitoriului, fiindcă site-ul stă într-un subfolder.
       message: >-
         <span class="parteneri">

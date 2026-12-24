@@ -23,7 +23,7 @@ actualizat: "2026-12-24"
 > - **Modul:** [[modul-5-primim-si-daruim|Lecțiile din jurul nostru: primim și dăruim]]
 > - **Durată:** 2 ore · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 85–86
 
-[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/altruism-contra-egoism.zip)
+[Descarcă pachetul activității (ZIP)](https://ctimbur-code.github.io/educatie-interculturala/static/pachete/altruism-contra-egoism.zip)
 Conține ghidul profesorului, fișele de tipărit și paginile originale din ghid.
 
 Diferența dintre a te gândi doar la tine și a-i sprijini pe alții.
