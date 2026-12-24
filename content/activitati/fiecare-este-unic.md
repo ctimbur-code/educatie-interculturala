@@ -14,12 +14,17 @@ varsta_minima: 5
 pagini: "97–99"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p099-142-fiecare-este-unic.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-6-unicitatea-si-diversitatea|Unicitatea și diversitatea]]
 > - **Durată:** 2 ore · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 97–99
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/fiecare-este-unic.zip)
+Conține ghidul profesorului, fișele de tipărit, ilustrațiile de proiectat și paginile originale din ghid.
 
 Unicitatea nu ține doar de talent; și încrederea este o calitate.
 

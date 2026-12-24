@@ -13,12 +13,17 @@ varsta_minima: 5
 pagini: "121–123"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p123-192-papadia.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-7-fantezia-si-imaginatia|Fantezia și imaginația]]
 > - **Durată:** 1 oră · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 121–123
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/papadia.zip)
+Conține ghidul profesorului, fișele de tipărit și paginile originale din ghid.
 
 Activitatea de încheiere: numele florilor, uimirea și bucuria de a denumi lumea.
 

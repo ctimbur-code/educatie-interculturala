@@ -14,12 +14,17 @@ varsta_minima: 3
 pagini: "52–55"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p053-074-ne-respectam-ne-imprietenim.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-3-frumusetea-din-inima|Frumusețea din inimă (credințe și valori)]]
 > - **Durată:** 2 ore · **Vârstă:** de la 3 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 52–55
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/ne-respectam-ne-imprietenim.zip)
+Conține ghidul profesorului, fișele de tipărit, ilustrațiile de proiectat și paginile originale din ghid.
 
 Respectul ca practică zilnică: spațiu personal, limbaj, rezolvarea conflictelor.
 

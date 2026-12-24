@@ -14,12 +14,18 @@ varsta_minima: 5
 pagini: "67–68"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p067-096-prietenul-adevarat.webp"
+  - "p068-098-prietenul-adevarat.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-3-frumusetea-din-inima|Frumusețea din inimă (credințe și valori)]]
 > - **Durată:** 1 oră · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 67–68
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/prietenul-adevarat.zip)
+Conține ghidul profesorului, fișele de tipărit, ilustrațiile de proiectat și paginile originale din ghid.
 
 Ce calități are un prieten adevărat și cum trece prietenia prin conflicte.
 

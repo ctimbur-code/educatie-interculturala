@@ -14,12 +14,18 @@ varsta_minima: 4
 pagini: "25–27"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p027-038-sarbatori-de-familie.webp"
+  - "p027-039-sarbatori-de-familie.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-1-galaxia-interculturalitatii|Galaxia interculturalității: eu, tu, noi, voi, împreună pentru pace]]
 > - **Durată:** 1 oră · **Vârstă:** de la 4 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 25–27
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/sarbatori-de-familie.zip)
+Conține ghidul profesorului, fișele de tipărit și paginile originale din ghid.
 
 Sărbătorile familiei sunt punctul de plecare pentru a descoperi ce au în comun culturile din grup.
 

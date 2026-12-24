@@ -15,12 +15,22 @@ varsta_minima: 5
 pagini: "99–102"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p100-144-diferente-individuale.webp"
+  - "p101-145-diferente-individuale.webp"
+  - "p101-146-diferente-individuale.webp"
+  - "p101-147-diferente-individuale.webp"
+  - "p101-148-diferente-individuale.webp"
+  - "p102-149-diferente-individuale.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-6-unicitatea-si-diversitatea|Unicitatea și diversitatea]]
 > - **Durată:** 2 ore · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 99–102
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/diferente-individuale.zip)
+Conține ghidul profesorului, fișele de tipărit, ilustrațiile de proiectat și paginile originale din ghid.
 
 Sinteza modulului: diferențe vizibile și invizibile, aceleași drepturi.
 

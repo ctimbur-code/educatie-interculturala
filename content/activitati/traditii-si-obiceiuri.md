@@ -14,12 +14,17 @@ varsta_minima: 5
 pagini: "39–41"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p041-058-traditii-si-obiceiuri.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-2-locurile-dragi-inimii|Locurile dragi inimii]]
 > - **Durată:** 1 oră · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 39–41
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/traditii-si-obiceiuri.zip)
+Conține ghidul profesorului, fișele de tipărit, ilustrațiile de proiectat și paginile originale din ghid.
 
 Tradițiile ucrainene și moldovenești, puse alături.
 

@@ -13,12 +13,17 @@ varsta_minima: 5
 pagini: "104–106"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p106-155-iubim-animalele-cursa-broscutei.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-7-fantezia-si-imaginatia|Fantezia și imaginația]]
 > - **Durată:** 2 ore · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 104–106
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/iubim-animalele-cursa-broscutei.zip)
+Conține ghidul profesorului, fișele de tipărit, ilustrațiile de proiectat și paginile originale din ghid.
 
 Perseverență, origami și o cursă.
 

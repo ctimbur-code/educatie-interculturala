@@ -14,12 +14,18 @@ varsta_minima: 5
 pagini: "30–33"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p031-043-planeta-prieteniei.webp"
+  - "p031-044-planeta-prieteniei.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-1-galaxia-interculturalitatii|Galaxia interculturalității: eu, tu, noi, voi, împreună pentru pace]]
 > - **Durată:** 2 ore · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 30–33
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/planeta-prieteniei.zip)
+Conține ghidul profesorului, fișele de tipărit, ilustrațiile de proiectat și paginile originale din ghid.
 
 Prietenia ca valoare general-umană, cu un ritual simbolic de primire în grup.
 

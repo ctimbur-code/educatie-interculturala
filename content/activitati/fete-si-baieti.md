@@ -15,12 +15,17 @@ varsta_minima: 5
 pagini: "90–92"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p092-125-fete-si-baieti.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-6-unicitatea-si-diversitatea|Unicitatea și diversitatea]]
 > - **Durată:** 2 ore · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 90–92
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/fete-si-baieti.zip)
+Conține ghidul profesorului, fișele de tipărit, ilustrațiile de proiectat și paginile originale din ghid.
 
 Drepturi egale și preocupări comune, dincolo de ideile preconcepute despre fete și băieți.
 

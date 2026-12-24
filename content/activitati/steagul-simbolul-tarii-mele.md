@@ -14,12 +14,17 @@ varsta_minima: 5
 pagini: "42–43"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p042-062-steagul-simbolul-tarii-mele.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-2-locurile-dragi-inimii|Locurile dragi inimii]]
 > - **Durată:** 2 ore · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 42–43
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/steagul-simbolul-tarii-mele.zip)
+Conține ghidul profesorului, fișele de tipărit, ilustrațiile de proiectat și paginile originale din ghid.
 
 Steagurile și stemele ca simboluri ale apartenenței, inclusiv ale minorităților din Republica Moldova.
 

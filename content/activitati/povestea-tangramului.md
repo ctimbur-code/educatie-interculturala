@@ -12,12 +12,18 @@ varsta_minima: 5
 pagini: "108–110"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p108-159-povestea-tangramului.webp"
+  - "p110-163-povestea-tangramului.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-7-fantezia-si-imaginatia|Fantezia și imaginația]]
 > - **Durată:** 2 ore · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 108–110
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/povestea-tangramului.zip)
+Conține ghidul profesorului, fișele de tipărit, ilustrațiile de proiectat și paginile originale din ghid.
 
 Din aceleași șapte piese ies figuri diferite.
 

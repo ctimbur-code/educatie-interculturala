@@ -239,6 +239,36 @@ article p:has(> .image-embed ~ .image-embed) {
   }
 }
 
+// ---------- Butonul pachetului descărcabil, pe paginile de activitate ----------
+
+article a[href*="/static/pachete/"] {
+  display: table;
+  margin-bottom: 0.5rem;
+  padding: 0.7rem 1.4rem;
+  background-color: var(--pd-verde);
+  color: #fff;
+  font-weight: 600;
+
+  &:hover,
+  &:focus-visible {
+    background-color: var(--pd-verde-activ);
+    color: #fff;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--secondary);
+    outline-offset: 2px;
+  }
+
+  .external-icon {
+    display: none;
+  }
+
+  + br {
+    display: none;
+  }
+}
+
 // ---------- Tabele, citate, casete ----------
 
 article table {

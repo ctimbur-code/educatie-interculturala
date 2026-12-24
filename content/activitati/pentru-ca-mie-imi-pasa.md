@@ -14,12 +14,17 @@ varsta_minima: 5
 pagini: "86–87"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p088-121-pentru-ca-mie-imi-pasa.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-5-primim-si-daruim|Lecțiile din jurul nostru: primim și dăruim]]
 > - **Durată:** 2 ore · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 86–87
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/pentru-ca-mie-imi-pasa.zip)
+Conține ghidul profesorului, fișele de tipărit și paginile originale din ghid.
 
 Comportamentul prosocial și voluntariatul.
 

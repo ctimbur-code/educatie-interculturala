@@ -15,12 +15,18 @@ varsta_minima: 5
 pagini: "15–20"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p018-026-jocurile-generatiilor.webp"
+  - "p020-029-jocurile-generatiilor.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-1-galaxia-interculturalitatii|Galaxia interculturalității: eu, tu, noi, voi, împreună pentru pace]]
 > - **Durată:** 1 oră · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 15–20
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/jocurile-generatiilor.zip)
+Conține ghidul profesorului, fișele de tipărit, ilustrațiile de proiectat și paginile originale din ghid.
 
 Jocul ca limbaj comun între copii, părinți și bunici, și ca exercițiu de reguli și cooperare.
 

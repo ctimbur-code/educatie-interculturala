@@ -13,12 +13,17 @@ varsta_minima: 4
 pagini: "33–36"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p036-051-acasa-in-localitatea-mea.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-2-locurile-dragi-inimii|Locurile dragi inimii]]
 > - **Durată:** 2 ore · **Vârstă:** de la 4 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 33–36
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/acasa-in-localitatea-mea.zip)
+Conține ghidul profesorului, fișele de tipărit, ilustrațiile de proiectat și paginile originale din ghid.
 
 Copiii vorbesc despre locurile de care se simt legați și compară localitățile din care vin.
 

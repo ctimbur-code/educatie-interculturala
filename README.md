@@ -10,6 +10,7 @@ Site: https://nudoarmetudor.github.io/educatie-interculturala
 - `quartz.config.yaml`: titlul, limba, culorile, fonturile și componentele site-ului.
 - `quartz/styles/custom.scss`: tema vizuală, după identitatea PRO DIDACTICA.
 - `quartz/static/parteneri/`: logourile partenerilor, extrase din coperta ghidului metodologic.
+- `scripts/pachete.py`: generează, la fiecare publicare, pachetul ZIP al fiecărei activități (ghidul profesorului, fișe, ilustrații, paginile din ghidul original). Local: `pip install -r scripts/requirements-pachete.txt`, apoi `python3 scripts/pachete.py`.
 - `.github/workflows/deploy.yml`: construiește site-ul la fiecare pull request și îl publică la fiecare modificare din `main`.
 
 Codul Quartz nu este în depozit: îl descarcă [acțiunea oficială](https://quartz.jzhao.xyz/github-action), la versiunea fixată în `deploy.yml`.

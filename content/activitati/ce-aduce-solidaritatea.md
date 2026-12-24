@@ -14,12 +14,17 @@ varsta_minima: 5
 pagini: "83–84"
 surse:
   - "ghid-hai-sa-coloram-pacea"
+fise:
+  - "p084-119-ce-aduce-solidaritatea.webp"
 actualizat: "2026-12-24"
 ---
 
 > [!info] Pe scurt
 > - **Modul:** [[modul-5-primim-si-daruim|Lecțiile din jurul nostru: primim și dăruim]]
 > - **Durată:** 2 ore · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 83–84
+
+[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/ce-aduce-solidaritatea.zip)
+Conține ghidul profesorului, fișele de tipărit, ilustrațiile de proiectat și paginile originale din ghid.
 
 Ce face o comunitate când cineva trece printr-o situație grea.
 
