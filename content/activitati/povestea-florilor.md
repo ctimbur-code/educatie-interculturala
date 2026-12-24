@@ -33,6 +33,38 @@ Flori din hârtie, plante aromate și un joc al încrederii.
 - Exprimarea ideilor și trăirilor personale prin utilizarea elementelor de limbaj artistico-plastic
 - Participarea la activități integrate adaptate nivelului de vârstă, în care se asociază elemente de exprimare vizuală, muzicală, verbală, kinestezică
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Încrederea crește când întrebăm, ascultăm și respectăm acordul celuilalt.
+
+**Teoria pe scurt.** **Încrederea** înseamnă să te poți baza pe cineva. Ea nu se cere, se câștigă prin fapte. **Consimțământul** este acordul liber și clar; poate fi retras oricând. **Cooperarea** în pereche cere un semnal pentru „mai încet” și unul pentru „stop”. La o floare, ca și într-un grup, frumusețea vine din părți diferite. Vezi [[prietenie|Prietenie]].
+
+**Egalitate și nediscriminare**
+
+- Alege povești cu zâne, dar și cu băieți, bătrâni și oameni cu înfățișări diferite. Frumusețea nu are un singur chip.
+- Florile nu sunt „pentru fete”. Dă exemple de grădinari și botaniste.
+- Formează perechile prin tragere la sorți și lasă copilul să ceară discret alt partener, dacă nu se simte în siguranță.
+
+**La ce să fii atent**
+
+- **Floricele de porumb** cere hrănirea unui coleg și legarea ochilor. Verifică alergiile, regulile religioase despre mâncare și riscul de înecare, mai ales la cei mici.
+- Varianta mai sigură: mutați floricelele cu lingurița dintr-un bol în altul, cu ochii deschiși. Un copil ghidează, celălalt mută.
+- Mâncarea folosită ca joc poate fi neplăcută pentru cineva care a trăit lipsuri. Folosește nasturi sau pompoane.
+- **Săculețe aromate:** verifică alergiile la plante.
+- La **Petala mea**, nu numi stări care pot expune copilul.
+
+**O întrebare grea: „De ce nu vrea să se joace cu mine în pereche?”** Răspuns posibil: „Poate nu se simte pregătit pentru jocul acesta. «Nu» la un joc nu înseamnă «Nu te plac». Putem alege alt joc sau altă pereche și poți încerca altădată.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Floarea crește încet. Și încrederea crește așa. Întreb: «Ești gata?» Tu spui «da» și începem. Dacă spui «stop», mă opresc.”
+
+**8–11 ani.** „Când lucrezi în pereche, celălalt se bazează pe tine. Spune-i ce urmează să faci și întreabă dacă e pregătit. Dacă greșești, îți ceri iertare și încerci mai atent. Nu râdem de cel care are încredere în noi. Așa devine echipa mai puternică.”
+
+**Întrebare de discuție.** Ce face cineva ca tu să ai încredere în el?
+
 ## Desfășurare
 
 ### 1. Zânele florilor

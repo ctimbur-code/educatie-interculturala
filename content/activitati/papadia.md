@@ -33,6 +33,38 @@ Activitatea de încheiere: numele florilor, uimirea și bucuria de a denumi lume
 - Exprimarea ideilor și trăirilor personale prin utilizarea elementelor de limbaj artistico-plastic
 - Participarea la activități integrate adaptate nivelului de vârstă, în care se asociază elemente de exprimare vizuală, muzicală, verbală, kinestezică
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Același lucru poate avea multe nume frumoase. Numele oamenilor merită rostite corect.
+
+**Teoria pe scurt.** **Limba** ne ajută să numim lumea, iar fiecare limbă o face în felul ei. **Multilingvismul** înseamnă folosirea mai multor limbi și este o bogăție. **Numele propriu** este legat de [[identitate|identitate]]: a-l rosti corect este un semn de [[respect|respect]]. Fiind ultima activitate din ghid, este și un moment de **încheiere**. Copiii au nevoie să știe ce urmează și cum își iau rămas-bun.
+
+**Egalitate și nediscriminare**
+
+- Adună numele păpădiei în limbile cunoscute de grup și scrie-le la aceeași mărime.
+- Întreabă fiecare copil cum vrea să fie strigat. Exersează pronunția. Nu îi „traduce” numele și nu îl scurta fără acord.
+- Nu cere unui copil să traducă dacă nu vrea. Folosește un dicționar.
+- Întrebarea Anicuței despre numele „urât” este o ocazie: un cuvânt necunoscut nu este urât, este nou.
+
+**La ce să fii atent**
+
+- **Bună ziua! Vă salut!** implică alergare și atingere pe umăr. Oferă varianta cu mers și cu un semn. Doi copii pot spune salutul și în altă limbă.
+- Despărțirea de grup poate fi grea pentru copiii care au trăit pierderi. Anunță finalul din timp și spune ce rămâne: un panou, o carte, o întâlnire.
+- Nu promite întâlniri de care nu ești sigur.
+- La **Desenator de cărți**, florile nu trebuie să fie toate galbene.
+
+**O întrebare grea: „Pot să îmi schimb numele, ca să nu mai râdă de el?”** Răspuns posibil: „Numele tău este frumos și este al tău. Problema este râsul, nu numele. Îi voi ajuta pe colegi să îl spună corect. Dacă vrei un diminutiv, îl alegi tu.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Floarea galbenă are multe nume. Anicuța i-a spus «luminiță». Tu cum i-ai spune? Și tu ai un nume frumos. Îl spunem cu grijă.”
+
+**8–11 ani.** „În fiecare limbă, păpădia are alt nume, dar floarea este aceeași. Când înveți un cuvânt nou, primești o fereastră nouă. La fel, când înveți să spui corect numele unui coleg, îi arăți că îl vezi. Puful de păpădie zboară departe. Și amintirile bune pot pleca împreună cu noi.”
+
+**Întrebare de discuție.** Ce cuvânt frumos din altă limbă iei cu tine?
+
 ## Desfășurare
 
 ### 1. Bună ziua! Vă salut!

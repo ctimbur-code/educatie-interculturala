@@ -33,6 +33,39 @@ Faptele bune, recunoscute în povești și în viața de zi cu zi.
 - Cooperarea cu ceilalți pentru rezolvarea unor sarcini simple de lucru, manifestând binele, altruismul, respectul, responsabilitatea și solidaritatea cu cei din jur
 - Explorarea calității de persoană pe care o are orice om
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Bunătatea înseamnă să vezi nevoia celuilalt și să ajuți fără să îl faci să se simtă mai mic.
+
+**Teoria pe scurt.** **Bunătatea** este dorința de a face bine, urmată de o faptă. [[solidaritate-si-altruism|Solidaritatea]] înseamnă să fim alături ca egali. **Mila** poate pune o distanță: „eu sus, tu jos”. **Demnitatea** este valoarea pe care o are orice om, indiferent de ce poate oferi. A fi bun nu înseamnă să spui mereu „da” sau să accepți să fii rănit.
+
+**Egalitate și nediscriminare**
+
+- Nu da ca exemple de fapte bune doar ajutorul pentru „cei sărmani” sau „cei refugiați”. Arată și situații în care ei ajută.
+- La **Așa da, așa nu**, verifică cine apare ca personaj rău. În multe povești, răul este urât, bătrân sau străin. Discută: „Se vede bunătatea pe chip?”
+- La **Persicul meu**, reușita poate fi și mică: „am învățat un cuvânt nou”.
+
+**La ce să fii atent**
+
+- **Cele patru piersici:** nu condamna frații. Copilul care a mâncat piersica și a plantat sâmburele a făcut și el un lucru bun.
+- **Binele și răul, în desene și fotografii:** nu fotografiați fețele copiilor și nu puneți în scenă bătăi. Folosiți obiecte, păpuși sau umbre. Marcarea faptelor rele făcute personal poate rușina; las-o opțională.
+- **Pinocchio la cinema** folosește un film în rusă. Pentru unii copii din Ucraina, limba poate fi apăsătoare, iar alții o vorbesc acasă. Întreabă sau povestește secvența în română.
+- Concluzia **„Bine faci, bine găsești”** nu este mereu adevărată. Copilul care a pățit ceva rău poate crede că este vina lui. Spune clar că nu este.
+
+**O întrebare grea: „Dacă sunt bun și ceilalți profită de mine?”** Răspuns posibil: „Ai voie să spui «nu» și să fii în continuare bun. Bunătatea nu înseamnă să dai tot. Dacă cineva îți cere mereu și te simți rău, spune-ne.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Bunătatea este ca o piersică împărțită. Tu dai o jumătate și amândoi zâmbiți. Poți dărui și un cuvânt, un joc sau un loc lângă tine.”
+
+**8–11 ani.** „O faptă bună începe cu atenția: ce îi trebuie celuilalt? Uneori vrem să ajutăm, dar omul se descurcă singur. De aceea întrebăm. Ajutorul bun nu are nevoie de laude și nu îl face pe celălalt să se rușineze. Azi ajuți tu, mâine poate vei fi ajutat.”
+
+**Întrebare de discuție.** Ce faptă bună a făcut cineva pentru tine și te-a bucurat?
+
+**12 ani și peste.** Când devine ajutorul umilitor? Cum îl putem oferi altfel?
+
 ## Desfășurare
 
 ### 1. Cele patru piersici

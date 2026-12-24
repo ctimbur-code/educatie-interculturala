@@ -38,6 +38,40 @@ Vârstele diferite ca sursă de asemănări, diferențe și sprijin reciproc.
 - Manifestarea interesului pentru autocunoaștere și a atitudinii pozitive față de sine și față de ceilalți
 - Stabilirea unor asemănări și deosebiri între sine și ceilalți, după criterii simple
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Fiecare vârstă are puteri și nevoi. Vârsta nu ne spune tot ce poate un om.
+
+**Teoria pe scurt.** **Generația** cuprinde oameni născuți în aceeași perioadă. **Discriminarea după vârstă** apare când un om este tratat nedrept doar pentru că este „prea mic” sau „prea bătrân”. O regulă de vârstă poate fi dreaptă când protejează, de exemplu la condus. **Solidaritatea între generații** înseamnă că învățăm unii de la alții. Vezi [[familie-si-generatii|Familie și generații]].
+
+**Egalitate și nediscriminare**
+
+- Prezintă bătrânii în roluri variate: învață calculatorul, fac sport, lucrează, au nevoie uneori de ajutor.
+- La **Fișa vârstelor**, spune că părul alb sau ridurile sunt doar indicii. Nu ghicim vârsta oamenilor din jur.
+- În clasă pot fi copii mai mari decât colegii, de exemplu după o întrerupere a școlii sau schimbarea limbii de predare. Nu comenta vârsta lor.
+- La **Fratele mai mic**, caută o regulă care îl include, nu doar o permisiune din milă.
+
+**La ce să fii atent**
+
+- Textul **Bunicul** poate aminti de un bunic pierdut sau rămas departe. Permite copilului să asculte fără să povestească.
+- Întreabă „Ce vârstnic cunoști sau ai citit despre el?”, nu „Ce face bunicul tău?”.
+- La **Preocupări comune**, listele pot deveni stereotipuri. Cere fiecărei echipe un exemplu care surprinde.
+- La **Bunic și nepot**, ambii trebuie să aibă argumente bune. Nu transformați vârstnicul în caricatură.
+
+**O întrebare grea: „De ce nu mă lasă cei mari, dacă suntem egali?”** Răspuns posibil: „Ai aceleași drepturi și aceeași valoare. Unele reguli te protejează până crești. Poți întreba de ce există regula. Dacă nu are un motiv bun, putem discuta să o schimbăm.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Bebelușul învață să meargă. Tu înveți să citești. Bunica învață să folosească telefonul. Toți învățăm, la orice vârstă.”
+
+**8–11 ani.** „Vârsta spune câți ani ai, nu cât de bun sau de deștept ești. Copiii pot avea idei grozave, iar vârstnicii pot încerca lucruri noi. Uneori un joc trebuie schimbat puțin, ca să poată participa și cineva mai mic. Regula bună nu dă pe nimeni afară fără motiv.”
+
+**Întrebare de discuție.** Ce poți învăța tu pe un adult?
+
+**12 ani și peste.** Când este dreaptă o regulă legată de vârstă și când nu?
+
 ## Desfășurare
 
 ### 1. Bunicul

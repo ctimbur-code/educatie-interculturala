@@ -32,6 +32,40 @@ Copiii vorbesc despre locurile de care se simt legați și compară localități
 - Recunoașterea locurilor de apartenență (locală, națională, europeană) în care se integrează persoana
 - Identificarea unor elemente relevante pentru apartenența la diferite comunități (locală, națională, europeană)
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Un copil poate avea mai multe locuri numite „acasă”. Niciunul nu îl anulează pe celălalt.
+
+**Teoria pe scurt.** [[apartenenta-si-comunitate|Apartenența]] este sentimentul că ai un loc într-un grup sau într-o comunitate și că ești primit acolo. **Localitatea natală** este locul unde te-ai născut. **Localitatea de domiciliu** este locul unde locuiești. Ele pot fi diferite. **Comunitatea** îi cuprinde pe toți cei care trăiesc într-un loc, și pe cei veniți de curând, oricare ar fi limba sau [[etnie|etnia]] lor.
+
+**Egalitate și nediscriminare**
+
+- Nu compara satul cu orașul ca și cum unul ar fi mai bun. Întreabă ce are fiecare.
+- Formulează sarcina deschis: „un loc drag”, din orice localitate sau țară.
+- La **Proiect**, ghidul propune lucrul cu părinți și bunici. Unii copii nu îi au aproape. Spune „cu un adult în care ai încredere” și oferă ajutorul tău.
+- La întrebarea „Cum vi se par cetățenii?”, oprește generalizările de tipul „cei din satul acela sunt…”.
+
+**La ce să fii atent**
+
+- **Localitatea mea:** nu cere adresa de acasă. Un reper cunoscut este de ajuns. Pe hartă căutați localitatea, nu casa.
+- Căutarea pe hartă a localității natale poate arăta un loc distrus de război. Lasă copilul să aleagă ce loc caută și evită fotografiile recente.
+- **Lumea, țara, localitatea mea** cere cinci lucruri luate la plecare. Pentru un copil care a fugit de acasă, poate fi o amintire dureroasă. Schimbă întrebarea: „Ce cinci lucruri frumoase ai arăta unui prieten nou?”
+- **Transmite portocala** presupune apropiere fizică. Oferă și varianta cu o lingură. Verifică alergiile.
+
+**O întrebare grea: „Dacă nu m-am născut aici, sunt de aici?”** Răspuns posibil: „Locul unde te-ai născut face parte din povestea ta. Dar și locul unde trăiești, înveți și ai prieteni poate fi al tău. Tu hotărăști pe care îl numești «acasă». Poți alege două.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Acasă este un loc unde ne simțim bine. Poate fi o casă, o curte sau un oraș. Unii copii au un «acasă» aici și unul departe. Inima are loc pentru amândouă.”
+
+**8–11 ani.** „Localitatea ta este mai mult decât un punct pe hartă. O fac oamenii, străzile, poveștile și lucrurile făcute împreună. Unii s-au născut aici, alții au venit mai târziu. Toți pot avea grijă de ea. Când primim bine un vecin nou, localitatea devine și a lui.”
+
+**Întrebare de discuție.** Ce loc i-ai arăta mai întâi unui copil abia sosit?
+
+**12 ani și peste.** Ce îl face pe un om să se simtă parte dintr-o comunitate: timpul, limba, oamenii sau altceva?
+
 ## Desfășurare
 
 ### 1. Transmite portocala

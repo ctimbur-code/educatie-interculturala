@@ -31,6 +31,39 @@ Prietenia prinde formă într-un obiect făcut cu mâna.
 - Exprimarea ideilor și trăirilor personale prin utilizarea elementelor de limbaj artistico-plastic
 - Participarea la activități integrate adaptate nivelului de vârstă, în care se asociază elemente de exprimare vizuală, muzicală, verbală, kinestezică
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Un dar mic poate spune mult. Valoarea lui stă în gândul bun, nu în preț.
+
+**Teoria pe scurt.** [[prietenie|Prietenia]] se construiește din gesturi repetate de grijă. **Darul** este ceva oferit liber, fără obligația de a primi ceva înapoi. **Simbolul prieteniei** ne amintește de cineva, dar nu dovedește singur prietenia. Împletirea arată că firele diferite își păstrează culoarea și devin împreună mai puternice.
+
+**Egalitate și nediscriminare**
+
+- Fă reguli clare: fiecare copil primește o brățară. Trageți la sorți sau puneți brățările într-un coș comun.
+- Unii copii nu poartă brățări, din obicei, din credință sau din cauza pielii sensibile. Pot face un semn de carte.
+- Brățările sunt pentru toți, fete și băieți.
+- Pregătește unelte mai simple, de exemplu fire groase sau un suport, pentru copiii care lucrează greu cu mâinile.
+
+**La ce să fii atent**
+
+- **Prietenii noștri (colaj)** cere fotografii ale prietenilor. Ele sunt date personale, iar unii copii și-au pierdut contactele. Folosește desene. Fotografiile decupate și combinate „ciudat” pot răni.
+- „Ai prieteni?” este o întrebare grea pentru un copil izolat. Întreabă: „Ce face un prieten bun?”
+- Numărul de brățări nu arată popularitatea. Nu le număra.
+- Supraveghează firele lungi și foarfeca.
+- La **Un tren plin de…**, ajutați-vă cu gesturi, ca memoria să nu devină un examen.
+
+**O întrebare grea: „Eu nu am căruia să îi dau brățara.”** Răspuns posibil: „Mulțumesc că mi-ai spus. O poți păstra, o poți dărui cuiva din familie sau o putem pune în coșul grupului. Mi-ar plăcea să vorbim puțin și despre cum te simți aici.” Apoi urmărește relațiile copilului în zilele următoare.
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Un fir roșu și un fir albastru se țin împreună. Rămân roșu și albastru, dar sunt mai puternice. Așa sunt și prietenii.”
+
+**8–11 ani.** „O brățară făcută de tine spune: «M-am gândit la tine.» Nu trebuie să fie perfectă sau scumpă. Prietenii pot fi diferiți, ca firele, și se pot ajuta. Adevărata prietenie se vede și în zilele fără daruri: cum vorbiți, cum vă împăcați, cum vă țineți de cuvânt.”
+
+**Întrebare de discuție.** Ce dar nu se poate cumpăra?
+
 ## Desfășurare
 
 ### 1. Brățara prieteniei

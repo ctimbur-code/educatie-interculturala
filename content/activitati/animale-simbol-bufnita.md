@@ -33,6 +33,38 @@ Un animal prezent în simbolistica multor popoare.
 - Exprimarea ideilor și trăirilor personale prin utilizarea elementelor de limbaj artistico-plastic
 - Participarea la activități integrate adaptate nivelului de vârstă, în care se asociază elemente de exprimare vizuală, muzicală, verbală, kinestezică
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Același animal poate avea înțelesuri diferite. Înțelesul vine din povești, nu din animal.
+
+**Teoria pe scurt.** Un **simbol** este un semn pentru o idee. **Superstiția** este credința că un lucru aduce noroc sau ghinion, fără dovezi. În unele povești bufnița este înțeleaptă, în altele vestește ceva rău. **Interpretarea culturală** este înțelesul pe care îl dă un grup, iar în același grup oamenii pot avea păreri diferite. **Faptele** despre bufniță le aflăm din știință.
+
+**Egalitate și nediscriminare**
+
+- Dacă un copil spune că la el acasă bufnița aduce ghinion, nu râde și nu îl corecta aspru. Întreabă ce poveste știe și arată apoi ce spun biologii.
+- Nu lega superstițiile de un popor. Ele există peste tot.
+- La căutarea pe internet, formează perechi, ca toți să aibă acces la un dispozitiv și la limbă.
+
+**La ce să fii atent**
+
+- La **Spune a patra!**, răspunsul rapid îi blochează pe cei care învață limba. Permite răspunsul în orice limbă, prin gest sau cu ajutor.
+- Filmul trebuie văzut dinainte. Oprește-l dacă bufnița vânează într-un mod care sperie copiii mici.
+- Nu folosiți animale ca porecle: „bufniță”, „urs”, „șarpe”.
+
+**O întrebare grea: „Bunica spune că bufnița aduce moarte. E adevărat?”** Răspuns posibil: „Este o credință veche, pe care o au mai mulți oameni. O pasăre nu poate hotărî ce ni se întâmplă. Bufnița cântă noaptea pentru că atunci este trează. Bunica poate știe și povestea de unde vine credința.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Bufnița vede bine noaptea. În unele povești este învățătoare. În altele este misterioasă. Tu ce poveste îi faci?”
+
+**8–11 ani.** „Oamenii au dat animalelor înțelesuri: vulpea e vicleană, bufnița e înțeleaptă. Animalele nu știu asta! Înțelesurile vin din povești și pot fi diferite de la un loc la altul. Când auzi un simbol nou, întreabă două lucruri: «Ce poveste are?» și «Ce știm sigur?»”
+
+**Întrebare de discuție.** Ce poveste nouă am putea scrie despre un animal de care oamenii se tem?
+
+**12 ani și peste.** Cum deosebim o tradiție frumoasă de o credință care face rău oamenilor sau animalelor?
+
 ## Desfășurare
 
 ### 1. Povestea bufniței

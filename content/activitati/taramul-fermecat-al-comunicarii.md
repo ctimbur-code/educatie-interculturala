@@ -34,6 +34,37 @@ O poveste despre vorbit și ascultat deschide modulul dedicat comunicării.
 - Exprimarea adecvată a emoțiilor în interacțiunea cu copii și adulți cunoscuți în situații variate
 - Explorarea unor elemente de ascultare activă, de comunicare și relaționare cu ceilalți
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Comunicarea are două jumătăți: vorbim și ascultăm. Mesajul contează când a fost înțeles.
+
+**Teoria pe scurt.** [[comunicare|Comunicarea]] este schimbul de mesaje între oameni, prin cuvinte, gesturi, desene sau scris. Cel care transmite, mesajul și cel care primește au fiecare un rol. **Răspunsul celuilalt** ne arată dacă am fost înțeleși. **Bariera de comunicare** este orice piedică: zgomotul, graba, o limbă necunoscută, prejudecata. **Comunicarea interculturală** cere încă un pas: să verificăm dacă un cuvânt sau un gest înseamnă același lucru pentru amândoi.
+
+**Egalitate și nediscriminare**
+
+- Ghidul spune că oamenii comunică vorbind. Adaugă că unii oameni comunică prin limbajul semnelor, prin imagini sau prin dispozitive. Este comunicare deplină.
+- Nu lega tăcerea de lipsa inteligenței. Un copil poate asculta luni întregi o limbă înainte să o vorbească.
+- Nu râdem de accent. Accentul arată că un om știe mai multe limbi.
+- Dă timp: numără până la zece înainte să ceri răspunsul altcuiva.
+
+**La ce să fii atent**
+
+- **Vorbă-Împărat și Ascultă-Împărat:** nu compara copiii din clasă cu cei doi. Arată ce are bun fiecare împărat.
+- **Reporterii:** datul din cap pentru „da” și „nu” diferă între culturi. Stabiliți semnele înainte.
+- **Inima emoțiilor:** discuția în pereche este voluntară. Copilul poate arăta doar culorile.
+
+**O întrebare grea: „De ce vorbește urât românește?”** Răspuns posibil: „Nu vorbește urât. Învață. Știe deja o altă limbă și acum o adaugă pe aceasta. Încearcă și tu să spui o propoziție în limba lui. Cum te simți?”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Avem gură ca să vorbim și urechi ca să ascultăm. Dacă vorbim toți deodată, nu ne înțelegem. Eu vorbesc, tu asculți. Apoi schimbăm.”
+
+**8–11 ani.** „Să comunici înseamnă să trimiți un mesaj și să afli dacă a ajuns. Poți folosi cuvinte, mâini, desene sau ochi. Când nu înțelegi, nu este o rușine. Spune: «Poți să repeți?» Când celălalt își caută cuvintele, așteaptă. Răbdarea este și ea un mesaj.”
+
+**Întrebare de discuție.** Cum ne înțelegem dacă nu știm niciun cuvânt în aceeași limbă?
+
 ## Desfășurare
 
 ### 1. Vorbă-Împărat și Ascultă-Împărat

@@ -35,6 +35,42 @@ Activitatea-cheie despre identitatea multiplă și despre etniile din Republica 
 - Explorarea și autoevaluarea resurselor personale
 - Stimularea reflecției cu privire la ceea ce definește identitatea unui individ și modul în care oamenii se definesc în raport cu ceilalți
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Fiecare om are multe identități, iar etnia poate fi una dintre ele. Doar el decide ce spune despre sine.
+
+**Teoria pe scurt.** [[identitate|Identitatea]] este răspunsul la „Cine sunt eu?” și are multe părți: familie, limbă, pasiuni, credință, prieteni. [[etnie|Etnia]] este legătura cu un grup care împărtășește origine, limbă, tradiții sau istorie. **Cetățenia** este legătura juridică cu un stat. Un om poate fi cetățean al Republicii Moldova și de etnie găgăuză, bulgară, romă, ucraineană sau alta. Un [[stereotip-prejudecata-discriminare|stereotip]] este o idee simplificată despre toți membrii unui grup.
+
+**Egalitate și nediscriminare**
+
+- La **Cercurile identității**, ghidul dă exemple precum „român, rrom, copil, fiu, elev”. Dă tu un exemplu despre tine cu pasiuni și roluri. Etnia apare doar dacă un copil o alege singur.
+- La **Studiu de caz** și **Traista etniilor**, include și etnia majoritară. Altfel, doar minoritățile par „etnice”.
+- Nu asocia o meserie sau un obiect cu o etnie întreagă. Spune „unii oameni din această comunitate”.
+- Pentru fiecare etnie, prezintă și oameni de azi: o medică, un inginer, o elevă, un muzician.
+- Nu cere unui copil să vorbească, să cânte sau să danseze ca reprezentant al unei etnii.
+
+**La ce să fii atent**
+
+- **Proverbe și mituri:** nu cere copiilor să adune proverbe jignitoare. Alege tu unul blând și arată de ce este fals. Cele despre romi sau evrei pot răni grav.
+- **Lada de comori:** unii copii și-au pierdut obiectele. Acceptă desene, cuvinte sau obiecte găsite azi. Nu expune povești personale fără acord.
+- **Studiu de caz:** nu nota numele unor persoane cunoscute alături de etnia lor. Este o informație personală.
+- Ghidul trimite la Wikipedia. Verifică cifrele la Biroul Național de Statistică.
+- **Cine sunt eu?** folosește doar personalități cunoscute tuturor, din mai multe culturi, femei și bărbați.
+
+**O întrebare grea: „Ce sunt eu, dacă mama este ucraineancă și tata este moldovean?”** Răspuns posibil: „Poți fi amândouă. Nu trebuie să alegi o jumătate. Tu spui cum te simți și poți răspunde altfel când vei fi mai mare. Oricare răspuns este bun.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Tu ești ca un tablou cu multe culori. O culoare este numele tău. Alta este limba ta. Alta este jocul care îți place. Numai tu știi tot tabloul.”
+
+**8–11 ani.** „Etnia ne leagă de oameni cu aceeași origine, limbă sau tradiții. Este doar o parte din cine suntem. Doi copii de aceeași etnie pot fi foarte diferiți, iar doi de etnii diferite pot iubi aceeași carte. Nu ghicim etnia cuiva după nume, piele sau accent. Dacă vrea, ne spune el.”
+
+**Întrebare de discuție.** Ce ai vrea să știe colegii despre tine înainte de orice altceva?
+
+**12 ani și peste.** De ce ne grăbim să punem oamenii în categorii? Ce pierdem când facem asta?
+
 ## Desfășurare
 
 ### 1. Cine sunt eu?

@@ -34,6 +34,39 @@ Ce calități are un prieten adevărat și cum trece prietenia prin conflicte.
 - Identificarea unor trăsături morale definitorii ale persoanei (prietenia)
 - Manifestarea unor deprinderi de comportament moral-civic în contexte de viață din mediul cunoscut
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Un prieten bun respectă, ascultă și repară după o ceartă. Prietenia nu ține de aceeași limbă sau origine.
+
+**Teoria pe scurt.** [[prietenie|Prietenia]] este o relație aleasă liber, cu încredere, grijă și respect din ambele părți. **Colegialitatea** este datorată tuturor: nu suntem prieteni cu toți, dar nu excludem și nu jignim pe nimeni. **Cearta** poate apărea și între prieteni buni. O relație în care unul poruncește, amenință sau umilește nu este prietenie. Vezi [[rezolvarea-conflictelor|Rezolvarea conflictelor]].
+
+**Egalitate și nediscriminare**
+
+- Desenul animat este în ucraineană. Este o șansă ca vorbitorii de ucraineană să cunoască mai bine decât ceilalți ceva. Oferă și un rezumat în română. Nu transforma un copil în traducător fără să îl întrebi.
+- Formează echipele amestecat, prin tragere la sorți. Verifică să nu rămână vorbitorii aceleiași limbi mereu separat.
+- La calitățile unui prieten, evită banii, hainele și jucăriile.
+
+**La ce să fii atent**
+
+- **Cercul Prieteniei** se bazează pe alegere. Ultimul ales poate suferi. Folosește bilețele extrase sau ordinea din cerc.
+- Oferă o alternativă la ținutul de mână: o eșarfă sau o panglică.
+- Un copil refugiat poate avea prieteni rămași departe. Spune că prietenia poate continua și la distanță. Nu îl întreba ce s-a întâmplat cu ei.
+- Nu cere împăcare în fața grupului. Cei doi hotărăsc singuri când sunt pregătiți.
+
+**O întrebare grea: „Trebuie să fiu prieten cu toată lumea?”** Răspuns posibil: „Nu. Prietenii se aleg. Dar cu toți ne purtăm frumos: îi salutăm, îi primim în joc și nu râdem de ei. Poate cu timpul descoperi un prieten nou.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Prietenul bun te ascultă și se joacă frumos. Uneori vă certați. Apoi spuneți: «Îmi pare rău» și reparați. Un prieten poate vorbi altă limbă. Râsul îl înțelegeți amândoi.”
+
+**8–11 ani.** „Într-o prietenie, amândoi contează. Poți spune ce gândești, poți avea și alți prieteni și poți spune «nu». Când apare o ceartă, vorbim despre ce s-a întâmplat, nu despre cât de rău este celălalt. Dacă un «prieten» te sperie sau te obligă la ceva, cere ajutor unui adult.”
+
+**Întrebare de discuție.** Cum a început o prietenie de-a ta sau a unui personaj?
+
+**12 ani și peste.** Cum îți dai seama că o relație nu mai este prietenie?
+
 ## Desfășurare
 
 ### 1. Prietenul adevărat (desen animat)

@@ -32,6 +32,40 @@ Timpul ca resursă pe care o dăruim nouă și celorlalți.
 - Exprimarea ideilor și trăirilor personale prin utilizarea elementelor de limbaj artistico-plastic
 - Participarea la activități integrate adaptate nivelului de vârstă, în care se asociază elemente de exprimare vizuală, muzicală, verbală, kinestezică
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Timpul este un dar pe care îl putem oferi. Fiecare copil are dreptul la joacă și la odihnă.
+
+**Teoria pe scurt.** **Timpul liber** este timpul în care alegem singuri ce facem. Odihna și joaca sunt nevoi, nu o risipă; [[drepturile-copilului|drepturile copilului]] le recunosc. **Pasiunea** este o activitate care ne atrage și ne face să revenim. **Rămas-bunul** este un mod de a încheia frumos o întâlnire sau o etapă. Când lipsește, despărțirea doare mai mult.
+
+**Egalitate și nediscriminare**
+
+- Ghidul spune că timpul fără ceva „folositor” este pierdut. Echilibrează: și visarea, somnul sau joaca sunt bune.
+- Nu toți copiii au bani pentru cercuri, sport sau excursii. Întreabă ce le place, nu unde au fost.
+- Unii copii ajută mult acasă, au grijă de frați sau traduc pentru părinți. Recunoaște efortul și observă dacă le rămâne timp de joacă.
+- Pasiunile nu sunt „de fete” sau „de băieți”.
+
+**La ce să fii atent**
+
+- **Timpul pierdut nu se mai întoarce** vorbește despre plecarea în altă țară fără rămas-bun. Pentru un copil refugiat, poate fi chiar povestea lui. Discută cu psihologul înainte sau alege o plecare în vacanță.
+- Nu întreba „Tu de cine nu ți-ai luat rămas-bun?”. Oferă un gest liber: o carte poștală pentru cineva, trimisă sau păstrată.
+- **Mașina timpului:** ideea de a schimba trecutul poate trezi vinovăție. Propune o călătorie în viitor.
+- **Mingea zilei:** nu insista asupra lucrurilor care „nu au mers”.
+
+**O întrebare grea: „Dacă mi-aș fi luat rămas-bun, prietenul meu ar mai fi supărat?”** Răspuns posibil: „Nu știu ce simte el. Știu că nu ai fost vinovat dacă nu s-a putut. Poți face acum un desen sau un mesaj pentru el. Hotărâm cu familia dacă îl trimitem.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Timpul meu poate fi un dar. Stau cu tine și te ascult. Ne jucăm puțin. Asta te bucură mai mult decât o jucărie.”
+
+**8–11 ani.** „Avem nevoie de timp pentru învățat, pentru joacă și pentru odihnă. Avem nevoie și de timp pentru oamenii dragi. Uneori suntem grăbiți și nu observăm un prieten. Zece minute de atenție adevărată pot conta mult. Dacă n-ai apucat să spui «la revedere», poți trimite și mai târziu un gând bun.”
+
+**Întrebare de discuție.** Ce ți-ar plăcea să faci dacă ai avea o oră doar pentru tine?
+
+**12 ani și peste.** Cum hotărăști cui îi dai timpul tău?
+
 ## Desfășurare
 
 ### 1. Timpul liber și pasiunea mea

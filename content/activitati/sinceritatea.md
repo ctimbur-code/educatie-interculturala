@@ -30,6 +30,39 @@ Adevăr, minciună și încredere, cu ajutorul lui Pinocchio și al proverbelor.
 - Identificarea unor trăsături morale definitorii ale persoanei (sinceritatea)
 - Manifestarea unor deprinderi de comportament moral-civic în contexte de viață din mediul cunoscut
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Adevărul construiește încrederea. Îl putem spune cu grijă, iar o greșeală se poate repara.
+
+**Teoria pe scurt.** **Sinceritatea** înseamnă să spui ce știi și ce simți cu adevărat. **Încrederea** este siguranța că te poți baza pe cineva; crește încet. Minciuna ascunde adevărul cu intenție. **Greșeala** și **fantezia** sunt altceva: copilul mic poate amesteca imaginația cu realitatea. Copiii mint des din teamă. Când adultul rămâne calm, adevărul devine mai ușor de spus. Un copil care greșește nu este „un mincinos”.
+
+**Egalitate și nediscriminare**
+
+- Nicio etnie și niciun grup nu este „mai mincinos”. Dacă auzi ideea, numește-o [[stereotip-prejudecata-discriminare|stereotip]] și explică de ce este falsă.
+- La **Proverbe**, copiii lucrează în limba pe care o aleg ei. Nu le atribui tu o „limbă maternă”. Alege proverbe fără jigniri la adresa vreunui grup.
+- Pune aceeași valoare pe toate limbile: scrie-le alăturat, cu traducere.
+
+**La ce să fii atent**
+
+- **„Cum pot fi recunoscuți cei care mint?”** poate duce la bănuieli. Nu există un semn sigur. Un copil care roșește sau evită privirea poate fi timid sau speriat.
+- Unii copii ascund unde se află un părinte sau de unde vin, pentru că așa li s-a cerut, din motive de siguranță. Aceasta este protecție. Nu insista.
+- Deosebește **secretul bun** (o surpriză) de **secretul care apasă** (cineva te rănește). Al doilea se spune unui adult.
+- **Bagheta Zânei:** permite „trec peste”, nu doar ajutorul unui coleg.
+
+**O întrebare grea: „Este rău să minți ca să nu superi pe cineva?”** Răspuns posibil: „Poți alege cuvinte blânde și adevărate. În loc de «Desenul e urât», spune «Îmi plac culorile. Aici nu am înțeles, îmi explici?» Nu trebuie să spui tot ce gândești, dar poți să nu minți.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Când spunem adevărul, prietenii au încredere în noi. Uneori ne e teamă să spunem că am greșit. E bine să spui: «Eu am făcut asta. Îmi pare rău. Ajut să repar.»”
+
+**8–11 ani.** „Încrederea se construiește ca un turn din cuburi: câte un adevăr pe rând. O minciună poate clătina turnul, dar îl putem repara. Spunem ce s-a întâmplat, ne cerem iertare și îndreptăm. Sinceritatea nu înseamnă să jignim. Iar dacă cineva îți cere să ascunzi ceva care te sperie, spune unui adult de încredere.”
+
+**Întrebare de discuție.** Ce te ajută să spui adevărul când ai greșit?
+
+**12 ani și peste.** Când este bine să păstrezi un secret și când trebuie să îl spui?
+
 ## Desfășurare
 
 ### 1. Pinocchio și Zâna

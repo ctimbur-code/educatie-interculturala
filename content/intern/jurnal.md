@@ -42,3 +42,9 @@ Se adaugă doar la final. Format: `## [AAAA-LL-ZZ] operație | titlu`.
 - Cerut de Cristina: educația nonformală ca instrument de implementare a educației interculturale.
 - Pagină nouă: educatia-nonformala. Secțiune nouă, „Din joc în învățare”, în toate cele 48 de activități și în pachete.
 - Rămas de făcut: profesorul ca facilitator, legătura cu școala și comunitatea, scenariile.
+
+## [2026-12-24] teorie | Modulele 2–7
+
+- Cele 41 de activități din modulele 2–7 au secțiunile „Pentru profesor” și „Pe înțelesul copiilor”. Toate cele 48 de activități au acum teorie.
+- Punctele sensibile din ghid sunt adunate în [[observatii-asupra-surselor|Observații asupra surselor]].
+- Rămas de făcut: scenariile, conceptele fără teorie extinsă (valori, curaj, comunicare, emoții și altele), dicționarul pentru copii.

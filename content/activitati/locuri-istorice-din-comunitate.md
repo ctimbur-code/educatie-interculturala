@@ -30,6 +30,40 @@ Un proiect de cercetare locală, realizat în două întâlniri: teren și produ
 - Identificarea unor elemente relevante pentru apartenența la diferite comunități (locală, națională, europeană)
 - Descoperirea locurilor istorice ale comunității
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Istoria unui loc are mai multe voci. Un cercetător bun le caută și pe cele care lipsesc.
+
+**Teoria pe scurt.** **Patrimoniul cultural** cuprinde ce am primit de la cei dinainte și vrem să păstrăm: clădiri, monumente, obiecte, dar și povești. O **sursă** este locul din care aflăm ceva: un document, o fotografie, o persoană. **Memoria** este felul în care oamenii își amintesc trecutul; doi oameni pot povesti diferit același lucru. De aceea comparăm mai multe surse. Apartenența la o [[apartenenta-si-comunitate|comunitate]] se construiește și prin povești în care te regăsești.
+
+**Egalitate și nediscriminare**
+
+- Alege și locuri legate de comunități diferite: o școală, o piață, un cimitir vechi, un lăcaș de cult al unei minorități, o casă de meșteșugar.
+- Întreabă: „Cine a construit? Cine a trăit aici? Despre cine nu scrie nimic?” Caută și povești despre femei și copii.
+- Copiii noi în localitate pot cerceta și un loc din localitatea de unde vin, dacă doresc.
+- Verifică dacă vizita este accesibilă: drum, trepte, cost, limbă, haine potrivite.
+
+**La ce să fii atent**
+
+- **Monumentele eroilor** amintesc de război și moarte. Anunță copiii dinainte și oferă un alt loc celor care preferă.
+- La lăcașurile de cult explică regulile înainte. Nimeni nu este obligat să participe la rugăciune.
+- La interviuri, copiii merg cu un adult și cer acord înainte de a înregistra sau fotografia. Nu publica fotografii cu copii.
+- Ce găsesc pe internet se verifică la bibliotecă sau la muzeu.
+
+**O întrebare grea: „De ce spune bunica altceva decât scrie în carte?”** Răspuns posibil: „Bunica povestește ce a trăit ea. Cartea adună mai multe izvoare. Fiecare poate ști ceva ce celălalt nu știe și fiecare poate greși. Notează ambele variante și întreabă mai departe.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Casele vechi și pietrele au povești. Noi suntem detectivi. Întrebăm, privim și ascultăm. Apoi povestim și altora.”
+
+**8–11 ani.** „Un loc istoric ne leagă de oamenii care au trăit înaintea noastră. Ca să îi aflăm povestea, folosim surse: cărți, fotografii și amintiri. O singură sursă nu ajunge. Întreabă-te și cine lipsește din poveste. Poate acolo au trăit oameni care vorbeau mai multe limbi.”
+
+**Întrebare de discuție.** Dacă locul acesta ar putea vorbi, ce ne-ar întreba?
+
+**12 ani și peste.** Cine hotărăște ce este important să ne amintim?
+
 ## Desfășurare
 
 ### 1. Tinerii cercetători

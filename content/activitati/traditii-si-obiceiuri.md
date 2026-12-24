@@ -34,6 +34,41 @@ Tradițiile ucrainene și moldovenești, puse alături.
 - Identificarea unor elemente relevante pentru apartenența la diferite comunități (locală, națională, europeană)
 - Manifestarea receptivității față de mesajele exprimate prin limbaj plastic, artistic
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Tradițiile spun povești despre oameni. Ele se transmit, se schimbă și se împrumută.
+
+**Teoria pe scurt.** **Tradiția** este ceva transmis de la o generație la alta: un cântec, un meșteșug, o sărbătoare. **Obiceiul** este un mod obișnuit de a face ceva într-o familie sau într-o comunitate. **Patrimoniul cultural imaterial** cuprinde asemenea practici, cunoștințe și meșteșuguri pe care o comunitate le recunoaște ca ale sale. Nicio tradiție nu este identică în toate familiile. Vezi [[traditii-si-etnii|Tradiții și etnii]].
+
+**Egalitate și nediscriminare**
+
+- La **Puzzle cu tradiții**, pune imaginile amestecat, fără o parte „a noastră” și una „a lor”.
+- Spune „unele familii din Ucraina”, „în unele sate din Moldova”, nu „ucrainenii” sau „moldovenii fac”.
+- Adaugă imagini ale comunităților care lipsesc: găgăuzi, bulgari, romi, ruși și altele.
+- Prezintă oamenii și în viața de azi, nu doar în costum popular.
+- Nu cere unui copil să explice tradițiile „poporului său”. Întreabă tot grupul cine dorește.
+
+**La ce să fii atent**
+
+- **„Ce obiceiuri se respectă în familia ta?”** poate atinge o despărțire sau un doliu. Permite și un obicei al grupului sau unul inventat.
+- Unele obiceiuri au sens religios. Le descrii, fără să ceri copiilor să participe la un ritual.
+- **Meșteri populari:** nu toți au acasă vase tradiționale. Folosește fotografii sau obiecte de la muzeu.
+- În jurul unor mâncăruri sau obiceiuri există dispute despre origine. Poți spune că mai multe popoare le păstrează.
+
+**O întrebare grea: „De ce au ei obiceiuri ciudate?”** Răspuns posibil: „Ne pare ciudat ce vedem prima dată. Și obiceiurile noastre pot surprinde pe altcineva. În loc de «ciudat», putem spune «nou pentru mine» și putem întreba ce înseamnă.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Tradiția este un dar de la bunici și străbunici. Poate fi un cântec, o rețetă sau un joc. Fiecare familie are darurile ei. Când le arătăm, ne bucurăm împreună.”
+
+**8–11 ani.** „Tradițiile seamănă cu o ștafetă: cineva le primește, le păstrează și le dă mai departe. Pe drum, ele se mai schimbă. Vasele de lut, broderiile sau colindele se găsesc la mai multe popoare, cu forme diferite. Când comparăm tradițiile, nu căutăm câștigătorul. Căutăm povestea fiecăreia.”
+
+**Întrebare de discuție.** Ce tradiție nouă ar putea începe grupul nostru?
+
+**12 ani și peste.** O tradiție care nedreptățește pe cineva trebuie păstrată sau schimbată? Cum?
+
 ## Desfășurare
 
 ### 1. Puzzle cu tradiții

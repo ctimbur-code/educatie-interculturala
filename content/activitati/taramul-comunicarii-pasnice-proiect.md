@@ -32,6 +32,39 @@ Grupul își stabilește propriile reguli de ascultare activă.
 - Exprimarea adecvată a emoțiilor în interacțiunea cu copii și adulți cunoscuți în situații variate
 - Explorarea unor elemente de ascultare activă, de comunicare și relaționare cu ceilalți
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Regulile făcute împreună ne ajută să vorbim și atunci când nu suntem de acord.
+
+**Teoria pe scurt.** **Comunicarea pașnică** înseamnă să spui ce simți și ce ai nevoie fără amenințări și jigniri. [[ascultare-activa|Ascultarea activă]] înseamnă să fii atent, să lași omul să termine și să verifici dacă ai înțeles. O **regulă comună** este dreaptă când toți au putut participa la alegerea ei și se aplică și adultului. Pacea nu înseamnă tăcere: și cel nedreptățit trebuie să poată vorbi. Vezi [[convietuire-pasnica|Conviețuire pașnică]].
+
+**Egalitate și nediscriminare**
+
+- „Îl privesc în ochi” este una dintre piesele puzzle-ului. Adaugă varianta: „îi arăt că ascult, în felul meu”. Nu toți copiii se simt bine cu privirea directă.
+- Reguli scrise în toate limbile grupului, cu un desen lângă fiecare, îi includ și pe cei care nu citesc.
+- Verifică dacă un copil mai tăcut a propus și el o regulă. Întreabă-l separat, dacă îi este mai ușor.
+- Evită regula „vorbim doar română”. Copiii pot folosi și limba lor pentru a gândi și a se ajuta.
+
+**La ce să fii atent**
+
+- La împărțirea rolurilor, rotește-le: cine desenează, cine scrie, cine prezintă.
+- Dacă un grup se ceartă, ajută-l să numească nevoia fiecăruia. Este chiar tema proiectului.
+- **Borcanul emoțiilor:** nu citi și nu ghici public ale cui sunt desenele.
+
+**O întrebare grea: „De ce să ascult regula, dacă el nu o ascultă?”** Răspuns posibil: „Ai dreptate că regula trebuie să fie pentru toți. Hai să vorbim cu el și să vedem ce îl încurcă. Dacă regula nu merge, o schimbăm împreună.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Pe tărâmul nostru, cuvintele nu înțeapă. Când unul vorbește, ceilalți îl așteaptă. Dacă ne supărăm, spunem: «Nu îmi place asta.»”
+
+**8–11 ani.** „Comunicarea pașnică nu înseamnă că suntem mereu de acord. Înseamnă că ne spunem părerea fără să rănim. Ajută o formulă simplă: «Eu simt… când… și aș vrea…». Regulile grupului sunt ca semnele de circulație: ne feresc de ciocniri. Le putem schimba dacă nu sunt drepte.”
+
+**Întrebare de discuție.** Ce regulă ne lipsește?
+
+**12 ani și peste.** Se poate face pace dacă unul dintre cei doi nu a fost ascultat?
+
 ## Desfășurare
 
 ### 1. Tărâmul comunicării pașnice

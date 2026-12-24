@@ -33,6 +33,39 @@ Respectul ca practică zilnică: spațiu personal, limbaj, rezolvarea conflictel
 - Cooperarea cu ceilalți pentru rezolvarea unor sarcini simple de lucru, manifestând respect, prietenie și solidaritatea cu cei din jur
 - Explorarea calității de persoană pe care o are orice om
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Respectul înseamnă să asculți și să ții cont de limitele celuilalt. Conflictul se poate rezolva fără să rănim.
+
+**Teoria pe scurt.** [[respect|Respectul]] recunoaște că celălalt are aceeași valoare ca mine. **Limita personală** arată ce accept și ce nu accept, mai ales la atingere și apropiere. **Consimțământul** este un „da” liber; tăcerea nu este un „da”. **Conflictul** este o neînțelegere între nevoi sau păreri și poate fi rezolvat prin [[rezolvarea-conflictelor|discuție]]. [[bullying|Bullyingul]] este altceva: se repetă, rănește cu intenție și există un dezechilibru de putere. Acolo nu cerem compromis, ci oprim comportamentul.
+
+**Egalitate și nediscriminare**
+
+- Distanța confortabilă diferă de la om la om. Nu spune „în cultura lor se stă mai aproape”. Întreabă copilul din fața ta.
+- La **Respectul în familie**, permite și alte familii: un părinte, bunici, tutore, frați. Nu fixa sarcini „de mamă” și „de tată”.
+- Unele forme de respect diferă: privitul în ochi sau strânsul mâinii. Lipsa lor nu înseamnă lipsă de respect.
+
+**La ce să fii atent**
+
+- **Cum rezolvă animalele conflictele:** niciun animal nu este „copilul rău”. Fiecare folosește strategii diferite, după situație. Retragerea este corectă când ești în pericol.
+- **Jurnalul dublu:** ghidul cere foi anonime, apoi recunoașterea autorului. Renunță la ghicit. Citește tu doar situații care nu pot fi legate de cineva.
+- **Roșu, verde:** când un copil spune „Roșu!”, toți se opresc imediat. Nu cere explicații.
+- **Respectul în familie:** nu cere scene din viața reală. Dacă un copil dezvăluie violență, ascultă, nu interoga și urmează procedura de protecție a instituției.
+
+**O întrebare grea: „Trebuie să respect pe cineva care m-a jignit?”** Răspuns posibil: „Nu trebuie să accepți jignirea. Poți spune «Oprește-te» și poți cere ajutor. Respect înseamnă aici să nu jignești înapoi. Nu înseamnă să taci sau să fii prieten cu el.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „În jurul tău este un balon nevăzut. Nimeni nu intră fără voie. Și ceilalți au un balon. Întrebăm: «Pot să te iau în brațe?» Dacă aude «nu», prietenul se oprește.”
+
+**8–11 ani.** „Respectul se vede în lucruri mici: asculți până la capăt, ceri voie, te oprești la «nu». Uneori doi prieteni vor lucruri diferite. Acesta este un conflict și se poate rezolva vorbind. Dacă însă cineva te rănește mereu și ți-e teamă, nu mai este un conflict obișnuit. Spune-i unui adult.”
+
+**Întrebare de discuție.** Cum îți dai seama că un coleg nu se simte bine, chiar dacă nu spune nimic?
+
+**12 ani și peste.** Poți respecta un om și să nu fii de acord cu el? Dă un exemplu.
+
 ## Desfășurare
 
 ### 1. Cum rezolvă animalele conflictele

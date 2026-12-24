@@ -33,6 +33,39 @@ Ce face o comunitate când cineva trece printr-o situație grea.
 - Deosebirea comportamentelor prosociale de cele antisociale
 - Aplicarea normelor de conduită prosociale în viața cotidiană
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Solidaritatea înseamnă să fim alături de cineva ca egali și să îl întrebăm ce îi trebuie.
+
+**Teoria pe scurt.** [[solidaritate-si-altruism|Solidaritatea]] este sprijinul dintre oameni care simt că au o răspundere comună. **Caritatea** oferă un ajutor de la cel care are către cel care nu are. **Solidaritatea** merge mai departe: caută împreună o soluție și respectă hotărârile celui ajutat. **Resursele** nu sunt doar bani: și timpul, o informație sau compania ajută. Oricine poate avea nevoie de ajutor într-o zi și poate ajuta în alta.
+
+**Egalitate și nediscriminare**
+
+- Nu lega nevoia de ajutor de o etnie sau de statutul de refugiat. Pune pe **Panoul solidarității** și fapte făcute de copii și familii refugiate, romi sau persoane cu dizabilități.
+- Nu afișa numele sau fotografia celui ajutat fără acordul lui și al familiei.
+- Colectele din clasă pot rușina. Contribuția trebuie să fie liberă și fără liste cu sume.
+
+**La ce să fii atent**
+
+- **Incendiul de la vecini** vorbește despre foc, spaimă și lucruri pierdute. Pentru copiii care și-au pierdut casa, textul poate fi greu. Citește-l înainte. Îl poți înlocui cu o inundație mică în bibliotecă, unde vecinii salvează cărțile.
+- Copiii nu trebuie să stingă un foc. Spune: „Ieși, îndepărtează-te și sună la 112.”
+- **Interviul** întreabă când ai avut nevoie de ajutor. Propune întrebarea „Cum ai ajutat pe cineva?” și permite un interviu cu un personaj.
+- Ghidul amintește de demonstrații împotriva războiului. Vorbește despre dorința de pace, fără imagini de război.
+
+**O întrebare grea: „De ce îi ajutăm pe ei și pe noi nu?”** Răspuns posibil: „Întrebarea ta este importantă. Și tu ai dreptul la ajutor. Uneori cineva are nevoie urgentă, dar asta nu îi face pe ceilalți mai puțin importanți. Spune-mi ce ți-ar fi de folos.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Când o cutie este grea, o ducem împreună. Așa este solidaritatea. Azi te ajut eu. Mâine mă ajuți tu. Întreb: «Ce îți trebuie?»”
+
+**8–11 ani.** „Solidaritatea înseamnă «suntem împreună în asta». Nu privim de sus pe cel aflat la greu. Îl întrebăm ce îi trebuie și facem ce putem. Uneori omul are nevoie de haine, alteori de un prieten sau de liniște. Și cel ajutat are ceva de oferit.”
+
+**Întrebare de discuție.** Ce putem oferi fără bani?
+
+**12 ani și peste.** Când schimbă ajutorul o situație și când doar o amână?
+
 ## Desfășurare
 
 ### 1. Incendiul de la vecini

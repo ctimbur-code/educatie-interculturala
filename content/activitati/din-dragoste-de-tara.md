@@ -31,6 +31,40 @@ Apartenența la o țară și la o comunitate, împreună cu regulile care fac po
 - Identificarea unor elemente relevante pentru apartenența la diferite comunități (locală, națională, europeană)
 - Explorarea unor norme morale care reglementează relațiile cu ceilalți oameni
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Îți poți iubi țara și poți respecta țara altcuiva. Dragostea de țară se vede în grija pentru oameni.
+
+**Teoria pe scurt.** **Cetățenia** este legătura juridică dintre o persoană și un stat, cu drepturi și obligații. [[etnie|Etnia]] ține de origine, limbă și tradiții și este altceva. **Patriotismul** înseamnă atașament față de țară. Nu cere să crezi că alte țări sau popoare valorează mai puțin. **Regulile comune** ne ajută să trăim împreună când se aplică tuturor la fel. Vezi și [[convietuire-pasnica|Conviețuire pașnică]].
+
+**Egalitate și nediscriminare**
+
+- La **Ziua Țărilor**, nu împărți țările după originea copiilor. Tragerea la sorți, ca în jurnalul Anei, este potrivită, iar cine dorește poate alege țara sa.
+- Nu cere răspunsuri despre locul nașterii părinților și bunicilor. Întreabă: „Ce țară cunoști sau ai vrea să cunoști?”
+- La **Țara imaginară**, adaugă o cerință: fiecare lege trebuie să fie dreaptă și pentru un locuitor nou, un copil și o persoană în scaun rulant.
+- La **Primarul și arhitectul**, spune și „primărița”, „arhitecta”. Orice copil poate primi orice rol.
+
+**La ce să fii atent**
+
+- **Ziua Țărilor** vorbește despre Ucraina ca despre „casa mea”. Un copil refugiat poate fi mândru sau trist. Nu îi cere să completeze povestea.
+- Dacă apar discuții despre război sau politică, revino la oameni și la reguli drepte. Nu căuta vinovați printre copii.
+- **Bună dimineața, domnule fermier!** folosește legarea la ochi. Permite ochii închiși și renunță la învârtire pentru cine nu o dorește.
+- **Cu mașina prin oraș:** folosește un semnal vizual, nu un sunet brusc.
+
+**O întrebare grea: „Care țară este cea mai bună?”** Răspuns posibil: „Nu există un clasament al țărilor. Fiecare are locuri frumoase, oameni buni și lucruri de îndreptat. Poți spune ce iubești la a ta fără să o vorbești de rău pe a altuia.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „O țară este ca o casă foarte mare. Oamenii din ea au reguli și grijă unii de alții. Tu iubești casa ta. Prietenul tău o iubește pe a lui. Amândoi aveți dreptate.”
+
+**8–11 ani.** „A-ți iubi țara nu înseamnă doar să știi steagul și imnul. Înseamnă să ai grijă de locuri și de oamenii care trăiesc aici, oricare ar fi limba lor. Unii copii iubesc două țări: una în care s-au născut și una în care trăiesc. O regulă este dreaptă dacă îi apără pe toți, nu doar pe unii.”
+
+**Întrebare de discuție.** Ce lege ar trebui să aibă orice țară, ca toți copiii să fie în siguranță?
+
+**12 ani și peste.** Cum deosebești dragostea de țară de disprețul față de altele?
+
 ## Desfășurare
 
 ### 1. Ziua Țărilor

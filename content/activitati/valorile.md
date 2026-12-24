@@ -34,6 +34,40 @@ Copiii numesc valorile după care se ghidează și găsesc ce au în comun ca gr
 - Cultivarea înțelegerii și respectului pentru toate popoarele, cultura, valorile, modul de viață, a respectului pentru cultura etnică
 - Dezvoltarea relațiilor armonioase între membrii grupurilor etnice distincte (refugiați)
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Valorile sunt lucrurile pe care le socotim importante. Ele se văd în alegeri, nu doar în cuvinte.
+
+**Teoria pe scurt.** O [[valori|valoare]] este o idee despre ce este bun și important, de exemplu dreptatea sau grija. Ea ne ajută să alegem. **Norma** este regula care pune o valoare în practică: din „respect” vine regula „nu ne întrerupem”. **Preferința** este altceva: îmi place albastrul, dar nu îi cer nimănui să îl aleagă. Oamenii din culturi diferite împart multe valori, dar le pot exprima diferit. Demnitatea și drepturile fiecăruia rămân limita comună.
+
+**Egalitate și nediscriminare**
+
+- Nicio etnie și nicio religie nu are „valori mai bune”. Dacă apare ideea, cere un exemplu din fiecare comunitate pentru aceeași valoare.
+- La **Soarele Valorilor**, ghidul cere culorile drapelului țării natale. Lasă fiecare copil să își aleagă culorile, ca nimeni să nu fie nevoit să își arate originea.
+- La **Compară alegerile făcute**, spune că asocierea dintre culori și calități este o convenție a jocului. În alte culturi, culorile pot însemna altceva.
+- La **Fântâna**, personajul este „frumoasă și harnică”. Întreabă și despre curaj, umor și răbdare, la fete și la băieți.
+
+**La ce să fii atent**
+
+- **Cubul valorilor** pune „frica” lângă defecte. Înlocuiește cuvântul. Frica este o emoție, nu un defect.
+- **Etichete:** spune „o faptă leneșă”, nu „un copil leneș”.
+- **Discutarea valorilor** propune „o problemă cu care te confrunți” și „ceva ce puțini cunosc despre tine”. Fă aceste teme opționale sau scoate-le.
+- **Eu sunt un VIP:** ajută copilul care nu găsește nimic bun de scris despre sine. Un coleg sau tu puteți propune o calitate reală.
+
+**O întrebare grea: „Dacă familia mea crede altceva decât a lui, cine are dreptate?”** Răspuns posibil: „Familiile pot crede lucruri diferite și pot fi amândouă bune. Întrebarea este dacă ideea respectă toți oamenii. Putem vorbi despre ea fără să râdem unii de alții.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „O valoare este ca o lumină din inimă. Ea ne arată drumul. Când împarți o jucărie, se vede bunătatea. Când spui adevărul, se vede sinceritatea.”
+
+**8–11 ani.** „Valorile sunt lucrurile importante după care facem alegeri: dreptatea, prietenia, grija. Nu ajunge să le scriem pe un afiș. Dacă spun că prețuiesc dreptatea, trebuie să fiu corect și când pierd la joc. Oamenii pot vorbi limbi diferite și pot avea aceleași valori.”
+
+**Întrebare de discuție.** Ce faptă de azi a arătat o valoare importantă pentru tine?
+
+**12 ani și peste.** Ce faci când două valori se ciocnesc, de exemplu sinceritatea și grija de a nu răni?
+
 ## Desfășurare
 
 ### 1. Soarele Valorilor

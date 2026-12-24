@@ -31,6 +31,40 @@ Copiii construiesc un teatru de umbre și pun în scenă întâlnirea dintre Cur
 - Identificarea unor trăsături morale definitorii ale persoanei (curajul)
 - Manifestarea unor deprinderi de comportament moral-civic în contexte de viață din mediul cunoscut
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Oamenii nu sunt „curajoși” sau „lași”. Oricine se poate teme și oricine poate face un pas.
+
+**Teoria pe scurt.** **Lașitate** numim, de obicei, faptul de a lăsa pe altcineva la greu, deși ai putea ajuta fără să te pui în pericol. Cuvântul judecă omul, nu fapta, și rănește. Înghețul, fuga sau tăcerea în fața pericolului sunt reacții firești ale corpului. **Eticheta** este un cuvânt lipit de un om, ca și cum ar fi numai atât. Teatrul ajută pentru că vorbește personajul, nu copilul. Vezi [[curaj|Curaj]] și [[exprimare-artistica|Exprimare artistică]].
+
+**Egalitate și nediscriminare**
+
+- Personajul temător nu primește trăsături ale unei etnii, un accent, o dizabilitate sau un gen anume.
+- Schimbați rolurile, ca fiecare copil să joace și personajul care se teme.
+- Un copil care nu vorbește încă româna poate mânui păpușa, poate face muzica sau poate juca în limba lui.
+
+**La ce să fii atent**
+
+- Poți numi personajele „Curaj” și „Teamă”. Copiii înțeleg mai ușor și nimeni nu este insultat.
+- Încheie povestea cu un sprijin reciproc: Curajul învață atenția, Teama învață un pas mic. Fără bătaie sau pedeapsă.
+- **Întunericul** poate speria. Păstrează o lumină și ușa accesibilă. Anunță când stingi.
+- Alege muzică fără sunete bruște, sirene sau explozii.
+- Nu asocia lașitatea cu plecarea din război, nici în glumă.
+
+**O întrebare grea: „Eu am fugit când m-au împins. Sunt laș?”** Răspuns posibil: „Nu. Te-ai ferit de un pericol și ai făcut bine. Vina este a celui care împinge. Acum contează să fii în siguranță. Îmi spui ce s-a întâmplat?” Continuă discuția separat și aplică procedura instituției.
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Umbra mică se teme. Umbra mare îi dă mâna. Împreună fac un pas. Și umbra mare s-a temut cândva.”
+
+**8–11 ani.** „În teatrul nostru, Curajul și Teama stau de vorbă. Teama spune: «Ai grijă!» Curajul spune: «Hai să încercăm!» Avem nevoie de amândouă. Dacă numim pe cineva «laș», îi punem o etichetă și nu mai vedem omul. Mai bine îl întrebăm: «Ce te-ar ajuta?»”
+
+**Întrebare de discuție.** Ce își pot spune Curajul și Teama ca să devină prieteni?
+
+**12 ani și peste.** De ce se schimbă un om când toți îi pun aceeași etichetă?
+
 ## Desfășurare
 
 ### 1. Construim teatrul de umbre

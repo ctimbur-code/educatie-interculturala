@@ -33,6 +33,39 @@ Diferența dintre a te gândi doar la tine și a-i sprijini pe alții.
 - Deosebirea comportamentelor prosociale de cele antisociale
 - Aplicarea normelor de conduită prosociale în viața cotidiană
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Putem avea grijă și de alții, și de noi. Altruismul nu cere să ne punem în pericol.
+
+**Teoria pe scurt.** **Altruismul** înseamnă să faci bine altcuiva fără să aștepți o răsplată. **Egoismul** înseamnă să urmărești doar interesul tău, chiar dacă îi rănești pe alții. **Grija de sine** este altceva: te odihnești, spui „nu”, ceri ajutor. **Copiii mici** învață încet să împartă; dorința de a păstra o jucărie este firească. Un om nu este „altruist” sau „egoist” pentru totdeauna: faptele se pot schimba. Vezi [[solidaritate-si-altruism|Solidaritate și altruism]].
+
+**Egalitate și nediscriminare**
+
+- Fetelor li se cere uneori mai des să cedeze. Cere generozitate și grijă la fel de la toți.
+- În **Sprijin oamenii din comunitatea mea**, bătrânii nu sunt doar neajutorați. Creează scene în care ei învață sau ajută pe alții.
+- Un copil care are puțin poate păstra cu grijă ce are. Nu îl numi egoist.
+
+**La ce să fii atent**
+
+- Textul din ghid amintește de un **cutremur** și de oameni sub dărâmături. Omite pasajul dacă în grup sunt copii care au trecut prin bombardamente.
+- Definiția din ghid vorbește despre „asumarea unui risc”. Spune copiilor clar: treaba lor este să cheme un adult, nu să se pună în pericol.
+- **101 dalmațieni** conține răpirea puilor și urmărire. Vizionează secvența înainte și alege una liniștită.
+- Nu cere copiilor să numească egoiști din familie sau din clasă.
+
+**O întrebare grea: „Sunt egoist dacă nu vreau să îmi dau jucăria?”** Răspuns posibil: „Nu neapărat. Unele lucruri sunt dragi și le poți păstra. Poți spune: «Aceasta este specială, dar îți dau alta.» Egoist ar fi să nu îți pese deloc de celălalt.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Am două mere. Îți dau unul. Mă bucur și eu, te bucuri și tu. Uneori spun: «Acum am nevoie de odihnă.» Și asta este bine.”
+
+**8–11 ani.** „Altruism înseamnă să faci un bine fără să întrebi «Eu ce primesc?». Nu trebuie să dai tot ce ai. Să ai grijă de tine nu este egoism. Egoism este când iei locul, timpul sau lucrurile altora și nu îți pasă. Dacă cineva este în pericol, cel mai bun ajutor este să chemi repede un adult.”
+
+**Întrebare de discuție.** Ce ai putea dărui mâine fără să cumperi nimic?
+
+**12 ani și peste.** Mai este altruism dacă ne bucurăm că am ajutat?
+
 ## Desfășurare
 
 ### 1. De ce au ajutat câinii?
