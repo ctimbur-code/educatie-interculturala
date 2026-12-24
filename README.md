@@ -14,9 +14,9 @@ Site: https://nudoarmetudor.github.io/educatie-interculturala
 
 Codul Quartz nu este în depozit: îl descarcă [acțiunea oficială](https://quartz.jzhao.xyz/github-action), la versiunea fixată în `deploy.yml`.
 
-## Activarea publicării (o singură dată)
+## Drepturi
 
-În **Settings → Pages**, la **Source**, alegeți **GitHub Actions**.
+Licența MIT din `LICENSE` acoperă doar configurarea și stilurile site-ului. Textele, ilustrațiile și documentele din `content/`, precum și logourile, aparțin titularilor lor.
 
 ## Previzualizare locală
 
