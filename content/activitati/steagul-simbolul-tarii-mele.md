@@ -33,6 +33,40 @@ Steagurile și stemele ca simboluri ale apartenenței, inclusiv ale minorități
 - Identificarea unor elemente relevante pentru apartenența la diferite comunități (locală, națională, europeană)
 - Explorarea unor norme morale care reglementează relațiile cu ceilalți oameni
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Un simbol are înțelesul pe care i-l dau oamenii. Îl putem respecta chiar dacă nu este al nostru.
+
+**Teoria pe scurt.** Un **simbol** este un semn care ține locul unei idei. **Drapelul** și **stema** sunt simboluri oficiale. Un drapel poate reprezenta un stat, o regiune sau un popor fără stat propriu. De aceea nu fiecare steag înseamnă o țară. Același simbol poate trezi mândrie, dor sau teamă, după experiența fiecăruia. Vezi [[identitate|Identitate]] și [[etnie|Etnie]].
+
+**Egalitate și nediscriminare**
+
+- Prezintă toate steagurile la aceeași mărime și cu același ton. Întreabă înainte ce comunități există în localitate.
+- Nu da fiecărui copil „steagul lui”. Lasă-l să aleagă orice steag vrea să deseneze.
+- Ghidul propune premii pentru cel mai frumos steag. Copiii pot înțelege că se notează țările. O expoziție fără clasament este mai potrivită.
+- La **Steagul nostru**, verifică să existe în desen câte o idee de la fiecare membru al echipei.
+
+**La ce să fii atent**
+
+- Unele steaguri pot fi dureroase pentru copiii afectați de război. Alege-le dinainte și nu insista dacă un copil refuză să lucreze cu unul.
+- **Răpirea steagului** seamănă cu o luptă pentru teritoriu. Folosește un obiect neutru, de exemplu o eșarfă, și numește echipele după culori, nu după țări.
+- Filmul despre steaguri trebuie văzut integral înainte de activitate.
+- Dacă un copil batjocorește un steag, oprește gestul calm și explică de ce rănește.
+
+**O întrebare grea: „De ce nu pot desena steagul unei țări care face război?”** Răspuns pentru profesor: ascultă întâi motivul copilului. Poți spune: „Pentru unii colegi, steagul acesta doare acum. Un copil nu este vinovat de ce hotărăsc conducătorii. Hai să alegem azi simboluri cu care ne simțim toți în siguranță.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Steagul este un semn. El spune: «Aceștia suntem noi». Culorile lui au o poveste. Putem face și noi un steag, cu câte puțin de la fiecare.”
+
+**8–11 ani.** „Un simbol spune mult cu puțin: o culoare, o formă, un animal. Steagurile și stemele sunt simboluri. Oamenii țin la ele pentru că le amintesc de locuri și de cei dragi. Dacă nu cunoști un steag, poți întreba ce înseamnă. Respecți simbolul altcuiva pentru că respecți omul.”
+
+**Întrebare de discuție.** Ce culoare și ce semn ar spune ceva adevărat despre grupul nostru?
+
+**12 ani și peste.** Cum poate un simbol să unească oamenii și când îi poate despărți?
+
 ## Desfășurare
 
 ### 1. Steagurile

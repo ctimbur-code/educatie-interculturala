@@ -31,6 +31,38 @@ Zilele de naștere, muzica și apa leagă anotimpurile de povestea fiecăruia.
 - Exprimarea ideilor și trăirilor personale prin utilizarea elementelor de limbaj artistico-plastic
 - Participarea la activități integrate adaptate nivelului de vârstă, în care se asociază elemente de exprimare vizuală, muzicală, verbală, kinestezică
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Toți trăim trecerea timpului, dar o sărbătorim diferit. Fiecare copil contează, și fără petrecere.
+
+**Teoria pe scurt.** **Calendarul** este un mod de a măsura timpul. În lume există mai multe calendare, iar unele sărbători cad în zile diferite. Anotimpurile nu arată la fel peste tot pe Pământ. **Ritualul** este un gest repetat, cu un înțeles pentru un grup, de exemplu stinsul lumânărilor. Unele familii nu sărbătoresc ziua de naștere, din credință, obicei sau lipsă de bani. Vezi [[traditii-si-etnii|Tradiții și etnii]].
+
+**Egalitate și nediscriminare**
+
+- Ghidul propune să discutați ce cadouri au primit copiii. Renunță la întrebare. Ea arată diferențe de bani.
+- Întreabă: „Ce ar face o zi frumoasă, fără să cumpărăm nimic?”
+- Dacă un copil nu vrea să spună data nașterii, poate alege anotimpul preferat.
+- La **Dirijorul**, amestecă muzica din mai multe țări și lasă pe rând copiii să dirijeze.
+
+**La ce să fii atent**
+
+- Zilele de naștere pot aminti de un părinte absent sau de o zi petrecută în pericol. Copilul poate vorbi despre altă zi.
+- Lista completă cu nume și date de naștere este informație personală. Pe **copac**, scrie doar prenumele și anotimpul.
+- **Anotimpurile** de Vivaldi au furtuni puternice. Pornește cu volum mic și alege o parte liniștită.
+- La echipele după anotimp, unele pot fi foarte mici. Echilibrează-le.
+
+**O întrebare grea: „De ce el nu face petrecere? Nu îl iubesc părinții?”** Răspuns posibil: „Familiile arată iubirea în multe feluri. Unele fac petrecere, altele nu, din motive ale lor. Nu îi cerem să ne explice. Noi îi putem spune oricând că ne bucurăm că este aici.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Vine primăvara, apoi vara. Vine toamna, apoi iarna. Și noi creștem. Astăzi ne bucurăm că suntem aici, împreună.”
+
+**8–11 ani.** „Anotimpurile se schimbă, iar oamenii le sărbătoresc diferit. Unii au petreceri cu tort, alții aprind o lumânare sau stau liniștiți cu familia. Unii nu sărbătoresc ziua de naștere și este în regulă. O zi devine specială prin grijă, nu prin cadouri.”
+
+**Întrebare de discuție.** Ce obicei fără bani am putea avea pentru fiecare copil din grup?
+
 ## Desfășurare
 
 ### 1. Graficul zilelor de naștere

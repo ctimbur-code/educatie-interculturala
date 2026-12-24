@@ -31,6 +31,41 @@ Hărțuirea între copii: cum o recunoști, cui spui și cum ajuți.
 - Deosebirea comportamentelor prosociale de cele antisociale
 - Aplicarea normelor de conduită prosociale în viața cotidiană
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Bullyingul nu este o ceartă și nu este vina celui rănit. Oricine îl vede poate cere ajutor.
+
+**Teoria pe scurt.** [[bullying|Bullyingul]] este un comportament ostil, repetat, cu un dezechilibru de putere: unul sau mai mulți rănesc pe cineva care se apără greu. Poate fi prin vorbe, izolare, lovire, stricarea lucrurilor sau pe internet. **Conflictul** este o neînțelegere în care ambii se pot apăra. **Martorii** văd ce se întâmplă; reacția lor contează mult. A spune unui adult nu este „pâră”: pâra vrea să aducă necazuri, cererea de ajutor vrea să oprească răul.
+
+**Egalitate și nediscriminare**
+
+- Ilinca nu este hărțuită „din cauza” hainelor sau a pantofilor. Este hărțuită pentru că alții au ales să o rănească și nimeni nu i-a oprit.
+- Luiza era colegă nouă. Precizează că un copil nou nu este un pericol. Adesea, copiii noi sunt cei excluși.
+- Când atacul se leagă de etnie, limbă, religie, sex sau dizabilitate, este și [[stereotip-prejudecata-discriminare|discriminare]]. Numește-l astfel.
+- Copilul care rănește are nevoie de limite și de sprijin, nu de umilire.
+
+**La ce să fii atent**
+
+- **Povestea Ilincăi** poate fi și povestea unui copil din sală. Anunță tema, nu cere mărturii și spune cui se poate adresa cineva după oră.
+- **„Cu ce personaj te asemeni?”** poate expune un copil. Întreabă: „Ce ar fi putut face fiecare personaj?”
+- Finalul este rapid: hărțuirea încetează imediat. În realitate, adulții verifică zile și săptămâni.
+- Nu organiza împăcarea față în față și nu cere îmbrățișări. Oprește fapta, asigură siguranța, vorbește separat cu copiii și anunță conducerea.
+- Bullyingul nu se rezolvă spunând copilului să îl ignore.
+
+**O întrebare grea: „Dacă spun, o să fiu și eu atacat?”** Răspuns posibil: „Îți înțeleg teama. Poți să îmi spui doar mie, și nu voi spune colegilor cine m-a anunțat. Trebuie să vorbesc cu alți adulți ca să vă protejăm. Ai făcut un lucru curajos.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Dacă cineva te rănește mereu, nu este vina ta. Spune: «Stop!» Mergi la un adult. Dacă vezi un copil singur și trist, stai lângă el.”
+
+**8–11 ani.** „O ceartă se întâmplă și poate trece. Bullyingul se repetă, iar cel rănit nu îl poate opri singur. Dacă vezi așa ceva, nu râde și nu filma. Poți sta lângă coleg, îl poți chema la joacă și poți anunța un adult. Dacă primul adult nu te ascultă, spune altuia.”
+
+**Întrebare de discuție.** Ce poate face un martor fără să se pună în pericol?
+
+**12 ani și peste.** De ce tac uneori toți, deși fiecare crede că este greșit?
+
 ## Desfășurare
 
 ### 1. Povestea Ilincăi

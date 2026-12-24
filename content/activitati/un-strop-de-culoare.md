@@ -34,6 +34,38 @@ Curcubeul revine, de data aceasta ca experiment și ca paletă.
 - Exprimarea ideilor și trăirilor personale prin utilizarea elementelor de limbaj artistico-plastic
 - Participarea la activități integrate adaptate nivelului de vârstă, în care se asociază elemente de exprimare vizuală, muzicală, verbală, kinestezică
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Culorile au înțelesuri date de oameni. Același lucru poate fi văzut în mai multe feluri.
+
+**Teoria pe scurt.** Curcubeul apare când lumina albă se desparte în culori. Este un fapt pe care îl putem verifica. **Înțelesul unei culori** este altceva: îl dau oamenii, după cultură, amintiri și gust. De aceea **simbolul** nu are un singur răspuns corect. Vezi [[simbolistica-curcubeului|Simbolistica curcubeului]]. **Creativitatea** înseamnă să găsești legături noi între lucruri cunoscute.
+
+**Egalitate și nediscriminare**
+
+- **Flori în culorile drapelului țării mele** cere „țara de apartenență”. Nu o stabili tu. Copilul poate alege una, două țări sau culorile preferate.
+- Dacă ascultați imnuri, nu alege doar unul. Mai potrivită este muzica fără cuvinte din mai multe țări.
+- Nu există „culoarea pielii” ca nume de creion. Spune „bej”, „maro” și oferă mai multe nuanțe.
+- Copiii care nu disting unele culori pot folosi creioane etichetate.
+
+**La ce să fii atent**
+
+- **Experimentul** are loc pe întuneric. Anunță, păstrează o sursă mică de lumină și lasă copiii să stea lângă ușă.
+- Un imn poate trezi dor sau durere. Copilul poate ieși sau poate lucra cu căști, fără explicații.
+- La **Colorează-mi lumea**, copiii scriu în limba lor. Dă-le voie să folosească și un desen în locul literei.
+- „Nervos” apare în exemplul din ghid. Spune că este o stare, nu felul de a fi al unui copil.
+
+**O întrebare grea: „Negrul este o culoare rea?”** Răspuns posibil: „Nu există culori rele. Pentru unii, negrul înseamnă tristețe. Pentru alții, este cerul plin de stele sau o haină elegantă. Pentru tine ce înseamnă?”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Galbenul poate fi soarele, o lămâie sau un pui. Tu ce vezi? Fiecare vede ceva frumos.”
+
+**8–11 ani.** „Lumina se poate împărți în culori și toți le putem cerceta. Dar ce ne spune o culoare depinde de noi. O nuanță îți poate aminti de casă, iar altcuiva de mare. Când întrebi «De ce ai ales-o?», afli o poveste.”
+
+**Întrebare de discuție.** Ce culoare are o zi bună pentru tine?
+
 ## Desfășurare
 
 ### 1. Experimentul „Curcubeul”

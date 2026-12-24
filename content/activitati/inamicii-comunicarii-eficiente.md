@@ -32,6 +32,40 @@ Mesajele care rănesc și felul în care pot fi reformulate.
 - Utilizarea unor elemente de ascultare activă
 - Explorarea abilităților de relaționare interculturală, pașnică cu ceilalți
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Putem spune că suntem supărați fără să jignim. Vorbim despre faptă, nu despre om.
+
+**Teoria pe scurt.** **Mesajul „tu”** acuză omul: „Ești nesimțit!” **Mesajul „eu”** spune ce simt și ce am nevoie: „Mă supăr când mă întrerupi. Vreau să termin.” **Eticheta** reduce omul la un cuvânt. **Critica utilă** se referă la o faptă și propune ceva. Jignirile repetate, față de cineva care se apără greu, pot fi [[bullying|bullying]]. Atunci nu este de ajuns reformularea: intervine adultul.
+
+**Egalitate și nediscriminare**
+
+- Niciun joc nu folosește jigniri despre etnie, limbă, aspect, bani sau dizabilitate. Dacă apar, oprește și explică.
+- Bilețelele din ghid conțin cuvinte dure. Le citești tu și sunt spuse unui personaj, nu unui coleg.
+- Copilul care jignește nu este „copilul rău”. Fapta este greșită și poate fi schimbată.
+- Nu cere celui jignit să vorbească frumos ca să merite respect.
+
+**La ce să fii atent**
+
+- **Rudi, ciocănitoarea:** nu întreba „Cine este Rudi la noi în clasă?”.
+- **Analiza ultimei certe:** folosește o ceartă din poveste. Cele reale se discută separat, doar cu cei implicați.
+- **Reformulează mesajul:** unii copii aud acasă asemenea vorbe. Dacă un copil se retrage, îl lași și vorbești cu el mai târziu.
+- „Fă imediat cum spun eu!” poate fi corect în pericol. Explică diferența.
+
+**O întrebare grea: „Dacă el m-a jignit primul, de ce să vorbesc frumos?”** Răspuns posibil: „Ai dreptul să fii supărat și să ceri să se oprească. Dacă îl jignești și tu, cearta crește. Spune ferm: «Nu îmi vorbi așa.» Apoi pleacă și cheamă un adult.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Unele cuvinte înțeapă ca spinii. Altele încălzesc ca soarele. Când ești supărat, spune: «Sunt supărat. Oprește-te, te rog.»”
+
+**8–11 ani.** „Când ne supărăm, ne vine să lipim o etichetă: «Ești rău!» Dar o etichetă nu rezolvă nimic. Încearcă altfel: «M-am supărat când mi-ai luat cartea. Vreau să mă întrebi.» Așa celălalt află ce are de reparat. Dacă jignirile continuă, nu este vina ta. Spune unui adult.”
+
+**Întrebare de discuție.** Ce cuvinte te ajută să te liniștești când ești supărat?
+
+**12 ani și peste.** Este „Am glumit” o scuză bună când cineva a fost rănit?
+
 ## Desfășurare
 
 ### 1. Rudi, ciocănitoarea

@@ -33,6 +33,40 @@ Rolul privirii și al corpului în comunicare, inclusiv limbajul semnelor și si
 - Utilizarea unor elemente de ascultare activă
 - Explorarea abilităților de relaționare interculturală, pașnică cu ceilalți
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Oamenii comunică în multe feluri. O piedică se poate micșora dacă schimbăm noi ceva.
+
+**Teoria pe scurt.** Oamenii surzi pot comunica prin **limbajul semnelor**, care are reguli proprii, ca orice limbă. Semnele nu sunt aceleași în toate țările. **Alfabetul Braille** se citește cu degetele. **Accesibilitatea** înseamnă ca locurile, jocurile și informațiile să poată fi folosite de toți. **Dizabilitatea** apare și din întâlnirea unei persoane cu piedicile din jur: un text fără sunet, o treaptă, un joc fără adaptare.
+
+**Egalitate și nediscriminare**
+
+- Spune „persoană surdă”, „persoană nevăzătoare”, „copil cu dizabilitate”. Evită „surdo-mut” sau „handicapat”.
+- Ghidul spune că persoanele surde „nu pot vorbi”. Precizează că unele vorbesc, iar altele folosesc semne sau scris.
+- Întrebarea potrivită este „Cum schimbăm jocul?”, nu „Ce nu poate el?”.
+- Nu prezenta persoanele cu dizabilități ca triste sau ca eroi doar pentru că trăiesc.
+
+**La ce să fii atent**
+
+- **Foaia împăturită** nu arată „cum este să fii orb”. Arată de ce avem nevoie de întrebări. Spune-le copiilor acest lucru.
+- Ochii închiși pot neliniști. Copilul poate privi în jos sau poate da instrucțiunile.
+- **Bambi:** alege doar o scenă liniștită. Filmul conține moartea mamei și un incendiu, care pot răni copiii despărțiți de un părinte.
+- **Desenăm, comunicăm, colaborăm!** Încheiați cu desenul în care cei doi se joacă.
+
+**O întrebare grea: „De ce nu vede? S-a purtat rău?”** Răspuns posibil: „Nu. Nimeni nu devine nevăzător pentru că a fost rău. Unii oameni s-au născut așa, alții au avut o boală sau un accident. El citește cu degetele și se joacă altfel. Îl poți întreba ce joc îi place.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Unii copii vorbesc cu mâinile. Alții citesc cu degetele. Toți au ceva de spus. Noi căutăm un joc în care încape fiecare.”
+
+**8–11 ani.** „Cuvintele rostite sunt doar un fel de a comunica. Limbajul semnelor folosește mâinile și fața. Braille folosește puncte în relief. Când un copil nu poate participa la un joc, de multe ori trebuie schimbat jocul, nu copilul. Un semnal luminos poate înlocui fluierul. O minge cu clopoțel se poate găsi după sunet.”
+
+**Întrebare de discuție.** Ce schimbăm în sala noastră ca să fie mai ușor pentru toți?
+
+**12 ani și peste.** De ce ajută adaptările făcute pentru unii și pe ceilalți? Gândește-te la subtitrare sau la rampă.
+
 ## Desfășurare
 
 ### 1. Foaia împăturită

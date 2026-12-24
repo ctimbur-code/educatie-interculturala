@@ -34,6 +34,40 @@ Cum se simte un copil nou, care vorbește cu dificultate, atunci când colegii n
 - Explorarea unor elemente de ascultare activă, de comunicare și relaționare cu ceilalți
 - Exprimarea adecvată a emoțiilor în interacțiunea cu copii și adulți cunoscuți în situații variate
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Cine vorbește greu o limbă poate gândi foarte bine. Atenția noastră îl ajută să fie auzit.
+
+**Teoria pe scurt.** **Limba maternă** este limba învățată prima, acasă; unii copii au două. **Limba a doua** se învață mai târziu, iar înțelegerea apare adesea înaintea vorbirii. **Contactul vizual** poate arăta atenție, dar nu toți îl folosesc la fel. [[incluziunea-copiilor-refugiati|Incluziunea]] înseamnă că schimbăm și noi ceva: vorbim mai rar, arătăm imagini, așteptăm. Să ignori pe cineva din cauza limbii înseamnă excludere.
+
+**Egalitate și nediscriminare**
+
+- Prezintă-l pe Albert prin ce știe: a pregătit un proiect. Greutatea este a grupului care nu ascultă, nu numai a lui.
+- Întreabă: „Ce putea face echipa înainte?” De exemplu: cuvinte-cheie pe afiș, prezentare în doi, desene.
+- Nu alege pentru rolul lui Albert un copil refugiat sau care vorbește greu româna. Rolul se ia de bunăvoie și se rotește.
+- În **Înțelege-mă!**, interzice imitarea unui accent.
+
+**La ce să fii atent**
+
+- Dacă în clasă este un copil în situația lui Albert, nu îl arăta și nu îi cere să confirme povestea.
+- Jucați scena de două ori: o dată cu neatenție scurtă, apoi cu ascultare. Încheiați cu varianta bună.
+- **Mima** folosește doar ochii. Cine nu vrea să fie privit poate folosi mâinile sau o mască.
+- La **Masca emoțiilor**, nu asocia forma ochilor cu un popor sau cu un caracter.
+
+**O întrebare grea: „De ce nu învață mai repede limba noastră?”** Răspuns posibil: „Învață în fiecare zi, dar o limbă cere ani, nu zile. Gândește-te cât ai învățat tu româna, de când erai mic. Îl ajuți dacă vorbești cu el, chiar dacă la început folosiți puține cuvinte.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Albert știe multe lucruri. Cuvintele noi vin încet. Noi îl așteptăm. Îi zâmbim, ne uităm la desenul lui și îl ascultăm până la capăt.”
+
+**8–11 ani.** „Imaginează-ți că știi răspunsul, dar trebuie să îl spui într-o limbă nouă. Mintea ta este aceeași, doar cuvintele lipsesc. Așa se simte uneori un coleg venit din altă țară. Îl ajutăm dacă nu îl întrerupem, vorbim clar și întrebăm: «Vrei să te ajut cu un cuvânt?»”
+
+**Întrebare de discuție.** Ce ai vrea să facă ceilalți dacă ai fi tu nou într-o țară?
+
+**12 ani și peste.** Cum hotărâm, fără să vrem, că cineva „nu știe”, doar după felul în care vorbește?
+
 ## Desfășurare
 
 ### 1. Povestea lui Albert

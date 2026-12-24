@@ -33,6 +33,37 @@ Din aceleași șapte piese ies figuri diferite.
 - Exprimarea ideilor și trăirilor personale prin utilizarea elementelor de limbaj artistico-plastic
 - Participarea la activități integrate adaptate nivelului de vârstă, în care se asociază elemente de exprimare vizuală, muzicală, verbală, kinestezică
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Din aceleași piese pot ieși multe imagini. O problemă poate avea mai multe soluții bune.
+
+**Teoria pe scurt.** **Cooperarea** înseamnă să lucrăm pentru un scop comun, în care fiecare are un rol. **Perspectiva** este felul în care cineva vede un lucru din locul său. **Gândirea flexibilă** înseamnă să schimbi soluția când afli ceva nou. Într-un grup divers apar mai multe idei, dar numai dacă toți sunt ascultați. Vezi [[diversitate|Diversitate]].
+
+**Egalitate și nediscriminare**
+
+- Tangramul cere puține cuvinte. Este potrivit pentru copii care vorbesc limbi diferite. Arată etapele prin imagini.
+- Împarte cele șapte piese între membrii echipei. Fiecare are piesa lui și nimeni nu lucrează singur pentru toți.
+- Oferă piese mari, din carton gros, copiilor cărora le este greu să apuce sau să decupeze.
+- Nu compara echipele după viteză.
+
+**La ce să fii atent**
+
+- Comparația „noi suntem ca piesele” este bună, dar oamenii nu trebuie să se potrivească într-un model dat. Spune: „Schimbăm modelul ca să avem loc toți.”
+- La **Ghicește și construiește!**, ghicitoarea se bazează pe jocuri de cuvinte în română. Adaugă o imagine și explică.
+- **Autoevaluarea:** înlocuiește „cât ești de mulțumit de prestația ta” cu „ce te-a bucurat și ce vrei să mai încerci”.
+
+**O întrebare grea: „Dacă ideea mea e mai bună, de ce să o ascult pe a lui?”** Răspuns posibil: „Poate ideea ta este foarte bună. Încercați-le pe amândouă, câte două minute. S-ar putea ca, împreună, să iasă ceva la care nu s-a gândit niciunul.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Avem șapte piese. Facem o casă. Apoi facem o pisică! Piesele sunt aceleași, dar noi le așezăm altfel.”
+
+**8–11 ani.** „La tangram, nu există o singură figură corectă. Tu vezi o barcă, colegul vede o pasăre. Când aveți păreri diferite, nu trebuie să câștige una. Întrebați-vă: «Ce vezi tu și eu nu văd?» Echipele bune învață din ambele idei.”
+
+**Întrebare de discuție.** Când te-a ajutat ideea altcuiva să vezi altfel?
+
 ## Desfășurare
 
 ### 1. Ce este Tangramul

@@ -34,6 +34,40 @@ Unicitatea nu ține doar de talent; și încrederea este o calitate.
 - Manifestarea interesului pentru autocunoaștere și a atitudinii pozitive față de sine și față de ceilalți
 - Stabilirea unor asemănări și deosebiri între sine și ceilalți, după criterii simple
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Semănăm în multe și suntem unici în felul în care toate se adună. Fiecare valorează la fel.
+
+**Teoria pe scurt.** **Unicitatea** înseamnă că nimeni nu este identic cu altcineva. [[diversitate|Diversitatea]] înseamnă că oamenii sunt diferiți în multe feluri. **Talentul** este o ușurință pentru o activitate, iar **abilitatea** crește prin exercițiu. **Valoarea unui om** nu depinde de talent, note sau premii. [[identitate|Identitatea]] adună asemănările și deosebirile într-o poveste personală.
+
+**Egalitate și nediscriminare**
+
+- Nu cere copiilor să fie „speciali” ca să merite atenție. Și cel care nu iese în evidență contează.
+- Pornește de la asemănări. Un copil care este mereu „cel diferit” are nevoie să audă și ce îl unește cu grupul.
+- Nu alege tu ce îl face unic pe un copil, mai ales limba, pielea, o dizabilitate sau faptul că este refugiat.
+- La **Dezbatere: preferințe diferite**, întrebarea „Îl primim?” poate suna ca un vot asupra unui copil. Schimb-o: „Cum facem loc și jocurilor lui?”
+
+**La ce să fii atent**
+
+- **Cercul unicității** cere o însușire fizică sau sufletească. Propune calități, preferințe sau curiozități și lasă trăsăturile fizice deoparte.
+- **Cel mai de încredere pisoi:** unii copii se regăsesc în pisoiul care nu știe la ce e bun. Pregătește observații adevărate pentru fiecare copil.
+- Amprentele sunt date personale. Pe **Copacul amprentelor** nu scrie numele lângă ele și nu publica fotografia de aproape.
+- La **Talentul meu**, acceptă și „îmi place”, nu doar „sunt bun la”.
+
+**O întrebare grea: „Eu nu sunt bun la nimic. Ce scriu?”** Răspuns posibil: „Uneori ne vedem greu propriile lucruri bune. Eu am observat că… (spune ceva adevărat și concret). Nu trebuie să fii cel mai bun la ceva ca să fii important pentru noi.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Frunzele aceluiași copac seamănă. Dar niciuna nu este la fel cu alta. Așa suntem și noi. Copacul are nevoie de toate frunzele.”
+
+**8–11 ani.** „Ai multe lucruri în comun cu ceilalți: râzi, te superi, ai nevoie de prieteni. Dar nimeni nu are exact povestea ta. Să fii unic nu înseamnă să fii mai bun decât altul. Poți semăna cu un prieten și poți rămâne tu. Nu trebuie să te schimbi ca să fii primit.”
+
+**Întrebare de discuție.** Ce ai descoperit că ai în comun cu cineva la care nu te așteptai?
+
+**12 ani și peste.** De ce încercăm uneori să fim la fel ca ceilalți?
+
 ## Desfășurare
 
 ### 1. Cel mai de încredere pisoi

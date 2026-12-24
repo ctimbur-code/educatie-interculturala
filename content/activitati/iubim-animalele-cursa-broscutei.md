@@ -33,6 +33,38 @@ Perseverență, origami și o cursă.
 - Exprimarea ideilor și trăirilor personale prin utilizarea elementelor de limbaj artistico-plastic
 - Participarea la activități integrate adaptate nivelului de vârstă, în care se asociază elemente de exprimare vizuală, muzicală, verbală, kinestezică
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Cuvintele pot opri sau pot sprijini. Un scop bun are nevoie de exercițiu, de pauze și de sprijin.
+
+**Teoria pe scurt.** **Încurajarea** se referă la efort și la pasul următor: „Ai încercat altfel, e bine.” **Descurajarea** îi spune copilului că nu poate. **Avertizarea** este altceva: îl ferește de un pericol real. **Perseverența** înseamnă să încerci din nou, uneori cu altă metodă. Să te oprești când este periculos sau când ești obosit nu înseamnă că ești slab. Vezi [[curaj|Curaj]].
+
+**Egalitate și nediscriminare**
+
+- În poveste, broscuța câștigă pentru că este surdă. Nu prezenta surditatea ca pe un noroc sau ca pe o glumă. Copiii surzi au dreptul să afle ce spun ceilalți: prin semne, scris sau imagini.
+- Mesajul „Dacă vrei, poți” nu este mereu drept. Unii copii au piedici pe care trebuie să le înlăturăm noi.
+- La **Cursa cu broscuțe**, premiați și cea mai veselă broscuță sau cel mai bun ajutor. Toți termină cursa.
+
+**La ce să fii atent**
+
+- Ghidul spune „Nu asculta niciodată de oamenii… negativi”. Un copil poate înțelege că nu trebuie să asculte avertismentele. Completează: „Când un adult te oprește de la un pericol, îl asculți.”
+- În poveste, spectatorii strigă că este periculos. Discutați cine avea dreptate și ce ar fi făcut concursul mai sigur.
+- La **Origami**, oferă o foaie deja marcată copiilor cărora le este greu să împăturească.
+
+**O întrebare grea: „Dacă nu pot, înseamnă că nu m-am străduit?”** Răspuns posibil: „Nu. Uneori te străduiești și tot nu merge. Poate ai nevoie de timp, de alt mod sau de ajutor. Hai să vedem care este primul pas.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Broscuța sare. Uneori cade. Prietenii strigă: «Hai, mai încearcă!» Ea se odihnește și sare din nou.”
+
+**8–11 ani.** „Vorbele au putere. «Nu ești în stare» poate opri un copil. «Te ajut să mai încerci» îi poate da curaj. Nu toate vorbele care ne opresc sunt rele: «Stai, e periculos!» ne protejează. Un prieten bun știe să încurajeze și să avertizeze.”
+
+**Întrebare de discuție.** Ce vorbă te ajută când ceva nu îți iese?
+
+**12 ani și peste.** De unde știm când să continuăm și când este mai înțelept să ne oprim?
+
 ## Desfășurare
 
 ### 1. Povestea broscuței învingătoare

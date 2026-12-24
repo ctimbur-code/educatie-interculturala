@@ -35,6 +35,41 @@ Drepturi egale și preocupări comune, dincolo de ideile preconcepute despre fet
 - Manifestarea interesului pentru autocunoaștere și a atitudinii pozitive față de sine și față de ceilalți
 - Stabilirea unor asemănări și deosebiri între sine și ceilalți, după criterii simple
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Fetele și băieții au aceleași drepturi și pot avea aceleași visuri. Interesul contează, nu eticheta.
+
+**Teoria pe scurt.** **Sexul** se referă la caracteristicile biologice. **Rolurile de gen** sunt așteptările unei societăți despre cum „ar trebui” să fie fetele și băieții; ele se schimbă în timp și de la un loc la altul. Un [[stereotipuri|stereotip de gen]] este o idee simplificată, de tipul „fetele sunt ordonate”. Când din cauza lui cineva nu are voie să participe, apare [[stereotip-prejudecata-discriminare|discriminarea]]. [[egalitate-si-nediscriminare|Egalitatea]] înseamnă șanse și respect egale, nu că toți trebuie să fie la fel.
+
+**Egalitate și nediscriminare**
+
+- Verifică și obiceiurile tale: cine duce scaunele, cine strânge, cui îi pui întrebările grele?
+- La **Băieți și fete: de acord sau nu?**, nu separa grupul în două tabere. Pune copiii să aducă exemple și contraexemple.
+- Ghidul spune că avem „responsabilități diferite”. Precizează că ele depind de vârstă și de înțelegere, nu de faptul că ești fată sau băiat.
+- La **Iza și Nils**, lasă copiii să își aleagă rolul. Schimbați rolurile.
+- Nu atribui egalitatea sau inegalitatea unei etnii ori religii.
+
+**La ce să fii atent**
+
+- **O fată și un băiat:** versurile laudă frumusețea și cer perechi fixe. Poți cânta „Joacă, joacă, prietene, că ești vesel…” și fiecare invită pe cine dorește. „Nu” este un răspuns acceptat.
+- Un copil care are preocupări neobișnuite pentru ceilalți nu trebuie folosit ca exemplu.
+- La **Dezbatere: Andreea**, întrebarea nu este dacă fetele au voie. Întrebarea este cum alegem corect echipa.
+- În poveste, Iza pierde încrederea după vorbele fratelui. Arată că vorbele pot opri un copil să încerce.
+
+**O întrebare grea: „Tata spune că băieții nu plâng. Greșește?”** Răspuns posibil: „Mulți oameni au auzit asta când erau mici. Plânsul este un fel firesc prin care corpul arată tristețea sau durerea. Aici, oricine are voie să plângă.” Nu critica părintele în fața copilului.
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Fetele pot juca fotbal. Băieții pot găti. Toți pot plânge și toți pot fi curajoși. Alege jocul care îți place!”
+
+**8–11 ani.** „Uneori auzim: «Asta e doar pentru băieți» sau «Asta e doar pentru fete». Este un stereotip, adică o idee care îi pune pe toți în aceeași cutie. Oamenii sunt mai diferiți decât o cutie. Contează ce îți place, cât exersezi și dacă regula este dreaptă pentru toți.”
+
+**Întrebare de discuție.** Ce ai vrea să încerci, dar ai auzit că „nu e pentru tine”?
+
+**12 ani și peste.** Cum ne influențează reclamele și filmele ideile despre fete și băieți?
+
 ## Desfășurare
 
 ### 1. Iza și Nils la concursul de ciclism

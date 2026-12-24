@@ -34,6 +34,39 @@ Limbajul corpului, mimica și sunetele, ca punte între copii care nu vorbesc ac
 - Exprimarea adecvată a emoțiilor în interacțiunea cu copii și adulți cunoscuți în situații variate
 - Explorarea unor elemente de ascultare activă, de comunicare și relaționare cu ceilalți
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Corpul nostru vorbește, dar gesturile nu au un singur înțeles. Când nu știm, întrebăm.
+
+**Teoria pe scurt.** [[comunicare-nonverbala|Comunicarea nonverbală]] cuprinde gesturile, expresia feței, postura, privirea și distanța. **Tonul** este felul în care rostim cuvintele. Un gest își schimbă înțelesul după situație, persoană și cultură. De aceea o listă de gesturi este un joc de presupuneri, nu un dicționar. **Interpretarea** este ce cred eu; **observația** este ce văd: „ai brațele încrucișate”, nu „ești supărat”.
+
+**Egalitate și nediscriminare**
+
+- Nu trage concluzii despre caracterul cuiva după gesturi. Unii copii evită privirea din timiditate, din obișnuință sau din cauza felului în care primesc informațiile, de exemplu copiii cu autism.
+- Nu spune „la ei gestul acesta e urât”. Spune: „În unele locuri, gestul poate însemna altceva.”
+- Copiii care nu pot face un gest îl pot descrie, desena sau alege dintr-un cartonaș.
+
+**La ce să fii atent**
+
+- **Ce spun gesturile mele?** leagă pumnul strâns de „îmi vărs nervii pe tine” și sprâncenele încruntate de teamă. Cere și alte explicații: frig, durere, concentrare.
+- **Ghicește, ce se-aude?** propune spargerea unui balon, iar copiii stau cu spatele. Nu face acest lucru. Un zgomot brusc poate speria puternic un copil venit din război.
+- **Comunicăm bine!** cere un mesaj despre o persoană dragă din familie. Permite și un prieten sau un personaj.
+- La **Șoricelul de bibliotecă**, prinderea de coadă se joacă fără tras de haine.
+
+**O întrebare grea: „Nu se uită la mine când vorbesc. Mă minte?”** Răspuns posibil: „Nu putem ști asta din privire. Poate e timid, obosit sau așa ascultă el mai bine. Întreabă-l: «M-ai auzit?» Răspunsul lui îți spune mai mult decât ochii.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Mâinile și fața vorbesc fără cuvinte. Un zâmbet spune: «Bine ai venit!» Dar uneori ghicim greșit. Atunci întrebăm: «Ce ai vrut să spui?»”
+
+**8–11 ani.** „Corpul trimite mesaje: un zâmbet, o ridicare din umeri, un pas înapoi. Același gest poate avea înțelesuri diferite în locuri diferite. Cine stă cu brațele strânse poate fi supărat, dar poate îi este doar frig. Un bun observator spune ce vede și întreabă, înainte să creadă că știe.”
+
+**Întrebare de discuție.** Ce gest de salut am putea inventa numai pentru grupul nostru?
+
+**12 ani și peste.** De ce credem uneori mai mult tonul decât cuvintele?
+
 ## Desfășurare
 
 ### 1. Îți spun, asculți și faci ce auzi!

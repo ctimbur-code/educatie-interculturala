@@ -50,6 +50,16 @@ Aceste afirmații nu au fost preluate în paginile publice.
 - La „Traista etniilor” (p. 47) sunt cerute proverbe despre etnii; discuția are nevoie de moderare atentă.
 - Povestea broscuței surde (p. 104) tratează surditatea ca avantaj narativ; de folosit cu grijă dacă în grup sunt copii cu deficiențe de auz.
 
+## Puncte sensibile găsite la scrierea teoriei (modulele 2–7)
+
+Textul din ghid este neschimbat. Adaptările sunt în secțiunea „Pentru profesor” a fiecărei activități.
+
+- **Amintiri de război sau pierdere:** incendiul (p. 83), oamenii de sub dărâmături (p. 85), pasărea fără căsuță (p. 58–60), „momente când ți-a fost frică” (p. 64), plecarea fără rămas-bun (p. 117), spargerea balonului (p. 72).
+- **Vocabular de luptă în jocuri:** „Răpirea steagului” (p. 42), „prizonieri” și „atacatori” la „Stejarul minunat” (p. 89).
+- **Expunere personală:** recunoașterea autorului unei foi anonime (p. 54), „o problemă cu care te confrunți” (p. 52), cadourile de ziua de naștere (p. 112), fotografiile prietenilor (p. 120).
+- **Formulări de nuanțat:** diferențe „considerate defecte” (p. 101), frica pusă lângă defecte (p. 50), „nu pot vorbi” despre persoanele surde (p. 78), „responsabilități diferite” pentru fete și băieți (p. 90).
+- **Limbă:** filmul despre Pinocchio este în rusă (p. 63).
+
 ## Practic
 
 - **Scenariul 1:** „Piața prieteniei” are 8 minute, dar pregătirea sălii (3 min) și cele două runde de câte 4 minute cer cel puțin 11. Sala trebuie pregătită înainte. Introducerea are 15 întrebări pentru 7 minute.

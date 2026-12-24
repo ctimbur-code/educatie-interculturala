@@ -40,6 +40,40 @@ Sinteza modulului: diferențe vizibile și invizibile, aceleași drepturi.
 - Manifestarea interesului pentru autocunoaștere și a atitudinii pozitive față de sine și față de ceilalți
 - Stabilirea unor asemănări și deosebiri între sine și ceilalți, după criterii simple
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Suntem diferiți, dar avem aceleași drepturi. Un grup drept face loc fiecăruia.
+
+**Teoria pe scurt.** [[drepturile-copilului|Drepturile copilului]] aparțin tuturor copiilor, nu sunt o răsplată pentru purtare bună. **Nediscriminarea** înseamnă că niciun copil nu pierde un drept din cauza originii, limbii, religiei, sexului, dizabilității sau situației familiei. **Acceptarea** se referă la oameni, nu la orice faptă: accept colegul, dar nu accept lovitura. **Toleranța** este începutul; [[respect|respectul]] și participarea merg mai departe.
+
+**Egalitate și nediscriminare**
+
+- La **Dezbatere: acceptăm toate diferențele?**, ghidul spune „considerate defecte”. Schimbă cuvântul. O dizabilitate, un accent sau o formă a corpului nu este un defect. Discutați separat despre fapte care rănesc.
+- La **Fișa asemănărilor**, tratează culoarea pielii ca pe o descriere simplă, fără glume și fără ierarhii. Nu compara copiii din sală.
+- La **O lume minunată**, caută imagini cu oameni diferiți în situații obișnuite: la muncă, la joacă, la școală.
+- Legătura „drepturi, dar și responsabilități” din ghid este bună, dar drepturile nu se pierd când greșim.
+
+**La ce să fii atent**
+
+- **Lanțul diferențelor** poate produce remarci despre corp. Dă reguli: doar gusturi, pasiuni, obiceiuri. Adaugă și o asemănare.
+- **Mănușa:** povestea despre un adăpost înghesuit poate aminti de un centru de plasament sau de cazare. Nu face tu comparația cu refugiații.
+- Întreabă „Ce ajută pe toți să se simtă bine în mănușă?”, ca grija să nu cadă doar pe nou-veniți.
+- La întrebarea despre familie, acceptă orice familie și dreptul de a nu răspunde.
+
+**O întrebare grea: „Lupul mănâncă iepuri. De ce l-au primit?”** Răspuns posibil: „Bună observație. A primi pe cineva nu înseamnă că orice este permis. În mănușă este nevoie de o regulă: aici nimeni nu face rău nimănui. Ce alte reguli ați pune?”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „În mănușă au încăput șoricelul și ursul. Unul e mic, altul e mare. Toți au nevoie de căldură. Și toți au grijă să nu se rănească.”
+
+**8–11 ani.** „Un drept este ceva ce i se cuvine fiecărui copil: să învețe, să se joace, să fie protejat, să fie ascultat. Nu trebuie să îl câștigi. Oamenii sunt diferiți, dar drepturile sunt aceleași. Dacă un copil este dat la o parte pentru cum arată sau vorbește, regula nu este dreaptă și trebuie schimbată.”
+
+**Întrebare de discuție.** Ce regulă ar avea nevoie mănușa noastră?
+
+**12 ani și peste.** Care este diferența dintre a tolera pe cineva și a-l respecta?
+
 ## Desfășurare
 
 ### 1. Mănușa

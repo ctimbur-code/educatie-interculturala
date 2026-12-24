@@ -34,6 +34,39 @@ O parabolă despre a accepta ajutor și a prinde încredere în forțele proprii
 - Exprimarea ideilor și trăirilor personale prin utilizarea elementelor de limbaj artistico-plastic
 - Participarea la activități integrate adaptate nivelului de vârstă, în care se asociază elemente de exprimare vizuală, muzicală, verbală, kinestezică
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Schimbarea se face cu pași mici. Ajutorul bun are răbdare și lasă omul să hotărască.
+
+**Teoria pe scurt.** **Siguranța** este sentimentul că ești protejat; de aceea ne ținem de lucruri cunoscute. **Adaptarea** înseamnă să te obișnuiești treptat cu o situație nouă. **Sprijinul treptat** arată așa: adultul ajută mult la început, apoi din ce în ce mai puțin. **Autonomia** înseamnă să poți face singur, nu să fii lăsat singur. Vezi [[emotii|Emoții]] și [[incluziunea-copiilor-refugiati|Incluziunea copiilor refugiați]].
+
+**Egalitate și nediscriminare**
+
+- Ancora nu este ceva rău. Pentru un copil, poate fi limba, o jucărie sau un obicei de acasă. Copilul le poate păstra și poate înota mai departe.
+- Nu folosi povestea ca să ceri unui copil refugiat să „lase trecutul”.
+- Ajută fără să vorbești în locul copilului. Întreabă: „Vrei să mai așteptăm sau încercăm împreună?”
+
+**La ce să fii atent**
+
+- Mesajul **„trebuie să te ajuți singură”** poate descuraja. Adaugă: „Ai voie să ceri ajutor oricând.”
+- Adâncul întunecat și singurătatea pot speria. Povestește cald și arată finalul luminos.
+- **Jocul „Caracatița”:** cei atinși rămân pe loc. Schimbați des rolurile. Atingerea se face doar pe braț sau cu o eșarfă.
+- Teama puternică de despărțire, care nu scade, se discută cu familia și cu psihologul.
+
+**O întrebare grea: „De ce a plecat peștele, dacă era prieten?”** Răspuns posibil: „Peștele a văzut că ea poate înota singură. Prietenii pot rămâne prieteni și când nu sunt mereu împreună. Cum ar putea caracatița să îl cheme dacă are nevoie?”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Caracatița se ținea de ancoră. Îi era teamă. Peștele a așteptat-o. Ea a desfăcut un braț, apoi încă unul. Și a înotat!”
+
+**8–11 ani.** „Când ceva este nou, ne ținem de ce cunoaștem. Este firesc. Nu trebuie să dăm drumul la toate deodată. Un pas mic, un prieten răbdător și timpul ne ajută. Poți învăța lucruri noi și poți păstra ce îți este drag.”
+
+**Întrebare de discuție.** Ce te-a ajutat când ai început ceva nou?
+
+**12 ani și peste.** Cum ajuți pe cineva fără să hotărăști în locul lui?
+
 ## Desfășurare
 
 ### 1. Povestea caracatiței

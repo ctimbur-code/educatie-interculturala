@@ -33,6 +33,39 @@ Comportamentul prosocial și voluntariatul.
 - Deosebirea comportamentelor prosociale de cele antisociale
 - Aplicarea normelor de conduită prosociale în viața cotidiană
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Fiecare om are ceva de oferit. Dăruim liber, nu din obligație.
+
+**Teoria pe scurt.** **Comportamentul prosocial** este orice faptă făcută pentru binele altcuiva: împrumuți, asculți, explici, inviți. **Voluntariatul** este o activitate aleasă liber, fără plată, în folosul altora. Dacă este impus, nu mai este voluntariat. **Reciprocitatea** înseamnă că dăruim și primim pe rând, fără socoteală strictă. Vezi [[empatie|Empatie]] și [[solidaritate-si-altruism|Solidaritate și altruism]].
+
+**Egalitate și nediscriminare**
+
+- Copiii refugiați, cei cu dizabilități și cei cu puține resurse pot fi voluntari, nu doar beneficiari. Dă-le roluri reale.
+- Pandantivele se oferă în tot cartierul, nu doar celor „nevoiași”.
+- Principiul „fără discriminare” al Crucii Roșii, amintit în ghid, se explică simplu: ajuți omul care are nevoie, oricine ar fi.
+
+**La ce să fii atent**
+
+- **Rostul nectarului:** floarea este pedepsită pentru că își închide petalele. Fii atent la mesajul despre corp: nimeni nu este dator să lase pe altul să îl atingă. Adaugă: „Dăruim timp și bunătate când vrem noi. Corpul nostru este al nostru.”
+- Nu întreba „Cine din comunitate seamănă cu floarea?”. Întreabă: „De ce se temea floarea?”
+- **Pandantive florale:** verifică să primească fiecare. Trageți la sorți perechile.
+- La **Valorile mele**, nu cere copiilor să se recunoască în defecte.
+
+**O întrebare grea: „Trebuie să ajut dacă nu vreau?”** Răspuns posibil: „Să fii voluntar înseamnă să alegi. Poți spune «nu acum». La treburile comune ale grupului ajută toți, după puteri. Hai să găsim ceva ce ți se potrivește.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Tu știi să faci ceva bun. Poate desenezi. Poate asculți. Poate faci pe cineva să râdă. Acesta este darul tău pentru noi.”
+
+**8–11 ani.** „Oamenii pot dărui timp, răbdare, cunoștințe sau un zâmbet. Când alegi singur să ajuți, fără plată, ești voluntar. Nimeni nu este doar «cel care primește». Colegul care învață româna poate fi cel mai bun la șah sau poate ști un cântec nou.”
+
+**Întrebare de discuție.** Ce știi să faci și i-ar folosi altcuiva?
+
+**12 ani și peste.** Cum alegem o acțiune de voluntariat care chiar ajută și nu doar arată bine?
+
 ## Desfășurare
 
 ### 1. Rostul nectarului

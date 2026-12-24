@@ -31,6 +31,41 @@ Grija față de ceilalți, exersată prin grija față de păsări.
 - Identificarea unor trăsături morale definitorii ale persoanei (altruismul, bunătatea)
 - Manifestarea unor deprinderi de comportament moral-civic în contexte de viață din mediul cunoscut
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Grija se vede în fapte mici și repetate. Avem grijă de oameni, de animale, de natură și de noi.
+
+**Teoria pe scurt.** [[empatie|Empatia]] înseamnă să încerci să înțelegi ce simte celălalt. **Grija** înseamnă să faci ceva potrivit după ce ai înțeles. **Nepăsarea** este lipsa de interes pentru ce i se întâmplă altcuiva. Nu orice tăcere este nepăsare: uneori un copil nu știe ce să facă sau îi este teamă. **Responsabilitatea comună** înseamnă că fiecare face partea lui, după puterile sale.
+
+**Egalitate și nediscriminare**
+
+- Grija nu este „treaba fetelor”. Dă exemple cu băieți și bărbați care îngrijesc.
+- Nu prezenta copiii refugiați sau săraci doar ca primitori de ajutor. Și ei au grijă de alții.
+- Întreabă înainte de a ajuta: „Vrei să te ajut? Cum?”
+- La **Casele păsărelelor**, pune materialele la comun. Oferă forme tăiate dinainte copiilor care folosesc greu foarfeca.
+
+**La ce să fii atent**
+
+- Întrebarea despre **pasărea care și-a pierdut căsuța** poate aminti de casa părăsită. O poți înlocui cu „Cum primim o pasăre obosită de drum?”. Nu cere comparații cu viața copiilor.
+- **„De cine îți pasă cel mai mult?”** poate trezi dor. Acceptă și un animal, o plantă sau un joc.
+- Cutterul și lipiciul instant sunt folosite doar de adult.
+- **Pinguinii și flamingo** cere atingerea cu nasul. Înlocuiește cu o atingere ușoară pe umăr, după acord.
+- La **Glasul păsărilor**, începe cu volumul mic.
+
+**O întrebare grea: „De ce să îmi pese, dacă pe mine nu mă ajută nimeni?”** Răspuns posibil: „Îmi pare rău că te simți așa și mă bucur că mi-ai spus. Meriți și tu ajutor. Hai să vedem ce îți lipsește.” Apoi vorbește cu copilul separat.
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Îți pasă când observi și faci ceva bun. Uzi o floare. Aduci un scaun. Întrebi: «Ești bine?» O faptă mică poate încălzi o zi.”
+
+**8–11 ani.** „A-ți păsa înseamnă trei lucruri: observi, întrebi și faci ceva potrivit. Uneori ajutorul bun este doar să stai alături. Nu trebuie să rezolvi singur problemele altora. Dacă sunt prea mari, chemi un adult. Și ai grijă și de tine, ca să poți avea grijă de alții.”
+
+**Întrebare de discuție.** Cum ți-ar plăcea să fii ajutat când ai o zi grea?
+
+**12 ani și peste.** De ce trecem uneori pe lângă cineva care are nevoie de ajutor?
+
 ## Desfășurare
 
 ### 1. Casele păsărelelor

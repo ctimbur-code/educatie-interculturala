@@ -30,6 +30,39 @@ Jocuri despre cum se pierde și cum se păstrează un mesaj.
 - Explorarea unor elemente de ascultare activă, de comunicare și relaționare cu ceilalți
 - Exprimarea adecvată a emoțiilor în interacțiunea cu copii și adulți cunoscuți în situații variate
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** A asculta este o acțiune. Înainte să dăm mai departe un mesaj, verificăm dacă l-am înțeles.
+
+**Teoria pe scurt.** **A auzi** ține de urechi, **a asculta** ține de atenție și de dorința de a înțelege. [[ascultare-activa|Ascultarea activă]] se vede în trei lucruri: nu întrerup, pun întrebări și spun cu cuvintele mele ce am înțeles. **Zvonul** este o informație transmisă mai departe fără verificare. Un zvon despre un copil sau despre un grup poate hrăni un [[stereotip-prejudecata-discriminare|stereotip]].
+
+**Egalitate și nediscriminare**
+
+- „Când ascultăm privim către vorbitor” este o regulă utilă, dar nu pentru toți. Acceptă și alte semne că ascultă: un gest, un răspuns, un desen.
+- Copiii care aud mai greu sau învață limba nu trebuie puși în situația de a „strica” jocul. Oferă propoziții scurte, imagine sau lucru în pereche.
+- Folosește și cuvinte din limbile grupului. Atunci toți pornesc de la egal.
+
+**La ce să fii atent**
+
+- **Telefonul fără fir:** nu căuta cine a greșit. Întrebarea este ce s-a întâmplat cu mesajul. Interzice propozițiile despre colegi.
+- Șoapta la ureche înseamnă apropiere. Un copil poate transmite mesajul printr-un tub de hârtie sau printr-un desen.
+- **Lectura imaginii:** cere descrieri, nu verdicte: „se uită pe geam”, nu „e obraznic”.
+- **Chipul meu de astăzi:** nu compara chipurile și nu cere explicații.
+
+**O întrebare grea: „Am auzit că familia lui a primit totul gratis. E adevărat?”** Răspuns posibil: „Nu știm și nu este treaba noastră să povestim despre familia lui. Un zvon poate răni. Dacă te preocupă ceva, întreabă-mă pe mine. Despre colegi vorbim cu ei, nu pe la spate.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Urechile prind sunetele. Atenția prinde povestea. Când asculți bine, prietenul se bucură. Dacă nu ai înțeles, întreabă din nou.”
+
+**8–11 ani.** „La telefonul fără fir, mesajul se schimbă pe drum și râdem. În viață, un mesaj schimbat poate supăra pe cineva. Înainte să dai mai departe ceva, pune-ți trei întrebări: Este adevărat? Rănește pe cineva? Trebuie să îl spun eu? Dacă nu știi, oprește zvonul la tine.”
+
+**Întrebare de discuție.** Cum îți dai seama că cineva te ascultă cu adevărat?
+
+**12 ani și peste.** De ce se răspândesc zvonurile mai repede decât corectările?
+
 ## Desfășurare
 
 ### 1. Telefonul fără fir

@@ -35,6 +35,40 @@ Hainele ca expresie personală și ca motiv de batjocură care trebuie oprit.
 - Manifestarea interesului pentru autocunoaștere și a atitudinii pozitive față de sine și față de ceilalți
 - Stabilirea unor asemănări și deosebiri între sine și ceilalți, după criterii simple
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Hainele pot spune ce ne place sau ce avem la îndemână. Nu spun cât valorează un om.
+
+**Teoria pe scurt.** **Stilul vestimentar** este felul în care cineva își alege și își poartă hainele. Alegerea depinde de gust, vreme, bani, credință, tradiție sau activitate. **Prejudecata** apare când hotărâm cum este un om înainte să îl cunoaștem. Râsul repetat pe seama hainelor, cu intenția de a răni, poate fi [[bullying|bullying]]. **Costumul tradițional** este o parte a culturii, nu un costum de carnaval.
+
+**Egalitate și nediscriminare**
+
+- Nu face concurs de haine. Unii copii au primit hainele din donații sau au puține.
+- Ghidul cere „haine curate și îngrijite”. Dacă un copil nu le are, vorbește discret cu familia sau cu asistentul social. Nu face observații în clasă.
+- Respectă hainele legate de religie. Copilul nu este obligat să le explice.
+- Fetele și băieții pot alege aceleași culori și stiluri.
+
+**La ce să fii atent**
+
+- **Prezentare de modă:** folosește haine desenate, hârtie sau eșarfe comune. Astfel nimeni nu este evaluat după garderoba de acasă.
+- **Cum sunt îmbrăcat:** ghidul îl alege pe cel cu cele mai multe haine de o culoare. Trageți la sorți în loc să numărați.
+- **Cenușăreasa:** nu cere exemple reale cu nume. Povestea nu trebuie să arate că fata este valoroasă numai în rochie frumoasă.
+- Unele uniforme și haine militare pot trezi teamă. Verifică imaginile.
+
+**O întrebare grea: „De ce poartă mereu aceeași bluză?”** Răspuns posibil: „Poate îi place, poate are alt motiv. Nu trebuie să ne explice. Dacă întrebi în fața tuturor, îl poți face să se simtă prost. Întreabă-l mai bine ce vrea să jucați.”
+
+*Text al redacției. Definițiile fără link sunt formulări de lucru, iar explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Hainele ne țin de cald. Unele sunt roșii, altele albastre. Prietenul este același și în pijama, și în haine de sărbătoare.”
+
+**8–11 ani.** „Oamenii se îmbracă diferit: după vreme, bani, gust, credință sau obicei. Haina nu îți spune dacă omul este bun, amuzant sau curajos. Dacă râzi de haine, rănești omul care le poartă. Dacă auzi o glumă de acest fel, poți spune: «Nu e amuzant.»”
+
+**Întrebare de discuție.** Ce ai vrea să observe colegii la tine în locul hainelor?
+
+**12 ani și peste.** Cât din ce purtăm alegem noi și cât aleg moda, banii sau grupul?
+
 ## Desfășurare
 
 ### 1. Cenușăreasa
