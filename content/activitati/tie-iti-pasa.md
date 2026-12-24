@@ -1,0 +1,198 @@
+---
+title: "Ție îți pasă?"
+description: "Grija față de ceilalți, exersată prin grija față de păsări."
+tags:
+  - "activitate"
+  - "modul-3"
+  - "empatie"
+  - "solidaritate-si-altruism"
+  - "exprimare-artistica"
+tip: "activitate"
+modul: 3
+ore: 1
+varsta_minima: 3
+pagini: "58–60"
+surse:
+  - "ghid-hai-sa-coloram-pacea"
+actualizat: "2026-12-24"
+---
+
+> [!info] Pe scurt
+> - **Modul:** [[modul-3-frumusetea-din-inima|Frumusețea din inimă (credințe și valori)]]
+> - **Durată:** 1 oră · **Vârstă:** de la 3 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 58–60
+
+Grija față de ceilalți, exersată prin grija față de păsări.
+
+## Competențe vizate
+
+- Identificarea unor trăsături morale definitorii ale persoanei (altruismul, bunătatea)
+- Manifestarea unor deprinderi de comportament moral-civic în contexte de viață din mediul cunoscut
+
+## Desfășurare
+
+### 1. Casele păsărelelor
+
+*5+ ani · individual, frontal · p. 58*
+
+Copiii transformă o cutie de lapte în căsuță pentru păsări, în nouă pași ilustrați, apoi discută de cine le pasă, cum arată grija și ce consecințe are nepăsarea. Întrebarea finală: ce faci dacă la tine vine o pasăre care și-a pierdut căsuța?
+
+**Materiale:** o cutie goală de lapte, hârtie igienică, foarfecă/ cutter, aracet, o scobitoare, un bețișor de lemn/ un creion vechi/ o crenguță, cretă colorată/ un creion cerat de culoare oranj, o pensulă pătrată cu păr tare, acuarele
+
+![Căsuța pentru păsări, pasul 1](../imagini/p058-078-tie-iti-pasa.webp)
+![Căsuța pentru păsări, pasul 2](../imagini/p059-080-tie-iti-pasa.webp)
+![Căsuța pentru păsări, pasul 3](../imagini/p059-082-tie-iti-pasa.webp)
+![Căsuța pentru păsări, pasul 4](../imagini/p059-084-tie-iti-pasa.webp)
+![Căsuța pentru păsări, pasul 5](../imagini/p059-086-tie-iti-pasa.webp)
+![Căsuța pentru păsări, pasul 6](../imagini/p058-079-tie-iti-pasa.webp)
+![Căsuța pentru păsări, pasul 7](../imagini/p059-081-tie-iti-pasa.webp)
+![Căsuța pentru păsări, pasul 8](../imagini/p059-083-tie-iti-pasa.webp)
+![Căsuța pentru păsări, pasul 9](../imagini/p059-085-tie-iti-pasa.webp)
+
+> [!quote]- Textul integral din ghid (p. 58)
+>
+> Activitate de creație „Casele păsărelelor”
+>
+> Forma de organizare: individual, frontal.
+>
+> Vârstă: 5+
+>
+> Materiale: o cutie goală de lapte, hârtie igienică, foarfecă/ cutter, aracet, o scobitoare, un bețișor de lemn/ un creion vechi/ o crenguță, cretă colorată/ un creion cerat de culoare oranj, o pensulă pătrată cu păr tare, acuarele.
+>
+> 1\. Discursul pedagogului: Știai că și păsările au o zi a lor? 1 aprilie este această zi. Nu, nu e ziua păcălelii, ci Ziua Internațională a Păsărilor. La 1 aprilie 1906 a fost semnată Convenția Internațională pentru Protecția Păsărilor, unul dintre primele documente ecologice. Există, așadar, oameni cărora le pasă de minunatele animale, care ne fac viața mai frumoasă. Și tu poți fi unul dintre ei.
+>
+> Astazi vom dovedi împreună că ne pasă și vom construi o căsuță-decor pentru păsări.
+>
+> Apropo, ce pasăre reprezintă simbolul păcii? (porumbelul)
+>
+> 2\. Pedagogul ghidează participanții etapizat în construirea produsului, conform modelului prezentat în continuare.
+>
+> Pași
+>
+> Modele
+>
+> Pași
+>
+> Modele
+>
+> Pasul 1. Se trasează conturul pentru ușa căsuței și se decupează folosind foarfeca sau cutterul. Apoi, se introduce bețișorul/ crenguța sub ușă, prin înțeparea hârtiei. Pentru o mai bună fixare, se poate folosi lipici instant.
+>
+> Pasul 6. După ce se usucă puțin (nu foarte mult), creează efectul de scoarță de copac, cu ajutorul unei scobitori. Pentru a obține linii mai groase, poți folosi codița unei pensule.
+>
+> Pasul 2. Cu pensula înmuiată în aracet diluat cu puțină apă, se lipesc bucățele de hârtie igienică pe întreaga suprafață a cutiei de lapte. Se obține un strat alb, ca în imagine.
+>
+> Pasul 7. După ce ai trasat linii pe fiecare latură a cutiei, poți
+>
+> reveni pentru retușuri. În jurul intrării în căsuță, crăpăturile se realizează circular.
+>
+> Pasul 3. După ce întreaga cutie este acoperită cu hârtie igienică, așteptați să se usuce. Pentru grăbirea uscării, se așază cutia lângă o sursă de căldură sau se folosește uscătorul de păr.
+>
+> Pasul 8. Opțional, poți picta frunze la baza cutiei, precum și în partea de sus a acesteia.
+>
+> Pasul 4.Folosind pastelul/bucata de cretă/creionul cerat de culoare oranj, se colorează toată suprafața cutiei, inclusiv baza cutiei (ca în imagini).
+>
+> Pasul 9. Pasărea poate fi făcută din plastilină, argilă polimerică.
+>
+> Pasul 5.Continuă cu aplicarea acuarelei de culoarea dorită pe fiecare parte a cutiei.
+>
+> Noi am ales culoarea maro, pentru a imita scoarța de copac.
+>
+> Debrifarea secvenței - prezentarea, analizarea și aprecierea lucrărilor.
+>
+> - Cum v-ați simțit în timpul activității?
+> - Ai preferat singur sau în echipă să lucrezi?
+> - Cum putem să înmulțim binele din jurul nostru?
+> - De cine îți pasă ție cel mai mult? Explică.
+> - De ce anume de... îți pasă cel mai mult?
+> - Cum putem demonstra celor din jur că ne pasă de ei? Exemplificați.
+> - Ce înseamnă pentru tine un om nepăsător?
+> - Care sunt consecințele nepăsării (lipsei de grijă) față de sine, alți oameni, natură etc?
+> - Etc.
+> - Ce trebuie să facem pentru a atrage păsări în căsuța pe care o agăți într-un copac?
+>
+> Pentru a atrage păsări în căsuța pe care ai agățat-o într-un copac, trebuie să le oferim de mâncare. Putem pune în interiorul cutiei semințe diverse (nesărate), făină de porumb măcinată mare, miez de nucă,bucățele de fructe etc. Semințele de floarea-soarelui sunt preferatele multor păsări insectivore (precum pițigoii) și sunt și foarte nutritive.
+>
+> - Dacă ai fi o pasăre ce ai o căsuță, iar la tine ar zbura o altă pasăre, ce și-a pierdut căsuța, cum vei proceda?
+
+### 2. Glasul păsărilor
+
+*5+ ani · frontal · p. 60*
+
+Copiii ascultă, ghicesc și imită trilurile.
+
+**Resurse online:** [link](https://www.youtube.com/watch?v=nINnv2dvHLo)
+
+> [!quote]- Textul integral din ghid (p. 60)
+>
+> Activitatea: Glasul păsărilor - ascultă și ghicește glasul păsărilor
+>
+> Forma de organizare: Frontal
+>
+> Vârstă: 5+
+>
+> 1\. Participanții ascultă și ghicesc glasul păsărilor.
+>
+> 2\. Se îndeamnă participații, pentru interactivitate, să imite trilul păsărilor.
+>
+> Link: https://www.youtube.com/watch?v=nINnv2dvHLo
+>
+> Debrifarea secvenței - analizarea și aprecierea activității.
+>
+> - A fost dificil/ușor să ghicești păsările, să imiți trilul păsărilor?
+> - Câte păsări ai reușit să identifici?
+
+### 3. Pinguinii și flamingo
+
+*5+ ani · frontal · p. 60*
+
+Prinselea în care „pinguinul” se mișcă repede, cu pași mici, iar „flamingo” lent, cu pași mari. Cine este prins devine pinguin.
+
+> [!quote]- Textul integral din ghid (p. 60)
+>
+> Joc distractiv: Pinguinii și flamingo
+>
+> Forma de organizare: frontal
+>
+> Vârstă: 5+
+>
+> Instrucțiuni Explicarea jocului: păsările „flamingo” se mișcă lent, făcând pași foarte mari și dând lin din aripi, iar „pinguinii” se mișcă repede, dar cu pași foarte-foarte mici, ținând mâinile lipite de corp și palmele orizontal prin părți. Un participant va fi „pinguin”, iar ceilalți sunt „flamingo”. Scopul „pinguinului” este să prindă o pasăre „flamingo”, atingând-o cu nasul, de parcă ar ciupi-o cu pliscul. În acest moment, pasărea „flamingo” se transformă în „pinguin” și continuă să prindă alte păsări „flamingo”. Jocul se încheie când nu a mai rămas nici un „flamingo”.
+
+### 4. Dansul pinguinilor
+
+*3+ ani · frontal · p. 60*
+
+Copiii imită mișcările de dans din film.
+
+**Resurse online:** [link](https://www.youtube.com/watch?v=5SvC8ViDa2A)
+
+> [!quote]- Textul integral din ghid (p. 60)
+>
+> Joc muzical-ritmic: Dansul pinguinilor
+>
+> Forma de organizare: Frontal
+>
+> Vârstă: 3+
+>
+> Participanții ascultă melodia, privesc filmul și imită mișcările de dans.
+>
+> Link: https://www.youtube.com/watch?v=5SvC8ViDa2A
+>
+> Debrifarea secvenței - analizarea și aprecierea activității.
+>
+> - A fost ușor să imiți mișcările de dans?
+> - Cum v-ați simțit în timpul dansului?
+
+### Evaluare: Prrr și Pukutu
+
+*p. 60*
+
+La „Prrr!” copiii se mișcă și spun cum se simt; la „Pukutu!” rămân nemișcați.
+
+> [!quote]- Textul integral din ghid (p. 60)
+>
+> Se va organiza în baza jocului „Prrr” și „Pukutu”. Se propune participanților să-și imagineze două păsări. Pe una o cheamă „Prrr”, iar pe alta „Pukutu”. Dacă spui „Prrr!”, toți trebuie să se ridice în vârful degetelor, să se miște prin sală, să-și miște coatele în părți, de parcă ar fi păsări care vor să-și întindă aripile și să-și exprime emoțiile cu voce tare „Astăzi mă simt... (fericit, bucuros, minunat, impresionat, relaxat etc.)”. Dacă spuneți „Pukutu!”, toți stau pe loc și încearcă să nu miște nici o pană.
+
+## Legături
+
+**Concepte:** [[empatie|Empatie]] · [[solidaritate-si-altruism|Solidaritate și altruism]] · [[exprimare-artistica|Exprimare artistică]]
+
+**Tehnici:** [[atelier-de-creatie|Atelier de creație]] · [[joc-energizant|Joc energizant]] · [[evaluarea-emotiilor|Evaluarea emoțiilor]]

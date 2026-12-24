@@ -1,0 +1,128 @@
+---
+title: "Deschide urechea bine"
+description: "Jocuri despre cum se pierde și cum se păstrează un mesaj."
+tags:
+  - "activitate"
+  - "modul-4"
+  - "ascultare-activa"
+  - "comunicare"
+tip: "activitate"
+modul: 4
+ore: 2
+varsta_minima: 5
+pagini: "74–76"
+surse:
+  - "ghid-hai-sa-coloram-pacea"
+actualizat: "2026-12-24"
+---
+
+> [!info] Pe scurt
+> - **Modul:** [[modul-4-comunicarea-interculturala|Comunicarea interculturală și relaționarea pașnică]]
+> - **Durată:** 2 ore · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 74–76
+
+Jocuri despre cum se pierde și cum se păstrează un mesaj.
+
+## Competențe vizate
+
+- Explorarea unor elemente de ascultare activă, de comunicare și relaționare cu ceilalți
+- Exprimarea adecvată a emoțiilor în interacțiunea cu copii și adulți cunoscuți în situații variate
+
+## Desfășurare
+
+### 1. Telefonul fără fir
+
+*5+ ani · frontal · p. 74*
+
+O propoziție trece în șoaptă prin cerc. Se compară finalul cu originalul și se desprind reguli: ascultăm atent, fără să întrerupem, și privim vorbitorul.
+
+> [!quote]- Textul integral din ghid (p. 74)
+>
+> Joc didactic: Telefonul fără fir
+>
+> Forma de organizare: frontal.
+>
+> Vârsta: 5+
+>
+> Instrucțiuni Educabilii stau în cerc. Un participant șoptește o propoziție la ureche vecinului din dreapta. Acesta, la rândul lui, transmite în șoaptă mesajul primit colegului și așa mai departe, până când mesajul ajunge la toată lumea din sală. Ultimul participant care îl primește, îl rostește cu voce tare.
+>
+> Pedagogul:
+>
+> - Ce observați?
+> - S-a păstrat mesajul inițial?
+>
+> Conchidem:
+>
+> - Ne ascultăm cu atenție, fără să ne întrerupem.
+> - Când ascultăm privim către vorbitor.
+
+### 2. Mingea comunicării eficiente
+
+*5+ ani · frontal · p. 75*
+
+Copiii aruncă mingea spunând un enunț despre comunicare. Cine îl primește prinde mingea doar dacă este de acord.
+
+**Materiale:** minge
+
+> [!quote]- Textul integral din ghid (p. 75)
+>
+> Joc didactic: Mingea comunicării eficiente
+>
+> Forma de organizare: frontal.
+>
+> Vârsta: 5+ Materiale didactice: minge.
+>
+> Instrucțiuni Toți participanții formează un cerc. Educabilii sunt rugați să-și imagineze că dețin „Mingea comunicării eficiente”. Ei trebuie să transmită mingea cât mai repede posibil de la unul la altul și să zică un enunț referitor la reguglile de comunicare eficientă (Stăm întorși către persoană atunci când ni se adresează. Ne întoarcem cu spatele atunci când cineva vorbește cu noi. Ne uităm la persoana care vorbește. Căscăm plictisiți când cineva vorbește cu noi.). Dacă participantul căruia i se aruncă mingea este de acord cu enunțul, atunci prinde mingea și viciversa.
+>
+> Debrifarea secvenței - analizarea și aprecierea activității.
+
+### 3. Lectura imaginii
+
+*5+ ani · frontal, în perechi · p. 75*
+
+În perechi, copiii descriu cum ascultă fiecare copil dintr-un desen și discută ce ne ajută să înțelegem un mesaj.
+
+**Materiale:** imagine (fig. 1), computer
+
+![Copii care ascultă în moduri diferite explicațiile pedagogului](../imagini/p075-108-deschide-urechea-bine.webp)
+
+> [!quote]- Textul integral din ghid (p. 75)
+>
+> Lectura imaginii
+>
+> Forma de organizare: frontal, în perechi.
+>
+> Vârsta: 5+ Materiale didactice: imagine (fig. 1), computer.
+>
+> 1\. Se prezintă fișa (fig. 1).
+>
+> 2\. Se îndeamnă participanții să observe imaginile.
+>
+> 3\. Pedagogul: „Priviți imaginea alăturată și, în perechi, discutați despre felul în care fiecare dintre copii ascultă ceea ce le spune pedagogul /psihologul.
+>
+> - Care sunt expresiile lor faciale și corporale?
+> - Ce transmitem prin comunicare?
+> - Ce trebuie să facem ca să înțelegem mesajul care ni se transmite?
+> - Cum trebuie să vorbim ca să fim înțeleși?
+> - Cum comunicăm?
+>
+> Figura 1
+>
+> Debrifarea secvenței - analizarea și aprecierea activității.
+
+### Evaluare: Chipul meu de astăzi
+
+*p. 76*
+
+Pe o coală mare, fiecare se desenează și scrie emoția sub chip.
+
+![Fețe desenate cu expresii diferite](../imagini/p076-109-deschide-urechea-bine.webp)
+
+> [!quote]- Textul integral din ghid (p. 76)
+>
+> Se solicită participanților să ia o coală de hârtie mare pe care fiecare desenează cum s-au simțit la activitate. Participanții vor scrie cu creioane colorate emoția sub chipul lor.
+
+## Legături
+
+**Concepte:** [[ascultare-activa|Ascultare activă]] · [[comunicare|Comunicare]]
+
+**Tehnici:** [[joc-energizant|Joc energizant]] · [[evaluarea-emotiilor|Evaluarea emoțiilor]]

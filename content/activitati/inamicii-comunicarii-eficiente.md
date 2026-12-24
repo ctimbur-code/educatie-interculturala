@@ -1,0 +1,141 @@
+---
+title: "Inamicii comunicării eficiente"
+description: "Mesajele care rănesc și felul în care pot fi reformulate."
+tags:
+  - "activitate"
+  - "modul-4"
+  - "comunicare"
+  - "ascultare-activa"
+  - "rezolvarea-conflictelor"
+  - "respect"
+tip: "activitate"
+modul: 4
+ore: 1
+varsta_minima: 5
+pagini: "80–81"
+surse:
+  - "ghid-hai-sa-coloram-pacea"
+actualizat: "2026-12-24"
+---
+
+> [!info] Pe scurt
+> - **Modul:** [[modul-4-comunicarea-interculturala|Comunicarea interculturală și relaționarea pașnică]]
+> - **Durată:** 1 oră · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 80–81
+
+Mesajele care rănesc și felul în care pot fi reformulate.
+
+## Competențe vizate
+
+- Utilizarea unor elemente de ascultare activă
+- Explorarea abilităților de relaționare interculturală, pașnică cu ceilalți
+
+## Desfășurare
+
+### 1. Rudi, ciocănitoarea
+
+*5+ ani · frontal · p. 80*
+
+Rudi îi jignește și îi ignoră pe colegi. Copiii analizează cuvintele, tonul și corpul, apoi rescriu dialogurile respectuos și le joacă.
+
+![Ciocănitoarea Rudi și veverița Mira pe drumul spre școală](../imagini/p080-116-inamicii-comunicarii-eficiente.webp)
+![Rudi și mistrețul Buru în clasă](../imagini/p080-117-inamicii-comunicarii-eficiente.webp)
+
+> [!quote]- Textul integral din ghid (p. 80)
+>
+> Forma de organizare: frontal.
+>
+> Vârsta: 5+
+>
+> Instrucțiuni Se povestește și analizează textul „Rudi, ciocănitoarea”.
+>
+> Rudi este o ciocănitoare obișnuită să spună multe lucruri răutăcioase și să critice pe toată lumea. Pentru a înțelege mai bine ce vreau să spun, iată câteva exemple:
+>
+> Într-o dimineață, Rudi s-a întâlnit în drum spre școală cu colega ei de clasă, veverița Mira. Cum a văzut-o, Rudi i-a spus pe un ton răutăcios:
+>
+> - Nu cred că te vei descurca la testul de astăzi de la matematică, așa nătăfleață cum ești!
+>
+> Mira a plecat capul, abia stăpânindu-și lacrimile.
+>
+> În altă zi, Buru, purcelul mistreț, a venit să-i povestească ceva lui Rudi, însă aceasta a început să bată din picior plictisită, să privească în altă parte și să-i spună în cele din urmă:
+>
+> - Nu mă interesează poveștile tale plictisitoare!
+>
+> Jignit și nedumerit, Buru s-a întors în banca lui.
+>
+> Debrifarea secvenței
+>
+> - Ce părere ai despre cuvintele pe care le folosește Rudi?
+> - Cum ai descrie limbajul corpului și tonul vocii ei?
+> - Cum se simt celelalte animale atunci când Rudi le vorbește astfel?
+> - Crezi că Rudi ascultă activ ceea ce îi transmit animalele? Argumentează.
+> - Gândiși-vă la ultima ceartă cu prietenul vostru și analizați felul în care ați comunicat atunci.
+> - Ce inamici ai comunicării v-au împiedicat să găsiți o soluție?
+>
+> Împărțiți în două echipe, modificați dialogurile dintre Rudi și celelalte animale, astfel încât Rudi să aibă o comunicare respectuoasă și eficientă cu colegii ei. Folosiți toate elementele ascultării active. Fiecare echipă va prezenta unul dintre cele două dialoguri sub forma unor jocuri de rol.
+
+### 2. Interviu cu un expert în ascultare activă
+
+*6+ ani · în perechi · p. 80*
+
+În perechi, copiii pregătesc cel puțin trei întrebări și joacă interviul.
+
+**Materiale:** microfon
+
+> [!quote]- Textul integral din ghid (p. 80)
+>
+> Joc de rol: Interviul
+>
+> Forma de organizare: în perechi.
+>
+> Vârsta: 6+ Materiale didactice: microfon
+>
+> 1\. Se solică educabililor ca împreună cu un coleg să pregătească întrebări pentru un interviu pe care l-ar lua în calitate de jurnaliști unui expert în ascultarea activă.
+>
+> 2\. Se pregătesc cel puțin trei întrebări și apoi se transpune situația într-un joc de rol.
+>
+> Debrifarea secvenței - analizarea și aprecierea activității.
+
+### 3. Reformulează mesajul
+
+*6+ ani · două echipe · p. 81*
+
+O echipă extrage mesaje care blochează comunicarea (critici, porunci, etichete), cealaltă le reformulează în mesaje de sprijin.
+
+> [!quote]- Textul integral din ghid (p. 81)
+>
+> Forma de organizare: două echipe
+>
+> Vârsta: 6+
+>
+> Membrii echipei numărul 1 vor extrage rând pe rând dintr-un bol mesaje care blochează comunicarea. Membrii echipei numărul 2 vor reformula acele mesaje, astfel încât ele să transmită sprijin și încurajare și să faciliteze ascultarea activă. După câteva bilețele, cele două echipe vor face schimb de roluri.
+>
+> Mesaje care blochează comunicarea:
+>
+> - Niciodată nu ești atent!
+> - Ce idee proastă ai avut!
+> - Ești pur și simplu nătăfleț!
+> - Cum ai putut să spui așa o prostie?!
+> - Ești campionul răspunsurilor greșite!
+> - De ce nu ești în stare să faci și tu ceva bun, măcar o dată?!
+> - Fă imediat cum spun eu!
+> - Nu mă interesezi absolut deloc!
+
+### Evaluare: Obiectul care circulă
+
+*p. 81*
+
+Fiecare completează un enunț despre cum se simte și de ce.
+
+> [!quote]- Textul integral din ghid (p. 81)
+>
+> Participanții stau în cerc, transmit din mână în mână un obiect (jucărie de pluș, cariocă, minge etc.) și completează oral un enunț la alegere:
+>
+> - Sunt bucuros/bucuroasă (trist/tristă), pentru că astăzi ...................
+> - Sunt ne/fericit(ă), pentru că astăzi ............
+> - Sunt relaxat(ă), pentru că astăzi ...........
+
+## Legături
+
+**Concepte:** [[comunicare|Comunicare]] · [[ascultare-activa|Ascultare activă]] · [[rezolvarea-conflictelor|Rezolvarea conflictelor]] · [[respect|Respect]]
+
+**Tehnici:** [[lectura-ghidata|Lectura ghidată]] · [[joc-de-rol|Joc de rol]] · [[enunturi-de-completat|Enunțuri de completat]]

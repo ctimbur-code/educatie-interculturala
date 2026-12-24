@@ -1,0 +1,139 @@
+---
+title: "Brățara prieteniei"
+description: "Prietenia prinde formă într-un obiect făcut cu mâna."
+tags:
+  - "activitate"
+  - "modul-7"
+  - "prietenie"
+  - "exprimare-artistica"
+tip: "activitate"
+modul: 7
+ore: 3
+varsta_minima: 5
+pagini: "119–121"
+surse:
+  - "ghid-hai-sa-coloram-pacea"
+actualizat: "2026-12-24"
+---
+
+> [!info] Pe scurt
+> - **Modul:** [[modul-7-fantezia-si-imaginatia|Fantezia și imaginația]]
+> - **Durată:** 3 ore · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 119–121
+
+Prietenia prinde formă într-un obiect făcut cu mâna.
+
+## Competențe vizate
+
+- Manifestarea receptivității față de mesajele exprimate prin limbaj artistico-plastic
+- Exprimarea ideilor și trăirilor personale prin utilizarea elementelor de limbaj artistico-plastic
+- Participarea la activități integrate adaptate nivelului de vârstă, în care se asociază elemente de exprimare vizuală, muzicală, verbală, kinestezică
+
+## Desfășurare
+
+### 1. Brățara prieteniei
+
+*5+ ani · individual, frontal · p. 119*
+
+După o discuție despre asemănările și diferențele dintre prieteni, copiii fac o brățară din fire colorate, prin înfășurare și înnodare, în cinci pași ilustrați.
+
+**Materiale:** sfoară colorată, o mapă cu clips sau bandă adezivă, riglă, foarfecă
+
+![Brățara prieteniei: materialele și firele tăiate](../imagini/p119-187-bratara-prieteniei.webp)
+![Brățara prieteniei: pașii 2 și 3](../imagini/p120-188-bratara-prieteniei.webp)
+![Brățara prieteniei: nodul în formă de 4](../imagini/p120-189-bratara-prieteniei.webp)
+![Brățări terminate](../imagini/p120-190-bratara-prieteniei.webp)
+![Mai multe brățări purtate la mână](../imagini/p120-191-bratara-prieteniei.webp)
+
+> [!quote]- Textul integral din ghid (p. 119)
+>
+> Activitatea: Brățara prieteniei
+>
+> Forma de organizare: individual, frontal.
+>
+> Materiale necesare: sfoară colorată, o mapă cu clips sau bandă adezivă, riglă, foarfecă.
+>
+> Vârsta: 5+ Pedagogul
+>
+> - Ai prieteni?
+> - Prin ce te asemeni și prin ce te deosebești de prietena/prietenul tău? (Prieteni pot fi și părinții, bunicii, frații sau surorile, animalul de companie etc.) Se știe că între prieteni se creează o legătură specială. De multe ori simțim nevoia de a dărui prietenei/prietenului nostru ceva care să-i spună cât de mult o/îl prețuim.
+> - Și ce e mai potrivit decât o brățară a prieteniei, făcută chiar de tine?
+>
+> Există nenumărate modele, dar cele mai ușoare sunt cele făcute din fire, prin răsucire, înnodare și împletire. Poți încerca și tu, respectând cu atenție etapele următoare.
+>
+> Etape:
+>
+> Pasul 1. Taie câte două bucăți de 80 cm lungime, din fiecare culoare aleasă.
+>
+> Pasul 2. Îndoaie la mijloc firele pregătite și apoi înnoadă, astfel încât să obții o buclă, ca în figura 2.
+>
+> Pasul 3. Fixează bine capătul cu buclă al mănunchiului, lipindu-l cu bandă adezivă de masa de lucru sau prinzându-l în clipsul unei mape (fig. 3).
+>
+> Alege două fire de aceeași culoare și începe să înfășori cu ele restul mănunchiului, cât mai strâns, fără a lăsa spații între fire.
+>
+> Pasul 4. Când vrei să continui cu altă culoare, trebuie mai întâi să faci un nod, astfel: treci cele două fire pe deasupra mănunchiului, formând cifra 4, ca în figura 4a (sau cifra 4 în oglindă, în funcție de sensul în care ai înfășurat). După aceea, introduci capătul firelor prin bucla cifrei 4 (fig. 4b) și strângi bine (fig. 4c). Apoi, alegi două fire de altă culoare și înfășori mai departe.
+>
+> Repetă acest pas, finalizând de fiecare dată cu un nod înainte să schimbi culoarea.
+>
+> Pasul 5. Probează brățara din când în când. Atunci când ai ajuns la lungimea dorită, finalizează cu un nod de tip cifra 4 (fig. 4a, 4b), apoi repetă nodul, pentru siguranță. Desparte în două mănunchiuri firele rămase (fig. 5). Pe acestea le vei folosi pentru a lega brățara la mână, trecând unul dintre mănunchiuri prin buclă și apoi înnodând. Opțional, poți împleti firele rămase la capete.
+>
+> Debrifarea secvenței - analizarea și concluzionarea activității în baza produselor create.
+>
+> Brățara este gata! Dacă nu ți-a ieșit perfectă din prima, nu te îngrijora! Perfecțiunea vine odată cu exercițiul. Brățările au un efect mai spectaculos atunci când sunt purtate în număr mai mare.
+
+### 2. Prietenii noștri (colaj)
+
+*6+ ani · individual, frontal · p. 120*
+
+Fotografiile prietenilor sunt decupate, amestecate și decorate, apoi grupul inventează o poveste comună.
+
+**Materiale:** fotografiile prietenilor, carton, hârtie colorată, foarfecă, lipici, creioane colorate etc.
+
+> [!quote]- Textul integral din ghid (p. 120)
+>
+> Joc de creație: Prietenii noștri (colaj)
+>
+> Forma de organizare: individual, frontal.
+>
+> Vârsta: 6+ Materiale didactice: fotografiile prietenilor, carton, hârtie colorată, foarfecă, lipici, creioane colorate etc.
+>
+> Instrucțiuni Participanții vor aduce fotografii ale prietenilor. Toate vor fi montate într-un colaj. Participanții le vor decupa, le vor amesteca în combinații ciudate le pot decora sau adăuga legende. La final vor crea o poveste comună în baza colajului.
+>
+> Debrifarea secvenței - analizarea și aprecierea jocului (emoții, impresii).
+
+### 3. Călătoria rostogolită
+
+*5+ ani · în echipă, frontal · p. 120*
+
+Echipele construiesc, din nasturi, creioane, spaghete și plastilină, un vehicul pentru o minge de tenis.
+
+**Materiale:** o minge de tenis, nasturi, creioane, bucăți de spaghetti, bucăți de plastilină
+
+> [!quote]- Textul integral din ghid (p. 120)
+>
+> Joc distractiv: Călătoria rostogolită „Prietenul meu cel mai bun”
+>
+> Forma de organizare: în echipă, frontal.
+>
+> Vârsta: 5+ Materiale didactice: o minge de tenis, nasturi, creioane, bucăți de spaghetti, bucăți de plastilină.
+>
+> Participanții sunt anunțați că prietenul lor cel mai bun (o minge de tenis) trebuie să se ducă până la casa bunicii sale, dar nu poate găsi mijlocul de transport potrivit. Utilizând 5 nasturi, 4 creioane, 20 de bucăți de spaghetti și 15 bucăți de plastilină, vor crea un vehicul pentru prietenul lor.
+>
+> Debrifarea secvenței - analizarea și aprecierea jocului (emoții, impresii).
+
+### Evaluare: Un tren plin de…
+
+*p. 121*
+
+Fiecare adaugă o emoție sau un cuvânt și repetă tot lanțul de până atunci.
+
+> [!quote]- Textul integral din ghid (p. 121)
+>
+> Un tren plin de...
+>
+> Participanții stau în cerc. Cineva începe, spunând: „A venit un tren plin de...” și specifică cu ce este încărcat trenul, de exemplu (bucurie, tristețe, prietenie, fericire, furie etc). Următorul adaugă un cuvânt la listă și repetă toate cuvintele precedente.
+
+## Legături
+
+**Concepte:** [[prietenie|Prietenie]] · [[exprimare-artistica|Exprimare artistică]]
+
+**Tehnici:** [[atelier-de-creatie|Atelier de creație]] · [[joc-energizant|Joc energizant]] · [[evaluarea-emotiilor|Evaluarea emoțiilor]]

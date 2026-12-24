@@ -1,0 +1,154 @@
+---
+title: "Povestea florilor"
+description: "Flori din hârtie, plante aromate și un joc al încrederii."
+tags:
+  - "activitate"
+  - "modul-7"
+  - "exprimare-artistica"
+  - "prietenie"
+tip: "activitate"
+modul: 7
+ore: 2
+varsta_minima: 5
+pagini: "115–116"
+surse:
+  - "ghid-hai-sa-coloram-pacea"
+actualizat: "2026-12-24"
+---
+
+> [!info] Pe scurt
+> - **Modul:** [[modul-7-fantezia-si-imaginatia|Fantezia și imaginația]]
+> - **Durată:** 2 ore · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 115–116
+
+Flori din hârtie, plante aromate și un joc al încrederii.
+
+## Competențe vizate
+
+- Manifestarea receptivității față de mesajele exprimate prin limbaj artistico-plastic
+- Exprimarea ideilor și trăirilor personale prin utilizarea elementelor de limbaj artistico-plastic
+- Participarea la activități integrate adaptate nivelului de vârstă, în care se asociază elemente de exprimare vizuală, muzicală, verbală, kinestezică
+
+## Desfășurare
+
+### 1. Zânele florilor
+
+*5+ ani · frontal · p. 115*
+
+Vizionarea unui basm, urmată de întrebări despre personaje, loc, impresii.
+
+**Resurse online:** [link](https://www.youtube.com/watch?v=XPDS0hv4JgM)
+
+> [!quote]- Textul integral din ghid (p. 115)
+>
+> Activitatea: Povestea florilor
+>
+> Forma de organizare: frontal.
+>
+> Vârsta: 5+
+>
+> - Participanții privesc basmul „Zânele florilor” (The Flower Fairies Story).
+> - Link: https://www.youtube.com/watch?v=XPDS0hv4JgM
+>
+> Debrifarea secvenței - analizarea și concluzionarea activității în baza celor vizionate.
+>
+> - Despre cine se povestește în acest video?
+> - Unde are loc acțiunea?
+> - Ce ați văzut/ auzit /simțit?
+> - Ce ați aflat?
+> - Ce ați reținut?
+> - Etc.?
+
+### 2. Flori din hârtie
+
+*6+ ani · individual, frontal · p. 115*
+
+Trei cercuri pliate ca un acordeon, îndoite și lipite formează o floare.
+
+**Materiale:** carton, hârtie colorată, foarfecă, lipici, creioane colorate etc.
+
+![Flori din hârtie, pașii 1–3](../imagini/p115-178-povestea-florilor.webp)
+![Flori din hârtie, pașii 4–5](../imagini/p115-179-povestea-florilor.webp)
+
+> [!quote]- Textul integral din ghid (p. 115)
+>
+> Joc de creație: Florile
+>
+> Forma de organizare: individual, frontal.
+>
+> Vârsta: 6+ Materiale didactice: carton, hârtie colorată, foarfecă, lipici, creioane colorate etc.
+>
+> Instrucțiuni Pedagogul explică etapele:
+>
+> Pasul 1. Se trasează cercuri de mărimea dorită, în funcție de numărul de flori pe care vrei să îl faci (pentru o floare, sunt necesare trei cercuri). Poți trasa cercurile cu ajutorul unui pahar de plastic sau cu compasul.
+>
+> Pasul 2. Se pliază fiecare cerc în parte (ca la acordeon: o îndoitură pe față, una pe spate, una pe față etc.).
+>
+> Pasul 3.Fiecare cerc pliat se îndoaie de la jumătate
+>
+> Pasul 4. Se desfac pliurile celor trei forme obținute și se lipesc cu vârful într-un punct comun. Rezultă astfel o floare.
+>
+> Pasul 5. Poți așeza florile într-o vază. Îți trebuie doar hârtie colorată, foarfecă, lipici și un strop de imaginație.
+>
+> Debrifarea secvenței - analizarea și aprecierea lucrărilor. Prezentarea produselor prin intermediul tehnicei Turul galeriei.
+
+### 3. Floricele de porumb
+
+*5+ ani · perechi, frontal · p. 115*
+
+În perechi, un copil îl hrănește pe celălalt cu zece floricele, folosind o linguriță, fără să cadă vreuna. După rundele de probă se discută cum pot colabora mai bine.
+
+> [!quote]- Textul integral din ghid (p. 115)
+>
+> Joc distractiv: Floricele de porumb (pop-corn)
+>
+> Forma de organizare: perechi, frontal.
+>
+> Vârsta: 5+
+>
+> Participanții formează perechi. Fiecărei perechi i se acordă o lingură de plastic, 2 bucăți de stofă pentru legarea ochilor și 10 floricele de porumb. Sarcina perechilor este ca o persoană s-o hrănească pe cealaltă folosind lingurița de plastic, dar fără ca vreo floricică de porumb să cadă jos. Activitatea începe la comanda pedagogului. Acest exercițiu poate fi desfășurat în câteva etape: prima rundă doar pentru încercare, iar următoarele, având discuții scurte despre îmbunătățirea performanțelor. De fiecare dată rezultatele pot fi comparate și discutate.
+>
+> Debrifarea secvenței - analizarea și aprecierea jocului (emoții, impresii).
+
+### 4. Săculețe aromate
+
+*6+ ani · frontal · p. 116*
+
+Copiii usucă plante aromate și le leagă în săculețe de pânză.
+
+**Materiale:** săculețe, borcan de 3 litri, cretă, foarfece, panglică colorată
+
+> [!quote]- Textul integral din ghid (p. 116)
+>
+> Joc: Săculețe aromate
+>
+> Forma de organizare: frontal.
+>
+> Materiale didactice: săculețe, borcan de 3 litri, cretă, foarfece, panglică colorată.
+>
+> Vârsta: 6+
+>
+> Colectați împreună cu participanții rămurele înflorite de plante mirositoare (levănțică, iasomie, salvie, busuioc, mintă etc.) și lăsați-le câteva zile să se usuce la soare. Între timp, participanții pot confecționa săculețe: se pune un borcan de 3 litri pe o bucată de stofă, se trasează conturul fundului borcanului cu cretă sau săpun subțire și se taie cu foarfecele. Florile aromate se pun în mijloc și se leagă stofa cu o panglică colorată. Săculețele mirositoare pot fi puse în dulapuri, în sertare, printre haine, pe mobilă.
+>
+> Debrifarea secvenței - analizarea și aprecierea jocului (emoții, impresii).
+>
+> Concluzie: Veți observa că hainele vă sunt parfumate, iar insectele fug speriate!
+
+### Evaluare: Petala mea
+
+*p. 116*
+
+Fiecare stă lângă o petală desenată pe asfalt și sare în mijlocul ei când starea enunțată i se potrivește.
+
+![Floare cu petale, pentru evaluare](../imagini/p116-180-povestea-florilor.webp)
+
+> [!quote]- Textul integral din ghid (p. 116)
+>
+> Se va contura cu creta conturul unei flori pe asfalt. Fiecărui participant îi este atribuită o petală. Participanții stau lângă petala desenată, iar pedagogul enunță o stare. Dacă participantul se identifică cu starea enunțată, sare în mijlocul petalei.
+>
+> Exemplu. Astăzi m-am simțit: acceptat, afectuos, ambițios, amuzant, bucuros, calm, curajos, determinat, energic, entuziasmat, fericit, în siguranță, liniștit, motivat, protejat, trist, furios, sensibil etc.
+
+## Legături
+
+**Concepte:** [[exprimare-artistica|Exprimare artistică]] · [[prietenie|Prietenie]]
+
+**Tehnici:** [[vizionare-ghidata|Vizionarea ghidată]] · [[vas|Tehnica VAS (Văd / Aud / Simt)]] · [[atelier-de-creatie|Atelier de creație]] · [[turul-galeriei|Turul galeriei]] · [[joc-energizant|Joc energizant]] · [[evaluarea-emotiilor|Evaluarea emoțiilor]]
