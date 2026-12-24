@@ -48,3 +48,11 @@ Se adaugă doar la final. Format: `## [AAAA-LL-ZZ] operație | titlu`.
 - Cele 41 de activități din modulele 2–7 au secțiunile „Pentru profesor” și „Pe înțelesul copiilor”. Toate cele 48 de activități au acum teorie.
 - Punctele sensibile din ghid sunt adunate în [[observatii-asupra-surselor|Observații asupra surselor]].
 - Rămas de făcut: scenariile, conceptele fără teorie extinsă (valori, curaj, comunicare, emoții și altele), dicționarul pentru copii.
+
+## [2026-12-24] teorie | Noțiunile rămase și scenariile
+
+- Completate cu teorie și surse cele 14 concepte rămase. Toate cele 29 de concepte au acum teorie extinsă; textul vechi este la „Ce spune ghidul”.
+- Cele două scenarii au secțiunile „Pentru profesor” și „Pe înțelesul copiilor”.
+- Surse consultate prin rezumat, nu integral: modelul de competențe al Consiliului Europei, cadrul UNESCO pentru educația artistică, Recomandarea CM/Rec(2019)1.
+- De urmărit: Legea nr. 326/2025 cu privire la activitatea de voluntariat a înlocuit Legea nr. 121/2010; textul nou nu a fost analizat.
+- Rămas de făcut: dicționarul pentru copii, pagina despre copiii afectați de război, „Un grup, mai multe limbi”, „Profesorul ca facilitator”.

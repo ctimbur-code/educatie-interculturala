@@ -21,6 +21,43 @@ Căciula lui Guguță, care crește ca să încapă toți sub ea, este metafora 
 
 **Grup-țintă:** copii refugiați și nerefugiați, 6/7–17/18 ani · **Tip:** recreațional, nonformal, intercultural · **Loc:** sală multifuncțională sau spațiu în aer liber
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Un grup bun crește ca să încapă toți, iar fiecare rămâne el însuși.
+
+**Teoria pe scurt.** [[incluziunea-copiilor-refugiati|Incluziunea]] înseamnă că grupul se adaptează ca fiecare să participe, nu doar că îl primește. [[apartenenta-si-comunitate|Apartenența]] este sentimentul că ai un loc. **Metafora căciulii** le arată pe amândouă: căciula se schimbă, copiii nu trebuie să devină la fel. O **cultură** nu este identică cu o țară: în aceeași țară trăiesc oameni cu limbi, obiceiuri și gusturi diferite. Vezi și [[diversitate|Diversitate]].
+
+**Egalitate și nediscriminare**
+
+- „Copii refugiați și nerefugiați” este un termen pentru planificare. În fața grupului spune doar „copii”.
+- La **Case din lume** și **Steagul lumii noastre**, copilul alege liber țara, locul sau simbolul. Poate inventa.
+- La **Ritmuri sub căciulă**, scenariul pune „ritmuri africane” lângă „moldovenești”. Africa este un continent cu multe țări. Numește țara și instrumentul.
+- La **Piața prieteniei**, evită standurile cu o singură etichetă și un „gest specific”. Pune obiecte din viața de azi și spune „unii oameni din…”.
+- Grupa de vârstă este foarte largă. Dă adolescenților roluri de facilitatori, ca să nu se simtă tratați ca niște copii mici.
+
+**La ce să fii atent**
+
+- **Introducerea:** alege trei-patru întrebări. „Ce lucru frumos din țara ta ai arăta?” poate trezi dor. Permite „trec peste”.
+- **Sub căciula noastră** are o oprire bruscă a muzicii și alergare. Scade treptat volumul și mergeți la pas.
+- **Case din lume:** scenariul propune casa proprie. Unii copii și-au pierdut casa. Spune „o casă reală sau din vis” și nu cere comparații.
+- **Fotografia de grup:** arată casele, nu fețele copiilor. Orice imagine cu copii cere acordul familiei.
+- **Căciula trecută de la unul la altul:** nu o puneți pe cap, din motive de igienă și de confort.
+- **Cuvinte sub căciulă:** cuvântul „pace” poate emoționa. Acceptă și un alt cuvânt bun.
+
+**O întrebare grea: „De ce nu vin și părinții mei sub căciulă?”** Răspuns posibil: „Poți face loc pentru ei în poveste. Căciula crește cât are nevoie inima ta. Vrei să desenezi un loc pentru ei?” După activitate, vorbește cu copilul separat și anunță psihologul dacă suferința continuă.
+
+*Text al redacției. Explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Căciula lui Guguță crește. Intră un copil, apoi încă unul. Este cald și este loc. Tu pe cine chemi?”
+
+**8–11 ani.** „Căciula magică nu le cere copiilor să fie la fel. Ea crește. Așa poate face și un grup: schimbă o regulă, învață un salut, arată un desen. Când vine cineva nou, nu trebuie să se micșoreze el ca să încapă. Creștem noi locul.”
+
+**Întrebare de discuție.** Ce regulă ar trebui să aibă căciula noastră ca toți să se simtă bine?
+
+**12 ani și peste.** Ce schimbă un grup la sine când primește pe cineva nou?
+
 ## Etape
 
 | Nr. | Etapa | Minute | Obiectiv |

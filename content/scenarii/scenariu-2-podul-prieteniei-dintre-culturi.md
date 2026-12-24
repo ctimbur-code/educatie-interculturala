@@ -21,6 +21,43 @@ Podul este metafora întregii activități: de la eșarfa ținută în doi pân�
 
 **Grup-țintă:** copii refugiați și nerefugiați, 7–16 ani · **Tip:** recreațional, nonformal, intercultural · **Loc:** sală multifuncțională sau spațiu în aer liber
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Putem ajunge unul la altul și fără aceeași limbă. Un pod se construiește din ambele părți.
+
+**Teoria pe scurt.** [[comunicare-nonverbala|Comunicarea nonverbală]] ne ajută să cooperăm când lipsesc cuvintele, dar gesturile nu au un înțeles unic. **Cooperarea** cere un scop comun și roluri egale. [[empatie|Empatia]] înseamnă să încerci să înțelegi și apoi să întrebi. **Podul** este o imagine bună pentru dialog: fiecare își păstrează malul și face un pas. Vezi și [[convietuire-pasnica|Conviețuire pașnică]].
+
+**Egalitate și nediscriminare**
+
+- **Călătoriile unui cuvânt** descrie Africa printr-un singur gest, alături de țări. Alege o țară anume și spune: „Unii oameni din… se pot saluta așa.” Adaugă și alte saluturi din același loc.
+- **Harta emoțiilor culturale** leagă o emoție de o țară. Schimbă întrebarea: „Ce loc de pe hartă te face curios?” Nu lipiți emoții peste popoare.
+- **Dialog fără cuvinte** cere „perechi din culturi diferite”. Nu anunța acest criteriu. Formează perechile prin joc.
+- **Mozaicul prieteniei** cere un simbol al „propriei culturi”. Oferă și varianta „un simbol important pentru mine”.
+- Pentru copiii care se deplasează sau văd greu, lărgește traseul, folosește contrast și dă instrucțiuni prin mai multe simțuri.
+
+**La ce să fii atent**
+
+- **Harta lumii** poate arăta țara natală, zone de război sau granițe disputate. Nu cere copiilor să arate de unde vin.
+- **Podul invizibil** pornește de la un cântec despre un pod dărâmat. Pentru unii copii, imaginea poate aminti de distrugeri. Începe direct cu podul care se construiește.
+- **Puntea umană:** ține o distanță confortabilă. Atingerea este la alegere. Înlocuiește fluierul cu un semn al mâinii.
+- „Dacă eșarfa cade, revii la start” poate frustra. Permite continuarea din locul unde a căzut.
+- **Salutul inimii:** starea se poate arăta și cu degetul mare sau cu o culoare.
+- **DJ Intercultural:** ascultă dinainte versurile și melodiile.
+
+**O întrebare grea: „Pot fi prieten cu cineva din țara cu care suntem în război?”** Răspuns posibil: „Un copil nu hotărăște războaiele. Ai voie să fii supărat și ai voie să nu fii pregătit. Poți cunoaște omul din fața ta, când vrei tu. Aici avem grijă ca nimeni să nu fie jignit pentru țara lui.” Dacă tema apasă grupul, cere sprijinul psihologului.
+
+*Text al redacției. Explicațiile largi sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Podul leagă două maluri. Eu fac un pas. Tu faci un pas. Ne întâlnim la mijloc și ne salutăm.”
+
+**8–11 ani.** „Uneori, între doi copii este un râu: altă limbă, alt joc, alt fel de a saluta. Podul nu face râul să dispară. Ne ajută să trecem. Îl construim cu priviri atente, gesturi, răbdare și cuvinte bune. Dacă doar unul construiește, podul se oprește la mijloc.”
+
+**Întrebare de discuție.** Din ce „materiale” se face un pod între oameni?
+
+**12 ani și peste.** Ce faci când celălalt nu este încă pregătit să treacă podul?
+
 ## Etape
 
 | Nr. | Etapa | Minute | Obiectiv |
