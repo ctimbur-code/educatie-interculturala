@@ -29,7 +29,7 @@ Limba de lucru: română, cu diacritice corecte (ș, ț cu virgulă).
 
 ## Format
 
-- Nume de fișiere: litere mici, fără diacritice, cu cratime, unice în tot vaultul.
+- Nume de fișiere: litere mici, fără diacritice, cu cratime, unice în tot vaultul. Excepție: `index.md` din fiecare folder, care dă titlul folderului pe site.
 - Linkuri interne: `[[nume-fisier|Titlu]]`; în tabele, `[[nume-fisier\|Titlu]]`.
 - Frontmatter obligatoriu: `title`, `description`, `tags`, `tip`, `actualizat`. Valori pentru `tip`: `activitate`, `modul`, `scenariu`, `concept`, `tehnica`, `resursa`, `sursa`, `index`, `intern`.
 - Activitățile au în plus `modul`, `ore`, `varsta_minima`, `pagini`, `surse`.

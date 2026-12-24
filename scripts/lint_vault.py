@@ -21,9 +21,10 @@ def main() -> int:
     pagini = [p for p in CONTENT.rglob("*.md") if ".obsidian" not in p.parts]
 
     for nume, n in Counter(p.stem for p in pagini).items():
-        if n > 1:
+        if n > 1 and nume != "index":
             probleme.append(f"nume de fișier repetat: {nume}")
 
+    # paginile index.md dau titlul folderelor pe site și nu sunt ținte de linkuri
     dupa_nume = {p.stem: p for p in pagini}
     este_intern = {p.stem: p.relative_to(CONTENT).parts[0] == INTERN for p in pagini}
     trimiteri: dict[str, set[str]] = {}
@@ -39,8 +40,9 @@ def main() -> int:
                 if not re.search(rf"^{camp}:", antet.group(1), re.M):
                     probleme.append(f"{rel}: lipsește câmpul „{camp}”")
 
-        trimiteri[p.stem] = {t.strip() for t in LINK.findall(text)}
-        for tinta in trimiteri[p.stem]:
+        tinte = {t.strip() for t in LINK.findall(text)}
+        trimiteri.setdefault(p.stem, set()).update(tinte)
+        for tinta in tinte:
             if tinta not in dupa_nume:
                 probleme.append(f"{rel}: link rupt către „{tinta}”")
             elif este_intern[tinta] and not este_intern[p.stem]:
