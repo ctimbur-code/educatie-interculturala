@@ -21,7 +21,7 @@ actualizat: "2026-12-24"
 > - **Modul:** [[modul-3-frumusetea-din-inima|Frumusețea din inimă (credințe și valori)]]
 > - **Durată:** 1 oră · **Vârstă:** de la 5 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 66–67
 
-[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/teatru-de-umbre-curaj-si-lasitate.zip)
+[Descarcă pachetul activității (ZIP)](https://ctimbur-code.github.io/educatie-interculturala/static/pachete/teatru-de-umbre-curaj-si-lasitate.zip)
 Conține ghidul profesorului, ilustrațiile de proiectat și paginile originale din ghid.
 
 Copiii construiesc un teatru de umbre și pun în scenă întâlnirea dintre Curaj și Lașitate.

@@ -23,7 +23,7 @@ actualizat: "2026-12-24"
 > - **Modul:** [[modul-4-comunicarea-interculturala|Comunicarea interculturală și relaționarea pașnică]]
 > - **Durată:** 2 ore · **Vârstă:** de la 4 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 70–73
 
-[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/ce-spun-gesturile-mele.zip)
+[Descarcă pachetul activității (ZIP)](https://ctimbur-code.github.io/educatie-interculturala/static/pachete/ce-spun-gesturile-mele.zip)
 Conține ghidul profesorului, fișele de tipărit și paginile originale din ghid.
 
 Limbajul corpului, mimica și sunetele, ca punte între copii care nu vorbesc aceeași limbă.

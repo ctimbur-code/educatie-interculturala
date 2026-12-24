@@ -23,7 +23,7 @@ actualizat: "2026-12-24"
 > - **Modul:** [[modul-3-frumusetea-din-inima|Frumusețea din inimă (credințe și valori)]]
 > - **Durată:** 2 ore · **Vârstă:** de la 4 ani (vezi fiecare secvență) · **Sursă:** [[ghid-hai-sa-coloram-pacea|Ghid]], p. 60–63
 
-[Descarcă pachetul activității (ZIP)](https://nudoarmetudor.github.io/educatie-interculturala/static/pachete/bunatatea.zip)
+[Descarcă pachetul activității (ZIP)](https://ctimbur-code.github.io/educatie-interculturala/static/pachete/bunatatea.zip)
 Conține ghidul profesorului, fișele de tipărit și paginile originale din ghid.
 
 Faptele bune, recunoscute în povești și în viața de zi cu zi.

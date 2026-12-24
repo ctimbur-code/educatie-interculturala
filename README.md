@@ -2,7 +2,7 @@
 
 Materiale de educație interculturală și conviețuire pașnică, publicate ca site cu [Quartz 5](https://quartz.jzhao.xyz).
 
-Site: https://nudoarmetudor.github.io/educatie-interculturala
+Site: https://ctimbur-code.github.io/educatie-interculturala
 
 ## Ce se află unde
 
