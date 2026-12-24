@@ -36,6 +36,22 @@ Zilele de naștere, muzica și apa leagă anotimpurile de povestea fiecăruia.
 
 Copiii se aliniază după luna nașterii, apoi după anotimp, și povestesc cum își sărbătoresc ziua. Se formează echipele pentru secvența următoare.
 
+> [!quote]- Textul integral din ghid (p. 112)
+>
+> Joc de creație: Graficul zilelor de naștere
+>
+> Forma de organizare: frontal.
+>
+> Vârsta: 5+
+>
+> Instrucțiuni Participanții sunt îndemnați să se alinieze conform lunilor de naștere (apoi anotimpurilor). Pedagogul împreună cu educabilii constată în care lună sau în care anotimp s-au adunat cel mai mare număr de participanți și discută care ar putea fi cauza. Cum sărbătoresc ziua de naștere. Ce cadouri au primit în dar etc.
+>
+> Se formează echipele pentru secvența 2 (M-am născut în anotimpul...)
+>
+> Debrifarea secvenței - analizarea și aprecierea activității.
+>
+> Pedagogul printr-o conversație dirijată ghidează participanții către subiectul „Anotimpurile.”
+
 ### 2. M-am născut în anotimpul…
 
 *5+ ani · în echipă (4 echipe, conform anotimpurilor) · p. 113*
@@ -43,6 +59,28 @@ Copiii se aliniază după luna nașterii, apoi după anotimp, și povestesc cum 
 Patru echipe creează câte un copac mare al anotimpului lor, printre ale cărui elemente ascund zilele de naștere.
 
 **Materiale:** hârtie colorată, lipici, carton, carioci, coli de hârtie, flori, frunze, fructe etc.
+
+![Floare din carton pentru copacul anotimpului](../imagini/p113-172-anotimpurile.webp)
+![Flori din hârtie pe trunchiul copacului](../imagini/p113-173-anotimpurile.webp)
+![Copac decorat cu flori și fulgi](../imagini/p113-174-anotimpurile.webp)
+![Copacul anotimpurilor, în mărime mare](../imagini/p113-175-anotimpurile.webp)
+
+> [!quote]- Textul integral din ghid (p. 113)
+>
+> Activitatea: M-am născut în anotimpul...
+>
+> Forma de organizare: în echipă (4 echipe, conform anotimpurilor).
+>
+> Vârsta: 5 + Materiale didactice: hârtie colorată, lipici, carton, carioci, coli de hârtie, flori, frunze, fructe, etc.
+>
+> Pedagogul:
+>
+> - Ce anotimp preferați?
+> - De ce?
+>
+> Instrucțiuni În funcție de anotimpul în care s-au născut, educabilii optează pentru: flori, frunze, fructe etc. Lucrând cu colegii, în echipă, se solicită participanții să creeze copacul echipei lor (în funcție de anotimp), la dimensiune foarte mare (precum copacul din figura de mai jos, cu înălțimea de 2 m). În el, printre elemente, se vor strecura zilele de naștere ale participanților.
+>
+> Debrifarea secvenței - analizarea și aprecierea lucrărilor. Prezentarea produselor prin intermediul tehnicei Turul galeriei.
 
 ### 3. Dirijorul
 
@@ -54,6 +92,20 @@ Copiii „dirijează” o orchestră pe „Anotimpurile” de Antonio Vivaldi.
 
 **Resurse online:** [link](https://www.youtube.com/watch?v=DuBJgM-W9e0)
 
+> [!quote]- Textul integral din ghid (p. 113)
+>
+> Joc ludic: Dirijorul
+>
+> Forma de organizare: frontal.
+>
+> Vârsta: 5+ Materiale didactice: baghete (improvizate).
+>
+> Participanților li se spune că au câștigat dreptul de a dirija pentru următoarele 5 minute Orchestra Moldovei (Ucrainei, Turciei etc.), renumită în toată lumea. Apoi va fi inclusă compoziția de Antonio Vivaldi „Anotimpurile”, iar educabilii vor dirija.
+>
+> Link compoziție: https://www.youtube.com/watch?v=DuBJgM-W9e0
+>
+> Debrifarea secvenței - analizarea și aprecierea activității (emoții, impresii etc.).
+
 ### 4. Ploița
 
 *5+ ani · individual, frontal · p. 113*
@@ -61,6 +113,30 @@ Copiii „dirijează” o orchestră pe „Anotimpurile” de Antonio Vivaldi.
 Copiii se desenează sub umbrelă, acoperă desenul cu o ciornă și stropesc foaia cu pensula pentru a obține ploaia.
 
 **Materiale:** acuarelă, pensule, coli de desen, ziar etc.
+
+![Elefant sub umbrelă, în ploaie de culori](../imagini/p114-176-anotimpurile.webp)
+
+> [!quote]- Textul integral din ghid (p. 113)
+>
+> Joc de creație: Ploița
+>
+> Forma de organizare: individual, frontal.
+>
+> Vârsta: 5+ Materiale didactice: acuarelă, pensule, coli de desen, ziar etc.
+>
+> Pedagogul: În fiecare anotimp, apa se găsește sub diferite forme. Ca să o reprezentăm, astăzi vom descoperi un procedeu interesant, se numește stropire.
+>
+> Închipuiți-vă că sunteți asemenea elefantului din imagine, doar tu și umbrela ta, în ploaie. Desenează-te astfel.
+>
+> 1\. Decupați o bucată de ciornă (ziar, revistă, coală scrisă etc.) și acoperiți doar ceea ce ați desenat, lăsând liber restul foii.
+>
+> 2\. Cu pensula înmuiată în culoare, stropiți cu grijă foaia, fără a depăși marginea acesteia. Puteți folosi una sau mai multe culori.
+>
+> 3\. Când sunteți mulțumiți de ploaia creată, îndepărtați ciorna de pe desen.
+>
+> 4\. Arătați colegilor produsul obținut și spune-le povestea din spatele zilei minunate de primăvară/vară/toamnă/iarnă.
+>
+> Debrifarea secvenței - analizarea și aprecierea lucrărilor. Prezentarea produselor prin intermediul tehnicei Turul galeriei.
 
 ### 5. Pic-pic-pic, afară plouă!
 
@@ -70,11 +146,47 @@ Pete de acuarelă foarte diluată curg pe foaia înclinată, iar copiii spun cu 
 
 **Materiale:** acuarelă, pensule, coli de hârtie etc.
 
+![Pete de acuarelă scurse](../imagini/p114-177-anotimpurile.webp)
+
+> [!quote]- Textul integral din ghid (p. 114)
+>
+> Joc: Pic-pic-pic afară plouă!
+>
+> Forma de organizare: individual, în perechi.
+>
+> Vârsta: 5+ Materiale didactice: acuarelă, pensule, coli de hârtie etc.
+>
+> Pedagogul:
+>
+> - V-ați uitat vreodată cu atenție la bălțile făcute după ploaie?
+> - Ce forme au?
+> - De ce depinde forma lor?
+>
+> În continuare ne vom juca cu formele pictate (folosind curgerea liberă și scurgerea aderentă).
+>
+> 1\. Priviți cu atenție exemplul. Puneți pe foaia de desen pete de culoare, folosind pensula nescursă, încărcată cu apă.
+>
+> 2\. Ridicați foaia și înclinați-o în așa fel încât surplusul de apă colorată să curgă în direcții diferite.
+>
+> - Cu ce seamănă formele pe care le-ai obținut?
+>
+> Debrifarea secvenței - analizarea și aprecierea lucrărilor. Prezentarea și aprecierea produselor în perechi
+
 ### Evaluare: Pensula care circulă
 
 *p. 114*
 
 Copiii continuă enunțuri despre ce a fost ușor, dificil, interesant sau valoros.
+
+> [!quote]- Textul integral din ghid (p. 114)
+>
+> Participanții stau în cerc, transmit o pensulă din mână în mână, continuând enuțurile afișate la panou:
+>
+> - Mi s-a părut dificil...
+> - Mi s-a părut ușor...
+> - Mi s-a părut plictisitor...
+> - Mi s-a părut interesant...
+> - Lucrul cel mai valoros pe care l-am învățat este...
 
 ## Legături
 

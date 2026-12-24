@@ -39,6 +39,32 @@ Un copil vorbește în locul lui Mihai, care nu îndrăznește. Grupul îi dă s
 
 **Materiale:** fișa imagine (fig. 1), computer
 
+> [!quote]- Textul integral din ghid (p. 64)
+>
+> Studiu de caz
+>
+> Forma de organizare: frontal
+>
+> Vârstă: 6+
+>
+> Materiale: fișa imagine (fig. 1), computer.
+>
+> La ecran este prezentată fișa imagine (fig. 1).
+>
+> Pedagogul citește situația:
+>
+> „Un copil spune:
+>
+> – Doamnă învățătoare, Mihai vrea să vă zică ceva”.
+>
+> - Ce îi lipsește lui Mihai?
+> - Ce sfaturi îi dai?
+> - Tu cum procedezi când vrei să comunici cu cei din jur?
+> - Enumeră momente din viața ta când ți-a fost frică.
+> - Cum le-ai depășit?
+>
+> Figura 1
+
 ### 2. Peretele vorbitor – frică sau curaj
 
 *6+ ani · individual, frontal · p. 64*
@@ -46,6 +72,22 @@ Un copil vorbește în locul lui Mihai, care nu îndrăznește. Grupul îi dă s
 Fiecare desenează o situație în care a fost sau nu curajos și lipește desenul pe perete; se discută mesajul fiecăruia.
 
 **Materiale:** coli de desen, carioci etc.
+
+> [!quote]- Textul integral din ghid (p. 64)
+>
+> Joc de creație: Peretele vorbitor - frică sau curaj
+>
+> Forma de organizare: individual, frontal.
+>
+> Vârstă: 6+
+>
+> Materiale: coli de desen, carioci etc.
+>
+> 1\. Se solicită participanților să comunice ceva colegilor printr-o imagine desenată pe un bilețel. O situație când a fost curajos/ nu a fost curajos.
+>
+> 2\. Se lipesc imaginile pe un perete.
+>
+> Debrifarea secvenței Se discută cu fiecare participant despre mesajul ce a dorit să-l comunice.
 
 ### 3. Benzi desenate „Despre curaj”
 
@@ -55,6 +97,24 @@ Din imagini și texte decupate din presă, copiii compun o bandă desenată și 
 
 **Materiale:** reviste, ziare, coli de desen, carioci, aracet, foarfecă etc.
 
+> [!quote]- Textul integral din ghid (p. 65)
+>
+> Joc de creație: Benzi desenate „Despre curaj”
+>
+> Forma de organizare: individual, frontal
+>
+> Vârstă: 6+
+>
+> Materiale: reviste, ziare, coli de desen, carioci, aracet, foarfecă etc.
+>
+> 1\. Participanții vor analiza/decupa din ziare și reviste, fotografii (denumiri de articole, fragmente de text) despre acțiuni pozitive care redau curajul unor persoane.
+>
+> 2\. Participanții vor lipi imaginile, realizând benzi desenate.
+>
+> 3\. Se va compune o istorioară comună, în baza produsului realizat (benzi desenate, exemplul de mai jos).
+>
+> Debrifarea secvenței - se va iniția o discuție în contextul celor realizate.
+
 ### 4. Curajosul
 
 *5+ ani · individual, în perechi · p. 65*
@@ -63,11 +123,31 @@ Din imagini și texte decupate din presă, copiii compun o bandă desenată și 
 
 **Materiale:** coli de desen, creioane colorate etc.
 
+> [!quote]- Textul integral din ghid (p. 65)
+>
+> Joc de creație: Curajosul
+>
+> Forma de organizare: individual, în perechi.
+>
+> Vârstă: 5+
+>
+> Materiale: coli de desen, creioane colorate, etc.
+>
+> Se solicită participanților să realizeze cu un coleg un desen din care să reiasă curajul de care a dat dovadă un personaj din desene animate sau dintr-un film.
+>
+> Debrifarea secvenței - analizarea, interpretarea și aprecierea produsului, activității.
+
 ### Evaluare: Conturul mâinilor
 
 *p. 65*
 
 În contururi de mâini, pe o foaie lungă, copiii scriu, desenează sau colorează cum s-au simțit.
+
+![Șir de palme colorate](../imagini/p065-091-curajul.webp)
+
+> [!quote]- Textul integral din ghid (p. 65)
+>
+> Pe o coală de hârtie lungă, desenați conturul mâinii drepte la fete și a mâinii stângi la băieți. Scrieți/desenați/colorați în interior cum v-ați simțit la activitate (impresionat, curios, curajos, indignat etc.). Expuneți afișul în sală. Discutați împreună în baza celor reflectate de participanți.
 
 ## Legături
 

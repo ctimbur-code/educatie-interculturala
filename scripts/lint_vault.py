@@ -15,6 +15,8 @@ CAMPURI = ("title", "description", "tags", "tip", "actualizat")
 FARA_CATALOG = {"index", "catalog"}
 LINK = re.compile(r"!?\[\[([^\]|#\\]+)(?:#[^\]|\\]*)?(?:\\?\|[^\]]*)?\]\]")
 
+FISIER = re.compile(r"(!?)\[([^\]]*)\]\((?!https?:|mailto:|#)([^)\s]+)\)")
+
 
 def main() -> int:
     probleme: list[str] = []
@@ -47,6 +49,12 @@ def main() -> int:
                 probleme.append(f"{rel}: link rupt către „{tinta}”")
             elif este_intern[tinta] and not este_intern[p.stem]:
                 probleme.append(f"{rel}: pagină publică cu link către pagina internă „{tinta}”")
+
+        for imagine, descriere, cale in FISIER.findall(text):
+            if not (p.parent / cale).is_file():
+                probleme.append(f"{rel}: fișier lipsă „{cale}”")
+            if imagine and not descriere:
+                probleme.append(f"{rel}: imagine fără descriere „{cale}”")
 
     catalog = trimiteri.get("catalog", set())
     for nume in dupa_nume:

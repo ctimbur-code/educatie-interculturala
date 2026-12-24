@@ -38,6 +38,20 @@ Vizionare în ucraineană („Справжній друг”) și discuție prin
 
 **Resurse online:** [în ucraineană](https://www.youtube.com/watch?v=Herxrktu4hk)
 
+![Explozia stelară: cine, ce, când, cum, de ce](../imagini/p067-096-prietenul-adevarat.webp)
+
+> [!quote]- Textul integral din ghid (p. 67)
+>
+> Invitație la cinema
+>
+> Vizionarea desenului animat Prietenul adevărat/ Мудрі казки. Справжній друг.
+>
+> Link: https://www.youtube.com/watch?v=Herxrktu4hk
+>
+> Debrifarea secvenței.
+>
+> Discuție dirijată în baza tehnicii Explozie stelară.
+
 ### 2. Castelul Prieteniei
 
 *5+ ani · în grup · p. 68*
@@ -46,17 +60,67 @@ Echipele construiesc un castel din role și carton, apoi îl „consolidează”
 
 **Materiale:** role de prosop de hârtie, hârtie creponată, carton, foarfecă, aracet, bucățele de polistiren, nasturi, planșe de colorat (plante) etc.
 
+![Castel din carton](../imagini/p068-097-prietenul-adevarat.webp)
+![Floare de colorat, pentru calitățile prietenului](../imagini/p068-098-prietenul-adevarat.webp)
+
+> [!quote]- Textul integral din ghid (p. 68)
+>
+> Joc de creație: Castelul Prieteniei
+>
+> Forma de organizare: în grup
+>
+> Vârstă: 5+
+>
+> Materiale: role de prosop de hârtie, hârtie creponată, carton, foarfecă, aracet, bucățele de polistiren, nasturi, planșe de colorat (plante) etc.
+>
+> 1\. Realizați, împreună cu colegii din echipă, macheta Castelului Prieteniei, după modelul dat. Decorează castelul cu: hârtie creponată, bucățele de polistiren, nasturi etc.
+>
+> 2\. Contribuiți la consolidarea Castelului Prieteniei creat scriind pe fiecare petală a florii calitățile ce trebuie să le posede un prieten adevărat.
+>
+> 3\. Colorați și decupați imaginea,
+>
+> 4\. Lipiți florile pe Castelul Prieteniei
+>
+> Debrifarea secvenței - analizarea, interpretarea și aprecierea produsului, activității.
+
 ### 3. Cercul Prieteniei
 
 *5+ ani · frontal · p. 68*
 
 Un copil invită un coleg, îl ia de mână și îi spune ce apreciază la el. Lanțul continuă până se închide cercul.
 
+![Copii care formează un cerc](../imagini/p068-099-prietenul-adevarat.webp)
+
+> [!quote]- Textul integral din ghid (p. 68)
+>
+> Joc de cooperare: Cercul Prieteniei
+>
+> Forma de organizare: frontal
+>
+> Vârstă: 5+
+>
+> Instrucțiuni Pedagogul solicită participanților să formeaze, alături de colegii lor, Cercul Prieteniei. Un copil iese în fața, invită un coleg, îl prinde de mână și spune ceva ce apreciază la el. Al doilea participant invită și el un coleg. Jocul continuă până când se formează un cerc cu toți participanții la activitate.
+
 ### Evaluare: Vasul cu enunțuri
 
 *p. 68*
 
 Copiii extrag fișe și completează enunțuri despre prietenie, respect, colaborare și certuri.
+
+> [!quote]- Textul integral din ghid (p. 68)
+>
+> Într-un vas frumos se pun fișe colorate (galben) pe care sunt scrise câte un enunț. Participanții extrag pe rând câte o fișă și răspund completând enunțul.
+>
+> Enunțuri:
+>
+> - Prietenia înseamnă pentru mine ... .
+> - Un prieten adevărat este cineva care ... .
+> - Un prieten bun nu ... .
+> - Problemele pe care prietenii le pot avea sunt ... .
+> - Prietenii pot rezolva conflictele dintre ei prin ... .
+> - Când apar certuri, prietenii ... .
+> - În prietenie, respectul ... .
+> - Colaborarea dintre prieteni înseamnă ... .
 
 ## Legături
 

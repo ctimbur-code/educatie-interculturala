@@ -37,6 +37,23 @@ O parabolă despre a accepta ajutor și a prinde încredere în forțele proprii
 
 O caracatiță se ține de o ancoră. Un pește răbdător o încurajează să îi dea drumul și o însoțește spre ape mai luminoase, până când poate înota singură. Parabola descrie și rolul cadrului didactic.
 
+> [!quote]- Textul integral din ghid (p. 106)
+>
+> Forma de organizare: frontal.
+>
+> Vârsta: 6+
+>
+> - Participanții formează un cerc (covoraș).
+> - Se citește/povestește și se analizează frontal textul.
+>
+> Parabola „Povestea caracatiței” (rolul de cadru didactic)
+>
+> „Da, te pot ajuta”, a spus peștele. Ochii lui păreau buni și afectuoși. „Dar, mai întâi, trebuie să te ajuți singură. Trebuie să dai drumul ancorei, înainte ca eu să-ți pot arăta calea.” Nici acum, micuța caracatiță nu știa ce să facă. Ancora părea puternică. Dacă-i dădea drumul, avea să rămână singură în apă, pe cont propriu. L-a privit pe pește. Peștele a dat din cap încurajator și caracatița a început să-și desfacă ușor tentaculele, unul câte unul. Avea atâtea picioare sau brațe (căci, un tentacul seamănă un pic cu oarecare dintre ele). Pot fi drăguțe, dacă vrei să îmbrățișezi o persoană pe care o iubești, dar poate fi o muncă grea, dacă vrei să le dai drumul spre a le îndrepta la ceva. Ultimul tentacul s-a desfăcut cel mai greu. Simțea nevoia de a se mai agăța un pic, înainte de a prinde la curaj pentru a se elibera. Peștele cel bun a așteptat, încurajând-o și felicitând-o. Când caracatița a dat drumul complet ancorei, peștele a spus blând: „Urmează-mă!”. A înotat înainte și înapoi, făcându-și treptat drum către apele luminoase și mai calde, îndrumând-o pe caracatiță într-o cale ce-ar fi putut-o regăsi, dacă ar fi ajuns din nou prinsă în adânc. Înotând, caracatița cea mică se simțea mai puternică și mai fericită. A prins ritmul peștelui și, o vreme, au înotat unul lângă altul. Nu mai era nevoie să-l urmeze. Din când în când, înota în față, preluând conducerea și croindu-și singură drum înainte. Nu mai avea senzația că „nu e în apele ei”. De fapt, fusese o adevărată aventură.
+>
+> În curând, peștele a spus: „Nu mai ai nevoie de mine. Poți înota cu putere singură, acum Succes!” Caracatița i-a mulțumit peștelui și a continuat să înoate în sus. Apele continuau să se lumineze și să se încălzească.
+>
+> Debrifarea secvenței - analizarea și concluzionarea activității în baza textului.
+
 ### 2. Caracatița din fire împletite
 
 *6+ ani · individual, frontal · p. 107*
@@ -45,17 +62,60 @@ Copiii exersează împletitul în trei, apoi fac o caracatiță cu opt brațe ș
 
 **Materiale:** fire textile, lipici, hârtie, carioci
 
+![Împletirea firelor în trei](../imagini/p107-156-caracatita.webp)
+![Etapele realizării caracatiței din fire](../imagini/p107-157-caracatita.webp)
+
+> [!quote]- Textul integral din ghid (p. 107)
+>
+> Joc de creație: Haideți să confecționăm o caracatiță!
+>
+> Forma de organizare: individual, frontal.
+>
+> Vârsta: 6+ Materiale didactice: fire textile, lipici, hârtie, carioca.
+>
+> Instrucțiuni Pedagogul. Mările și oceanele alcătuiesc o lume complexă, ce este casa a mii de animale subacvatice, mai mult sau mai puțin cunoscute. În cele ce urmează vom studia un astfel de animal marin: caracatița. Știați că aceasta are 8 brațe, numite tentacule, care sunt prevăzute cu două rânduri de ventuze pentru a putea pipăi și apuca hrana? Haideți să învățăm tehnica împletirii firelor, pentru a confecționa o caracatiță.
+>
+> 1\. Exersați tehnica împletirii firelor în trei. Pentru început, luați trei fire și legați-le la un capăt. Apoi, aduceți firul din stânga între celelalte două fire, apoi cel din dreapta și continuați până când terminați de împletit firele.
+>
+> 2\. Etape de lucru:
+>
+> - tăiați mai multe fire de aceeași dimensiune;
+> - legați-le pe toate cu un nod la mijloc;
+> - sub primul nod, la o distanță de 3 - 4 cm, legați încă o dată toate firele;
+> - împărțiți firele în opt părți egale și împletiți fiecare parte. Legați-le la capete;
+> - decupați ochii din hârtie colorată și desenați-i cu carioca.
+>
+> Debrifarea secvenței - analizarea și aprecierea lucrărilor. Prezentarea produselor prin intermediul tehnicei Turul galeriei.
+
 ### 3. Jocul „Caracatița”
 
 *5+ ani · frontal · p. 108*
 
 „Peștii” traversează „oceanul”, iar cei atinși devin tentacule care rămân pe loc.
 
+> [!quote]- Textul integral din ghid (p. 108)
+>
+> Joc ludic: Caracatița
+>
+> Forma de organizare: frontal.
+>
+> Vârsta: 5+
+>
+> Se trasează câte o linie la o distanță de 1 metru de la doi pereți opuși ai sălii. Participanții – „peștii” se plasează toți în unul din aceste spații. „Caracatița” (un voluntar sau pedagogul) trăiește în „ocean” – spațiul dintre cele două linii și nu are voie să pășească peste acestea. „Caracatița” anunță „peștii” că pot traversa „oceanul”, spunând: „Peștișori, peștișori, veniți să înotați în ocean!”. La acest semnal „peștii” vor încerca să treacă în cealaltă parte a sălii. Participanții atinși de caracatiță se opresc din mișcare și devin „tentacule” ale „caracatiței”.
+>
+> Debrifarea secvenței - analizarea și aprecierea jocului.
+
 ### Evaluare: Caracatița emoțiilor
 
 *p. 108*
 
 Fiecare colorează o caracatiță după starea sa și explică alegerea culorilor.
+
+![Caracatiță de colorat](../imagini/p108-158-caracatita.webp)
+
+> [!quote]- Textul integral din ghid (p. 108)
+>
+> Participanții vor colora caracatița corespunzător stării emoționale din cadrul activității (figura alăturată). Vor descrie desenul (vor argumenta culorile selectate).
 
 ## Legături
 

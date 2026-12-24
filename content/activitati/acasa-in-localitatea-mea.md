@@ -37,6 +37,27 @@ Copiii își trec o portocală ținută sub bărbie, fără mâini. Urmează dis
 
 **Materiale:** portocală
 
+> [!quote]- Textul integral din ghid (p. 33)
+>
+> Joc de captare a atenției: Transmite portocala
+>
+> Forma de organizare: frontal
+>
+> Vârstă: 6+
+>
+> Materiale: portocală Participanții se aranjează într-o linie sau în cerc și transmit o portocală (poate fi înlocuită cu o minge sau un măr de culoare oranj) de la unul la altul ținând-o sub bărbie. Este interzisă folosirea mâinilor. Portocala poate fi transmită și ținând-o sub genunchi. Discutați problemele cu care s-au confruntat participanții în transmiterea portocalei și despre factorii care i-au ajutat să îndeplinească acest exercițiu.
+>
+> a) Se va iniția o discuție despre culoarea portocalei și țările unde cresc portocalele.
+>
+> b) Se va realiza o conversație dirijată/paralelă către țara localitatea educabililor.
+>
+> - Ai călătorit? Ce locuri ai văzut până acum? Care ți-a plăcut cel mai mult și de ce?
+> - De ce crezi că se spune că lumea este mare, însă locul natal are un loc aparte în sufletul fiecăruia dintre noi?
+>
+> c) Se va specifica că culoarea portocalie îi va însoți în cadrul modulului Hai să colorăm locurile dragi inimii!
+>
+> d) Se va comunica semnificația culorii oranj: sugerează gustul răcoritor al unor fructe zemoase; este asociată cu vitamina C și o bună stare de sănătate; este una din culorile simbolice ale toamnei; se pare că această culoare este atractivă pentru toți copiii din lume.
+
 ### 2. Localitatea mea
 
 *6+ ani · frontal · p. 34*
@@ -47,11 +68,58 @@ O traistă cu imagini din sat și oraș circulă în ritmul unor versuri. Cine o
 
 **Resurse online:** [hartă](https://www.google.com/maps/@47.0104542,28.8638142,14z)
 
+![Imagini din localități diferite, la șes, la deal și la munte](../imagini/p034-048-acasa-in-localitatea-mea.webp)
+
+> [!quote]- Textul integral din ghid (p. 34)
+>
+> Joc: Localitatea mea (satul, orașul)
+>
+> Forma de organizare: frontal
+>
+> Vârstă: 6+
+>
+> Materiale: traistă, imagini
+>
+> Pedagogul va introduce imaginile de mai jos (sau alte imagini ce reprezintă mediul rural/urban). Participanții sunt anunțați despre ceea ce conține traista. Înainte de a începe jocul, sunt memorate câteva versuri pe care le vor recita pe parcurs:
+>
+> ,,Traistă fermecată, Traistă minunată, Ce-ai ascuns de mine Acolo, la tine?"
+>
+> După ce versurile sunt cunoscute bine, se începe jocul chiar cu recitarea lor. În tot acest timp, traista se transmite din mână în mână, până ce s-a rostit ultimul cuvânt al versurilor. Participantul la care a ajuns traista va scoate din ea una din ilustrații și va descrie imaginea. Imaginea (fiecare imagine se acroșează la tabla magnetică). Se recită din nou versurile, în timp ce traista circulă în continuare, trecându-se astfel la o nouă imagine. Se procedează astfel până ce se epuizează întregul material propus de pedagog. Participanii care întâmpină dificultăți vor fi ajutați.
+>
+> După ce au fost acroșate toate imaginile se inițiază o discuție (debrifare).
+>
+> Debrifarea secvenței:
+>
+> - Care dintre imagini seamănă mai mult cu localitatea ta? De ce?
+> - Localitatea ta este o așezare umană veche sau mai nouă? Este mare sau mică?
+> - În ce țară/raion se află?
+> - Este o localitate de câmpie, de deal sau de munte?
+> - Unde se află domiciliul tău? Oferă câteva repere mai cunoscute din localitatea ta.
+>
+> Solicitați participanților să navigheze pe internet și să indice localitatea baștină.
+>
+> Link: https://www.google.com/maps/@47.0104542,28.8638142,14z?entry=ttu
+>
+> - Îți place să trăiești în localitatea ta? Explică răspunsul.
+> - Părinții tăi s-au născut în această localitate? Dar bunicii? Dezvoltă răspunsul.
+> - Ce alte localități ai vizitat?
+> - Ce emoții simți când vorbești despre localitatea ta?
+
 ### 3. Limonada
 
 *5+ ani · frontal · p. 35*
 
 O echipă anunță de unde vine și mimează o acțiune; cealaltă ghicește. La răspunsul corect începe o prinselea, apoi rolurile se schimbă.
+
+> [!quote]- Textul integral din ghid (p. 35)
+>
+> Activitate ludică: Limonada
+>
+> Forma de organizare: frontal
+>
+> Vârstă: 5+
+>
+> Participanții formează două echipe care se aliniază pe părțile opuse ale terenului de joc. Se decide care echipă va începe. În mod secret, membrii acesteia vor alege o localitate (orice țară, oraș, sat) și o activitate pe care o vor prezenta, de exemplu spălatul vaselor. Echipa care începe vine în centrul terenului și toți membrii săi spun într-un glas: „Noi am sosit!”. Cealaltă echipă întreabă „De unde?”. Prima echipă răspunde, numind localitatea aleasă. A doua echipă întreabă „Ce vindeți?”, iar prima răspunde „Limonadă!” și începe să mimeze acțiunea stabilită în prealabil. Cealaltă echipă încearcă să ghicească activitatea realizată, numind ideile apărute. Atunci când cineva ghicește acțiunea, membrii primei echipe vor fugi la capătul lor de teren, iar cealaltă echipă îi vor prinde. Apoi echipele se schimbă cu rolurile. După fiecare rundă se calculează numărul participanților prinși.
 
 ### 4. Desenează localitatea ta
 
@@ -61,6 +129,34 @@ Fiecare desenează locul cel mai drag. După Turul galeriei, un „microfon” c
 
 **Materiale:** carioci, foi de colorat etc.
 
+> [!quote]- Textul integral din ghid (p. 35)
+>
+> Joc de creație: Desenează localitatea ta
+>
+> Forma de organizare: independent, frontal
+>
+> Vârstă: 4+
+>
+> Materiale: carioci, foi de colorat etc.
+>
+> Se solicită participanților să se gândească la un loc drag din localitatea sa.
+>
+> Se îndeamnă ca educabilii să deseneze locul respectiv (cel mai drag).
+>
+> Se prezintă lucrările prin intermediul tehnicei Turul galeriei locurile alese de fiecare participant
+>
+> Debrifarea secvenței: Microfonul fermecat Pentru a evita situațiile în care participanții vorbesc toți odată, se va introduce un obiect (microfon, pix, carioca etc.) care să reprezinte un „microfon”. „Microfonul” va fi transmis de la unul la altul și doar persoana care îl deține are dreptul să vorbească.
+>
+> - Ce observați, sunt asemănări/deosebiri între alegerile voastre? De ce?
+> - Care sunt motivele pentru care îl consideri așa (cel mai drag?
+> - Ce îți/vă place cel mai mult în localitatea ta? Ce nu îți/vă place?
+> - Ce personalități s-au născut ori au trăit în localitatea noastră/voastră?
+> - Cum vi se par cetățenii orașului/satului? Ce vă unește? Ce vă desparte?
+> - Care sunt motivele pentru care aveți uneori conflicte?
+> - Ești mulțumit de felul în care arată orașul nostru/comuna noastră?
+> - Ce ai/ați putea face pentru a înfrumuseța localitatea?
+> - Ce ar putea povesti localitatea ta?
+
 ### 5. Proiect: promovăm localitatea
 
 *6+ ani · în grup · p. 35*
@@ -68,6 +164,35 @@ Fiecare desenează locul cel mai drag. După Turul galeriei, un „microfon” c
 Grupuri de 4–5 copii, cu părinți și bunici, creează pliante, afișe, lapbook-uri sau filme despre localitate, comunitate ori țară. Își împart sarcinile și termenele; prezentarea are loc la activitatea următoare.
 
 **Materiale:** pliante, afișe, lapbook-uri, galerii foto, filmulețe etc.
+
+![Exemplu de lapbook deschis](../imagini/p036-049-acasa-in-localitatea-mea.webp)
+![Alte două exemple de lapbook](../imagini/p036-050-acasa-in-localitatea-mea.webp)
+
+> [!quote]- Textul integral din ghid (p. 35)
+>
+> Proiect
+>
+> Forma de organizare: în grup
+>
+> Vârstă: 6+
+>
+> Materiale: pliante, afișe, lapbook-uri, galerii foto, filmulețe etc.
+>
+> I. Inițierea proiectului, explicarea etapelor.
+>
+> 1\. Lucrați în grupuri de 4-5 participanți (cu părinți, bunici).
+>
+> 2\. Realizați o colecție de materiale prin care să promovați localitatea voastră, comunitatea voastră, țara voastră (pliante, afișe, lapbook-uri, galerii foto, filmulețe etc.). Utilizați informații de pe internet.
+>
+> 3\. Stabiliți la nivelul grupului ce produse veți realiza și repartizați responsabilitățile, astfel încât fiecare participant să știe ce are de făcut.
+>
+> 4\. Planificați termene pentru realizarea materialelor, atât un termen final, cât și termene de verificare periodică, în care să analizați dacă sunt lucruri/aspecte de modificat sau de îmbunătățit.
+>
+> 5\. Stabiliți modul în care veți prezenta colegilor voștri produsele realizate.
+>
+> Exemple de lapbook II. Prezentarea produselor se va realiza la următoarea activitate.
+>
+> Debrifarea secvenței - analizarea, interpretarea și aprecierea activității.
 
 ### 6. Lumea, țara, localitatea mea
 
@@ -77,11 +202,40 @@ Fiecare scrie sau desenează cinci lucruri din țara, regiunea ori localitatea s
 
 **Materiale:** planșa de colorat Nava spațială
 
+![Planșă de colorat cu o navă spațială](../imagini/p036-051-acasa-in-localitatea-mea.webp)
+
+> [!quote]- Textul integral din ghid (p. 36)
+>
+> Activitate ludică: Lumea, țara, localitatea mea
+>
+> Forma de organizare: frontal
+>
+> Vârstă: 5+
+>
+> Materiale: planșa de colorat Nava spațială
+>
+> Fiecare participant scrie sau desenează pe o foaie 5 lucruri din țara, regiunea, localitatea sa pe care le-ar lua cu sine plecând pe o altă planetă. Apoi, participanții vor forma grupuri mici pentru a-și împărtăși lucrurile selectate și a face o listă comună. Urmează prezentările în grupul mare și expunerea lucrărilor.
+>
+> Debrifarea secvenței - analizarea, interpretarea și aprecierea activității.
+
 ### Evaluare: Mingea cu enunțuri
 
 *p. 36*
 
 În cerc, copiii prind mingea și continuă enunțuri despre ce le-a plăcut, ce vor să mai afle și ce mesaj au pentru oamenii din localitate.
+
+> [!quote]- Textul integral din ghid (p. 36)
+>
+> Locul în care te-ai născut ar trebui purtat în inimă, ca să îți cunoști rădăcinile.
+>
+> Participanții stau în cerc aruncă mingea și răspund la întrebări.
+>
+> Continuați enunțul:
+>
+> - Mi-a plăcut...
+> - Aș vrea să aflu mai multe despre...
+> - Un mesaj pentru colegii mei..
+> - Un mesaj pentru cetățenii din localitatea ta...
 
 ## Legături
 

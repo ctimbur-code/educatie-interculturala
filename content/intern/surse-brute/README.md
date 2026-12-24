@@ -1,13 +1,13 @@
 ---
 title: "Surse brute"
-description: "Evidența documentelor originale; fișierele nu se încarcă în repozitoriu"
+description: "Evidența documentelor originale; fișierele sunt în surse/documente"
 tags:
   - "intern"
 tip: "intern"
 actualizat: "2026-12-24"
 ---
 
-Documentele originale nu se modifică și nu se încarcă în Git: repozitoriul este public, iar documentele nu conțin o licență de redistribuire. Copiază PDF-urile în acest folder pentru lucru local; `.gitignore` le ține în afara repozitoriului.
+Documentele originale nu se modifică. Copiile publice sunt în `content/surse/documente/`, cu nume fără diacritice și conținut identic. Tudor a confirmat la 24.12.2026 că textele și ilustrațiile sunt deja publicate și pot fi folosite. Un document nou, fără confirmare, stă doar în acest folder; `.gitignore` îl ține în afara repozitoriului.
 
 | Fișier | Pagini | SHA-256 | Pagina wiki |
 |---|---|---|---|

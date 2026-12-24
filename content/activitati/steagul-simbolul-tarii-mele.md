@@ -40,6 +40,30 @@ Se prezintă steagurile mai multor popoare și minorități și se povestește o
 
 **Resurse online:** [link](https://ro.wikipedia.org/wiki/Drapelul_Republicii_Moldova)
 
+> [!quote]- Textul integral din ghid (p. 42)
+>
+> Activitate ludică: Steagurile
+>
+> Forma de organizare: frontal, individual
+>
+> Vârstă: 5+
+>
+> Materiale: steaguri, carioci, creioane, foi de desen planșe de colorat.
+>
+> 1\. Se va prezenta copiilor fotografii cu steagurile diferitelor popoare, inclusiv al ucrainenilor, rromilor, bulgarilor (a minorităților din localitatea respectivă) etc.
+>
+> 2\. Se va explica, sub formă de poveste, originile istorice ale câtorva steaguri, în special ale celor aparținând minorităților naționale din Republica Moldova. (https://ro.wikipedia.org)
+>
+> 3\. Se cere educabililor să identifice cărui popor îi aparține fiecare steag.
+>
+> 4\. Se solicită participanților să deseneze / modeleze steagurile diferitelor popoare (la alegere).
+>
+> 5\. Se va realiza un concursuri cu premii pentru cel mai bun desenator / cel mai frumos steag.
+>
+> Debrifare:
+>
+> De ce s-au ales formele și culorile respective, precum și dispunerea culorilor?
+
 ### 2. Stema localității mele
 
 *5+ ani · frontal, individual · p. 42*
@@ -47,6 +71,31 @@ Se prezintă steagurile mai multor popoare și minorități și se povestește o
 Copiii caută stema localității, explică însemnele ei și o desenează. Ghidul dă ca exemplu orașul Soroca.
 
 **Materiale:** steaguri, carioci, creioane, foi de desen, planșe de colorat
+
+![Scut gol pentru stema localității mele](../imagini/p042-062-steagul-simbolul-tarii-mele.webp)
+![Stema orașului Soroca](../imagini/p042-063-steagul-simbolul-tarii-mele.webp)
+
+> [!quote]- Textul integral din ghid (p. 42)
+>
+> Joc didactic: Stema localității mele
+>
+> Forma de organizare: frontal, individual
+>
+> Vârstă: 5+
+>
+> Materiale: steaguri, carioci, creioane, foi de desen planșe de colorat.
+>
+> 1\. Se solicită participanților să navigheze pe internet și să caute stema localității lor.
+>
+> 2\. Se explică în grupul extins, de către participanți, însemnele care sunt reprezentate pe ea.
+>
+> 3\. Se solicită copiilor să deseneze stema localității lor.
+>
+> Stema localității mele
+>
+> Stema orașului Soroca
+>
+> Debrifarea secvenței - analizarea, interpretarea și aprecierea activității.
 
 ### 3. Răpirea steagului
 
@@ -56,6 +105,20 @@ Două echipe încearcă să ia steagul celeilalte. Cei atinși în zona adversă
 
 **Materiale:** ziar, cretă
 
+> [!quote]- Textul integral din ghid (p. 42)
+>
+> Joc energizant: Răpirea steagului
+>
+> Forma de organizare: frontal
+>
+> Vârstă: 5+
+>
+> Materiale: ziar, cretă.
+>
+> Participanții formează 2 echipe. Fiecare se plasează într-o parte a sălii. Undeva pe teritoriul fiecărei echipe se desenează cu creta un cerc în mijlocul căruia este plasat un steag (poate fi confecționat din ziar). Aceasta este zona în care membrii celeilalte echipe vor fi „înghețați” prin atingere. Cei „înghețați” rămân în aceeași poziție până când un alt membru al echipei sale îl va „dezgheța”, la fel, prin atingere. Jocul se încheie atunci când una din echipe a reușit să răpească steagul celeilalte.
+>
+> Debrifarea secvenței - analizarea, interpretarea și aprecierea activității.
+
 ### 4. Steagul nostru
 
 *6+ ani · în grup · p. 43*
@@ -63,6 +126,20 @@ Două echipe încearcă să ia steagul celeilalte. Cei atinși în zona adversă
 Echipe de 4–5 copii inventează, în 20 de minute, un steag pentru grupul lor și explică alegerea.
 
 **Materiale:** carioci, creioane, coli de hârtie, bandă adezivă, foarfece etc.
+
+> [!quote]- Textul integral din ghid (p. 43)
+>
+> Joc de creație: Steagul nostru
+>
+> Forma de organizare: în grup
+>
+> Vârstă: 6+
+>
+> Materiale: carioci, creioane, coli de hârtie, bandă adezivă, foarfece etc.
+>
+> Participanții formează echipe de 4-5 persoane. Fiecare echipă primește un set de carioca, coli de hârtie, bandă adezivă, foarfece etc. Sarcina lor este să inventeze un steag pentru noua lor organizație / grup, care ar reflecta misiunea / strategia ei. Se acordă 20 minute. Când sunt gata, echipele își prezintă steagul și își motivează alegerea.
+>
+> Debrifarea secvenței - analizarea, interpretarea și aprecierea activității.
 
 ### 5. 88 de curiozități despre steaguri
 
@@ -72,11 +149,31 @@ Vizionare, apoi enunțuri scurte cu „văd”, „aud”, „simt”.
 
 **Resurse online:** [link](https://www.youtube.com/watch?v=tMwdTim6PSQ)
 
+> [!quote]- Textul integral din ghid (p. 43)
+>
+> Vizionarea filmulețului 88 de curiozități despre Steaguri
+>
+> Forma de organizare: frontal
+>
+> Vârstă: 6+ https://www.youtube.com/watch?v=tMwdTim6PSQ
+>
+> Debrifarea secvenței:
+>
+> Tehnica VAS (văd, aud, simt) implică trei acțiuni psihice de achiziționare a informației vizuale, auditive și cinetice/tactile. După vizionarea filmulețului, participanții răspund la întrebările pedagogului folosind enunțuri scurte care includ verbele „văd”, „aud”, „simt”.
+
 ### Evaluare: Steagul din mână în mână
 
 *p. 43*
 
 Fiecare primește steagul și completează un enunț despre cum s-a simțit, ce a învățat și unde poate folosi ce a învățat.
+
+> [!quote]- Textul integral din ghid (p. 43)
+>
+> Participanții transmit un steag din mână în mână și răspund la una din întrebările expuse la panou:
+>
+> - Astăzi m-am simțit...
+> - Am învățat nou din această activitate...
+> - Pot folosi ceea ce am învățat în viața de zi cu zi...
 
 ## Legături
 

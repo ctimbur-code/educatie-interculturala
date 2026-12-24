@@ -36,6 +36,42 @@ Diferența dintre a te gândi doar la tine și a-i sprijini pe alții.
 
 O familie discută despre „101 dalmațieni” și despre oameni care îi ajută pe alții la greu. Mama arată că și gesturile mici contează. Pedagogul definește altruismul și egoismul.
 
+> [!quote]- Textul integral din ghid (p. 85)
+>
+> Forma de organizare: frontal.
+>
+> Vârsta: 5+
+>
+> - Participanții formează un cerc (covoraș).
+> - Se citește/povestește și se analizează frontal textul.
+>
+> Este o după-amiază ploioasă și rece, de sfârșit de iarnă. David, împreună cu sora lui, se uită la filmul 101 Dalmațieni. Copiii sunt fascinați de aventura animalelor. Din timp în timp, David adresează întrebări bunicii:
+>
+> – Nana, cum de au reușit cățeii să fie salvați? Ce au câștigat câinii de la fermă pentru că i-au sprijinit pe Pongo și Perdita să-și găsească puii?
+>
+> – David, ei au acționat pentru a face bine, pentru a-i salva pe pui, chiar dacă au riscat să fie prinși.
+>
+> – Dragii mei, interveni mama, așa cum cățeii s-au ajutat în momente dificile, tot așa se întâmplă și între oameni. Altruismul este foarte important, pentru că oamenii au supraviețuit ajutându-se și cooperând.
+>
+> – Mama, am citit despre mulți oameni care i-au ajutat pe alții în momente foarte grele. De exemplu, la un mare cutremur, oameni curajoși și inimoși s-au străduit să-și scoată semenii de sub dărâmături.
+>
+> – Așa este, draga mea, în astfel de momente de cumpănă, când fiecare secundă contează, mulți dintre oamenii obișnuiți devin eroi, pentru că faptele lor salvează vieți. Poți să fii altruist și să te gândești la binele celorlalți nu doar când viața ne încearcă cu greutățile ei.
+>
+> Țineți minte! Niciun gest frumos nu este prea mărunt. Să împarți zâmbete atunci când mergi pe stradă, să oferi flori sau să dai telefon unei rude singure, toate acestea și multe altele sunt la îndemâna voastră. Și încă ceva: altruismul este contagios!
+>
+> Pedagogul:
+>
+> - Despre ce momente vorbesc cei doi copii, împreună cu mama și bunica lor?
+> - Despre ce comportamente se amintește în dialogul dintre personaje?
+> - Ce comportamente altruiste le sugerează mama să adopte?
+> - Tu ai manifestat vreodată un comportament altruist? Față de cine și în ce situații?
+>
+> Debrifarea secvenței - analizarea și concluzionarea activității.
+>
+> Pedagogul: Altruismul reprezintă acea valoare morală care se manifestă prin generozitate și printr-un comportament binevoitor și dezinteresat, pentru a promova bunăstarea altei persoane, chiar dacă aceasta înseamnă asumarea unui risc.
+>
+> Egoismul, opus altruismului, reprezintă acea trăsătură morală care pune, mai presus de toate, interesele personale. În comportamentul persoanelor egoiste se manifestă o preocupare exagerată pentru binele propriu și dezinteres față de ceilalți.
+
 ### 2. 101 dalmațieni
 
 *5+ ani · frontal · p. 85*
@@ -46,17 +82,50 @@ Vizionarea și interpretarea secvenței din text.
 
 **Resurse online:** [link](https://www.youtube.com/watch?v=6vNbU2FvP1A)
 
+> [!quote]- Textul integral din ghid (p. 85)
+>
+> Activitate: Invitație la cinema
+>
+> Forma de organizare: frontal.
+>
+> Vârsta: 5+ Materiale didactice: computer.
+>
+> Instrucțiuni Se solicită perticipanților să vizioneze desenul animat 101 dalmațieni (secvența din text).
+>
+> Link: https://www.youtube.com/watch?v=6vNbU2FvP1A
+>
+> Debrifarea secvenței - analizarea și interpretarea desenului animat.
+
 ### 3. Sprijin oamenii din comunitatea mea
 
 *6+ ani · în grup (4 participanți), frontal · p. 86*
 
 Grupuri de patru pun în scenă moduri de a ajuta copii sau bătrâni aflați în dificultate.
 
+> [!quote]- Textul integral din ghid (p. 86)
+>
+> Joc de rol: Sprijin oamenii din comunitatea mea
+>
+> Forma de organizare: în grup (4 participanți), frontal.
+>
+> Vârsta: 6+
+>
+> - Se solicită participanților să pună în scenă un joc de rol bazat pe modalități de acțiune pentru a sprijini copiii sau bătrânii din comunitate, care se află în dificultate.
+> - Debrifarea secvenței - analizarea și aprecierea activității.
+>
+> Ce idee ați reținut din prezentările colegilor? Ce ați concluzionat?
+
 ### Evaluare: Alege emoția
 
 *p. 86*
 
 Copiii aleg emoția potrivită și argumentează.
+
+![Termometrul emoțiilor](../imagini/p086-120-altruism-contra-egoism.webp)
+
+> [!quote]- Textul integral din ghid (p. 86)
+>
+> Pedagogul: Alegeți emoția care arată cum te-ai simțit în cadrul activității de astăzi. Argumentează.
 
 ## Legături
 

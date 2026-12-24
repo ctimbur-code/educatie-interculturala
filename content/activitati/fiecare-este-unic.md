@@ -37,17 +37,104 @@ Unicitatea nu ține doar de talent; și încrederea este o calitate.
 
 Trei pisoi își arată talentele, al patrulea nu găsește nimic, dar frații îl aplaudă pentru că este cel mai de încredere. Copiii completează apoi un tabel: prin ce sunt la fel și prin ce sunt unic.
 
+![Pisoiul pictor](../imagini/p098-138-fiecare-este-unic.webp)
+![Pisoiul dansator](../imagini/p098-139-fiecare-este-unic.webp)
+![Pisoiul care nu își găsește talentul](../imagini/p098-140-fiecare-este-unic.webp)
+![Pisoiul care face calcule](../imagini/p098-141-fiecare-este-unic.webp)
+
+> [!quote]- Textul integral din ghid (p. 97)
+>
+> Forma de organizare: frontal.
+>
+> Vârsta: 6+
+>
+> - Participanții formează un cerc (covoraș).
+> - Se citește/povestește și se analizează frontal textul.
+>
+> Cel mai de încredere pisoi
+>
+> Pisica își urmărea cu dragoste cei patru pisoi cum se joacă împreună. Semănau ca picăturile de apă. Chiar și ea avea momente când îi deosebea greu, atât de mult semănau.
+>
+> În joaca lor au ajuns să facă un concurs de talente.
+>
+> - Priviți-mă! Sunt unic! Cel mai bun dansator! Muzica!
+>
+> Și primul pisoi a început să danseze plin de entuziasm. Au urmat aplauzele celorlalți pisoi.
+>
+> - Unicul și inegalabilul desenator vă va face o demonstrație!
+>
+> Și cel de-al doilea pisoi a desenat în grabă mai mulți fluturi (îi plăcea când alerga cu ei prin iarbă). Au urmat aplauze.
+>
+> - Sunt unic în această curte! Dați-mi calcule și le voi rezolva imediat!
+>
+> Și al treilea pisoi calcula, calcula și iar calcula, dar nu greșea. Au urmat aplauze.
+>
+> - Sunt unic..., ăăă..., pentru că..., ăăă...
+>
+> A încercat să cânte, dar s-a oprit imediat. A încercat să recite, dar nu își amintea versurile. Se gândea jenat la ce ar putea fi el talentat. Nu-i venea nimic în minte...
+>
+> - Ești cel mai de încredere pisoi! spuse primul pisoi și toți au început să aplaude.
+> - Și tu ești unic! Îți vei descoperi talentul când vei mai crește, îi spuse blând pisica mamă celui de-al patrulea pisoi.
+>
+> Pedagogul:
+>
+> - De ce uneori pisica își deosebea greu pisoii?
+> - Cum au demonstrat pisoii că sunt diferiți?
+> - Consideri că pisoii au fost unici prin felul cum și-au demonstrat talentele?
+> - Tu ești unic?
+>
+> Se solicită participanților să împarte o coală de hârtie în două coloane și să completeze pe măsură ce observă asemănări și deosebiri între sine și ceilalți colegi.
+>
+> Exemplu:
+>
+> CE MĂ FACE SĂ FIU LA FEL CA CEILALȚI
+>
+> CE MĂ FACE SĂ FIU UNIC/ UNICĂ
+>
+> - alcătuirea corpului
+> - amprentele digitale (urmele lăsate de degete)
+>
+> Debrifarea secvenței - analizarea și concluzionarea activității.
+>
+> Pedagogul. Toți oamenii sunt diferiți. Să fii diferit înseamnă să ai cel puțin o caracteristică pe care nimeni în lume nu o mai are. Ca ființe umane, arătăm diferit, comunicăm diferit, gândim diferit, ne exprimăm diferit, locuim în localități și țări diferite, vorbim limbi diferite, avem stiluri vestimentare diferite. Toate aceste diferențe între persoane înseamnă DIVERSITATE și fac ca fiecare individ să fie unic. Pot fi multe asemănări între oameni, cum ar fi : culoarea părului, a ochilor, înălțimea, preferințele, talentele, vârsta etc. Totuși, în lume nu există cineva care să aibă exact aceeași înfățișare cu a altei persoane sau exact aceleași calități (însușiri sufletești), preferințe și talente. Chiar și gemenii sunt diferiți. Deși nu suntem la fel, fiecare dintre noi este valoros.
+
 ### 2. Dezbatere: preferințe diferite
 
 *6+ ani · frontal · p. 98*
 
 Primiți în grup un copil căruia îi plac alte jocuri? Ce îi spui unui prieten care vrea să fie exact ca tine?
 
+> [!quote]- Textul integral din ghid (p. 98)
+>
+> Metoda: Dezbaterea
+>
+> Forma de organizare: frontal.
+>
+> Vârsta: 6+
+>
+> a) Dacă un copil dorește să facă parte din grupul vostru de prieteni, dar nu are aceleași preferințe în ceea ce privește jocurile, cum procedați? Îl veți primi în grupul vostru sau nu?
+>
+> b) Prietenul tău îți spune că ar dori să fie exact ca tine. Ce părere ai despre acest lucru?
+>
+> Debrifarea secvenței - analizarea și concluzionarea în baza opiniilor participanților.
+
 ### 3. Cercul unicității
 
 *5+ ani · frontal · p. 98*
 
 Fiecare intră în cerc și spune o însușire care îl face diferit.
+
+> [!quote]- Textul integral din ghid (p. 98)
+>
+> Joc: Cercul unicității
+>
+> Forma de organizare: frontal.
+>
+> Vârsta: 5+
+>
+> Instrucțiuni Se desenează un cerc pe pardoseală. Fiecare copil intră în cerc și spune o însușire fizică sau sufletească/ o calitate care îl face unic/ diferit.
+>
+> Debrifarea secvenței - analizarea și aprecierea jocului.
 
 ### 4. Copacul amprentelor
 
@@ -57,17 +144,51 @@ Echipele pictează un copac, iar frunzele sunt amprente. Se compară asemănări
 
 **Materiale:** carioci, coli de desen
 
+> [!quote]- Textul integral din ghid (p. 98)
+>
+> Joc de creație: Asemănări și deosebiri
+>
+> Forma de organizare: în echipă, frontal.
+>
+> Materiale didactice: carioci, coli de desen.
+>
+> Vârsta: 5+
+>
+> Instrucțiuni Participanții vor fi împărțiți în echipe. Pe o coală de hârtie vor picta trunchiul și crengile unui copac fără frunze. Apoi vor picta frunzele prin amprentare, folosind degetele înmuiate în acuarele. Lucrările vor fi expuse, apoi se vor analiza, observând asemănările și deosebirile dintre ele.
+>
+> Debrifarea secvenței - analizarea și aprecierea jocului.
+
 ### 5. Talentul meu
 
 *5+ ani · frontal · p. 99*
 
 Un copil își mimează talentul, iar cine ghicește continuă.
 
+> [!quote]- Textul integral din ghid (p. 99)
+>
+> Joc de rol: Talentul meu
+>
+> Forma de organizare: frontal.
+>
+> Vârsta: 5+
+>
+> Instrucțiuni Un copil va mima talentul său ori o activitate care îi face plăcere. Ceilalți trebuie să ghicească activitatea sau talentul. Cel care ghicește primul va fi următorul care mimează.
+>
+> Debrifarea secvenței - analizarea și aprecierea jocului.
+
 ### Evaluare: La activitate m-am simțit…
 
 *p. 99*
 
 Copiii aleg imaginea potrivită emoțiilor lor.
+
+![Sori cu expresii diferite, pentru emoții](../imagini/p099-142-fiecare-este-unic.webp)
+
+> [!quote]- Textul integral din ghid (p. 99)
+>
+> Instrucțiuni Participanții aleg imaginea corespunzător emoțiilor pe care le-au avut pe parcursul activității.
+>
+> La activitate m-am simțit...
 
 ## Legături
 

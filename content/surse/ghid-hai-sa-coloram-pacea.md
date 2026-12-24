@@ -19,6 +19,10 @@ actualizat: "2026-12-24"
 > [!info] Precizare din ghid
 > Opiniile sunt ale autoarei și nu angajează instituția din care face parte, finanțatorul sau managementul proiectului (p. 2).
 
+![Coperta ghidului: porumbel alb și curcubeu peste un câmp verde](../imagini/coperta-ghid.webp)
+
+[Descarcă ghidul (PDF, 6 MB)](documente/ghid-hai-sa-coloram-pacea.pdf)
+
 ## Ideea centrală
 
 Educația interculturală se învață prin joc, creație și dialog. Ghidul îi ajută pe pedagogi să organizeze activități recreative și extracurriculare despre diversitate, toleranță, incluziune și pace (p. 3).
@@ -39,7 +43,7 @@ Fiecare fișă urmează același tipar: modul, conținut, unități de competen�
 
 ## Texte preluate de ghid
 
-Ghidul folosește fragmente sau adaptări după Ion Creangă, Eleanor H. Porter, Carlo Collodi, Frații Grimm, Barbu Ștefănescu Delavrancea, Vasile Poenaru, Cincinat Pavelescu, Helena Kralji, Ion Agârbiceanu, precum și povești populare. În acest vault ele sunt doar rezumate; textul se citește din ghid sau din ediția originală.
+Ghidul folosește fragmente sau adaptări după Ion Creangă, Eleanor H. Porter, Carlo Collodi, Frații Grimm, Barbu Ștefănescu Delavrancea, Vasile Poenaru, Cincinat Pavelescu, Helena Kralji, Ion Agârbiceanu, precum și povești populare. Textul lor, așa cum apare în ghid, se află în paginile activităților, sub fiecare secvență.
 
 ## Bibliografia ghidului
 

@@ -59,4 +59,11 @@ Aceste afirmații nu au fost preluate în paginile publice.
 
 ## Elemente vizuale nepreluate
 
-Fișele de lucru și ilustrațiile din ghid nu au fost extrase. De exemplu: problema cu salata (p. 8), „copacul ideilor” (p. 17), strategiile de conflict (p. 53), situațiile din fișa „Observația” (p. 63), pașii origami, Tangram și brățară.
+Ilustrațiile și fișele de lucru sunt în paginile activităților. Au rămas doar în PDF:
+
+- codurile QR (linkurile sunt preluate ca text);
+- fotografii cu copii (p. 12, 64) și fotografia de pe covorul roșu (p. 8);
+- reclama unui club de karate folosită drept model de „card VIP” (p. 50);
+- coperta cărții „Pollyanna” (p. 11), personajele de desene animate (p. 62) și pagina de benzi desenate cu Mickey (p. 65), fiindcă aparțin altor titulari.
+
+Textul integral este extras automat din PDF. Tabelele cu două coloane pot apărea coloană după coloană.

@@ -40,6 +40,26 @@ Fiecare are pe spate numele sau poza unei persoane celebre și află cine este p
 
 **Materiale:** poză a unei persoane
 
+> [!quote]- Textul integral din ghid (p. 44)
+>
+> Joc de captare a atenției: Cine sunt eu?
+>
+> Forma de organizare:
+>
+> Vârstă: 5+
+>
+> Materiale: poză a unei persoane
+>
+> Fixează un prenume sau o poză a unei persoane celebre pe spatele fiecărui participant, astfel încât acesta să nu-l vadă. Apoi roagă-i să se deplaseze prin sală, punându-și unii altora întrebări despre identitatea persoanei lor. Răspunsul la întrebări poate fi dat doar prin „da” sau „nu”. Jocul continuă până când fiecare participant își dă seama cine este.
+>
+> Debrifarea secvenței - analizarea, împărtășirea impresiilor, interpretarea și aprecierea activității.
+>
+> - Cum vi s-a părut acest joc?
+> - A fost greu să determinați identitatea persoanei?
+> - Cum v-au ajutat întrebările să ghiciți identitatea persoanei din fotografie?
+> - Ce putem face pentru a cunoaște și înțelege mai bine oamenii ?
+> - Ce numim identitate? (Identitate: conștientizarea sentimentelor sinelui - apartenența la familie, țară, popor, cultură, etnie, ideologie, grup profesional etc.).
+
 ### 2. Lada de comori
 
 *6+ ani · frontal, în grup · p. 45*
@@ -47,6 +67,40 @@ Fiecare are pe spate numele sau poza unei persoane celebre și află cine este p
 Copiii desenează o ladă cu lucruri importante pentru ei, fără să scrie, apoi fac una reală cu obiecte de acasă. În grupuri de trei compară comorile, iar grupul organizează o expoziție pentru părinți și comunitate.
 
 **Materiale:** cutii, carioci, planșe de colorat, fotografii, filme
+
+> [!quote]- Textul integral din ghid (p. 45)
+>
+> Joc: Identitatea mea într-o ladă de comori
+>
+> Forma de organizare: frontal, în grup
+>
+> Vârstă: 6+
+>
+> Materiale: cutii, carioci, planșe de colorat, fotografii, filme
+>
+> Partea I
+>
+> 1\. Pedagogul prezintă sarcina, arătându-le elevilor exemple de cutii de comori (fotografii, filme etc.).
+>
+> 2\. Fiecare participant se gândește ce ar putea pune în lada lui de comori și o desenează pe o foaie de hârtie (sau poate utiliza o imagine cu modelul dorit). Educabilii nu au voie să scrie. Ei trebuie să „pună” în ladă doar lucruri importante pentru ei și cu care se identifică. Desenează comorile în interiorul lăzii.
+>
+> 3\. Anterior activității, pedagogul le cere participanților să caute acasă o cutie pe care o pot utiliza ca ladă de comori, să pregătească și să aducă câteva obiecte de dimensiuni mici pe care ar dori să le păstreze în ea.
+>
+> Partea II
+>
+> 1\. Participanții au pregătită lada de comori cu obiectele pe care le prețuiesc. Ei o pot decora după bunul plac și o pot completa cu alte obiecte sau cu imagini ale unor lucruri care îi reprezintă.
+>
+> 2\. Educabilii, grupați câte trei, își prezintă pe rând lăzile de comori, discutând despre asemănări și diferențe.
+>
+> 3\. Participanții organizează o expoziție a lăzilor de comor și invită părinții, oamenii din localitate să o viziteze.
+>
+> 4\. La final, participanții se așază în cerc și discută despre activitate:
+>
+> Ce le-a plăcut?
+>
+> Ce a fost dificil?
+>
+> Ce i-a impresionat atunci când au văzut lădițele de comori ale colegilor?
 
 ### 3. Cercurile identității
 
@@ -56,6 +110,37 @@ Copiii desenează o ladă cu lucruri importante pentru ei, fără să scrie, apo
 
 **Materiale:** cretă pentru fiecare participant
 
+> [!quote]- Textul integral din ghid (p. 45)
+>
+> Joc energizant: Cercurile identității / Cercuri despre mine
+>
+> Forma de organizare: frontal, în perechi.
+>
+> Vârstă: 5+
+>
+> Materiale: cretă pentru fiecare participant Prin această activitate participanții vor descoperi multiplele aspecte ale propriei identități. Este important ca fiecare educabil să-și definească identitatea și să depășească stereotipurile. Pedagogul, va schița cu creionul câte un cerc mare potrivit cu numărul participanților (fig. 1). Pedagogul va numerota fiecare cerc.
+>
+> 1\. Notați un aspect important al identității voastre în fiecare cerc satelit, un element descriptiv care credeți că este important și vă reprezintă (ar putea fi român, rrom, copil, fiu, elev sau orice aspect cu care vă identificați). Pedagogul va exemplifica.
+>
+> 2\. Pedagogul propune participanților să comunice tuturor colegilor despre aspectul prezentat în „Cercurile identității”.
+>
+> 3\. Se solicită ca numerele impare să sară în cercul unui coleg cu care are similitudini (număr par). Discuțiile se realizează în perechi. Odată ce elevii identifică un aspect comun, scriu în cercul lor numele colegului respectiv. Participanții sar din cercuri în cercuri, până la epuizarea subiectului.
+>
+> 4\. Pedagogul inversează cerința pentru dinamism (numerele pare sar în cercurile impare).
+>
+> 5\. După discuțiile cu mai mulți colegi, se poate constata că unele aspecte sunt comune la multe persoane, iar altele rămâne unice.
+>
+> Debrifarea secvenței:
+>
+> - Cât de ușor a fost să descrieți aspectele propriei identități?
+> - Ce aspecte ale identității au fost regăsite de mai multe ori?
+> - Ați avut mai multe sau mai puține aspecte în comun cu colegii decât v-ați așteptat?
+> - Ce aspecte au rămas unice în cadrul acestui grup (adică elemente cu care doar un participant din grup s-a identificat? Dacă nu este nici un participant cu aspecte unice, pedagogul propune educabililor să se gândească la cel puțin un aspect unic.
+> - Cine definește identitatea unui om? Care este rolul altor oameni în acest proces?
+> - Credeți că există o legătură între diferite aspecte ale identității? Dacă se schimbă un aspect, credeți că se vor schimba și alte aspecte?
+> - Credeți că felul în care noi ne percepem propria identitate este același cu felul în care ceilalți oameni ne percep pe noi?
+> - Cum este identitatea noastră influențată de cultura/culturile în care trăim?
+
 ### 4. Studiu de caz: un grup etnic
 
 *6+ ani · în grup, frontal · p. 46*
@@ -64,6 +149,46 @@ Pe o pagină A4, grupul prezintă o etnie din Republica Moldova: număr, localit
 
 **Resurse online:** [link](https://ro.wikipedia.org/wiki/Ucrainenii_din_Republica_Moldova) · [Comunități etnice](https://ro.wikipedia.org/wiki/Comunit%C4%83%C8%9Bi_etnice_%C3%AEn_Republica_Moldova)
 
+> [!quote]- Textul integral din ghid (p. 46)
+>
+> Studiu de caz:
+>
+> Forma de organizare: în grup, frontal
+>
+> Vârstă: 6+
+>
+> 1\. Alegeți un grup etnic (sau mai multe) de pe teritoriul R. Moldova (ex. Ucrainenii) realizați un studiu de caz asupra acestuia. Studiul vostru va avea o pagină A4.
+>
+> 2\. Includeți informații despre:
+>
+> a) numărul etnicilor respectivi în R. Moldova;
+>
+> b) localități unde trăiesc în număr mai mare (analiza hartei);
+>
+> c) cuvinte în limba respectivă;
+>
+> d) tradiții și simboluri;
+>
+> e) Imagini (tradiții, simboluri etc.)
+>
+> f) personalități ucrainene din R.Moldova, descrierea unei personalități (domeniul de activitate);
+>
+> g) realizarea unui interviu fizic (online) cu o personalitate ucraineană din Republica Moldova;
+>
+> h) nume ale unor persoane pe care le cunoașteți;
+>
+> i) o informație la alegere.
+>
+> 3\. Creați o într-o carte digitală în baza informației.
+>
+> Debrifarea secvenței - analizarea, împărtășirea impresiilor după cercetarea realizată, interpretarea și aprecierea activități.
+>
+> Webografie:
+>
+> https://ro.wikipedia.org/wiki/Ucrainenii_din_Republica_Moldova https://ro.wikipedia.org/wiki/Comunit%C4%83%C8%9Bi_etnice_%C3%AEn_Republica_Moldova Platforme pentru cărți digitale: StoryJumper; BookCreator; FlipSnack; Bookemon etc.
+>
+> Debrifarea secvenței - analizarea, interpretarea și aprecierea activității.
+
 ### 5. Harta multiculturală
 
 *6+ ani · în grup, frontal · p. 47*
@@ -71,6 +196,28 @@ Pe o pagină A4, grupul prezintă o etnie din Republica Moldova: număr, localit
 Pe conturul Republicii Moldova se marchează localitățile unde trăiesc diferite grupuri etnice, cu o legendă.
 
 **Resurse online:** [link](https://ro.wikipedia.org/wiki/Ucrainenii_din_Republica_Moldova)
+
+![Harta localităților cu populație ucraineană din Republica Moldova](../imagini/p047-064-identitate-si-etnie.webp)
+
+> [!quote]- Textul integral din ghid (p. 47)
+>
+> Activitate: Harta multiculturală
+>
+> Forma de organizare: în grup, frontal
+>
+> Vârstă: 6+
+>
+> Conturarea hărții R. Moldova pe o foaie de bloc de desen.
+>
+> Completarea hărții cu marcaje ale localităților unde trăiesc mai mulți reprezentanți ai diverselor grupuri etnice.
+>
+> Realizarea Legendei cu marcajele alese și grupul etnic căruia îi corespund.
+>
+> Pentru fiecare etnie, hărți de mărimea unei foi de caiet, care să aibă marcate localitățile unde trăiesc mai mulți reprezentanți ai unui grup etnic (ucraineni).
+>
+> Webografie:
+>
+> https://ro.wikipedia.org/wiki/Ucrainenii_din_Republica_Moldova
 
 ### 6. Traista etniilor
 
@@ -82,6 +229,54 @@ Copiii scot din traistă un obiect sau o imagine, îl descriu și îl asociază 
 
 **Resurse online:** [tutorial](https://www.youtube.com/watch?v=5L73G-EVJ3I) · [tutorial](https://www.youtube.com/watch?v=z0MDPL8ISBM) · [tutorial FlipSnack](https://issuu.com/danielamunca/docs/tutorial_flipsnack_-_adela_stancovici)
 
+> [!quote]- Textul integral din ghid (p. 47)
+>
+> Activitate: Traista etniilor.
+>
+> Forma de organizare: frontal, individual, în grup
+>
+> Vârstă: 6+
+>
+> Materiale: traistă, obiecte/imagini specifice etniilor din Republica Moldova
+>
+> În traistă sunt obiecte/imagini specifice fiecărei etnii din Republica Moldova (Moldoveni, Ucraineni, Găgăuzi, Ruși, Bulgari, Rromi etc).
+>
+> 1\. Participanții aleg câte un obiect/imagine, îl descriu succint și identifică etnia căruia îi aparține.
+>
+> 2\. Prezintă în cerc informația colegilor așa cum le știu din propria experiență de viață.
+>
+> 3\. Navighează pe internet și completează caseta cu alte informații.
+>
+> Întrebări reper:
+>
+> a) Ce știi despre etnia ...?
+>
+> b) Ce obiceiuri/ tradiții cunoști?
+>
+> c) Cântă un cântec popular specific etniei...?
+>
+> d) Prezintă o rețetă de mâncare gătită de etnia ...
+>
+> e) Enumeră meserii practicate de etnia...
+>
+> f) Ce proverbe cunoști despre etnia ...., dar care, pot fi, de fapt, mituri? Demontează-le prin argumente!
+>
+> g) Spune 10 cuvinte uzuale pe care le utilizezi din limba ......
+>
+> h) Dansează un dans de origine....
+>
+> i) Ce produse există în comerț, inspirate din obiceiurile și tradițiile etniei...?
+>
+> j) Comentează în 2 propoziții, dacă îți respecți etnia de apartenență, respectiv etnia ....
+>
+> 4\. Pentru mai multe detalii, participanții sunt îndemnați să întreabe alte persoane despre etnia dată (părinți, bunici, frați, surori, vecini, profesori, directoarea școlii).
+>
+> 5\. Realizaarea, în echipă (individual, în grup), o broșură, cu informații despre etniile studiate/ o carte digitală imagini sugestive.
+>
+> Link tutorial exemple:
+>
+> https://www.youtube.com/watch?v=5L73G-EVJ3I https://issuu.com/.../tutorial_flipsnack_-_adela_stancovici https://www.youtube.com/watch?v=z0MDPL8ISBM Etc.
+
 ### Evaluare: Suntem steluțe unice!
 
 *5+ ani · p. 48*
@@ -89,6 +284,20 @@ Copiii scot din traistă un obiect sau o imagine, îl descriu și îl asociază 
 Pe o stea decupată, fiecare notează trei calități și două emoții din activitate; stelele se lipesc pe un cer comun.
 
 **Materiale:** hârtie colorată, foarfecă, lipici
+
+> [!quote]- Textul integral din ghid (p. 48)
+>
+> Suntem steluțe unice!
+>
+> Forma de organizare:
+>
+> Vârstă: 5+
+>
+> Materiale: hârtie colorată, foarfecă, lipici.
+>
+> 1\. Decupează o stea din hârtie colorată. Alege culoarea ta preferată. Notează pe steluță: trei calități ale tale și 2 emoții pe care le-ai trăit în timpul activității „Identitate și etnie”.
+>
+> 2\. Lipiți steluțele tuturor participanților pe o foaie mare, albastră.
 
 ## Legături
 

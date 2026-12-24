@@ -39,6 +39,40 @@ Copiii recompun imagini cu tradiții ucrainene, moldovenești și ale minorită�
 
 **Materiale:** imagini cu tradiții ucrainene, moldovenești (ale minorităților), clei, foi cartonate
 
+![Tradiții specifice Ucrainei](../imagini/p040-054-traditii-si-obiceiuri.webp)
+![Tradiții specifice Republicii Moldova](../imagini/p040-055-traditii-si-obiceiuri.webp)
+![Dansatori în costume tradiționale](../imagini/p040-056-traditii-si-obiceiuri.webp)
+![Modelarea unui vas la roata olarului](../imagini/p040-057-traditii-si-obiceiuri.webp)
+
+> [!quote]- Textul integral din ghid (p. 39)
+>
+> Joc: Puzzle
+>
+> Forma de organizare: frontal, individul/în perechi
+>
+> Vârstă: 5+
+>
+> Materiale: imagini cu tradiții ucrainene, moldovenești (ale minorităților), clei, foi cartonate
+>
+> Tăiați imaginile cu tradiții în 4-6 bucăți neregulate, pentru a face activitatea mai dificilă, dar și mai interesantă. Amestecați piesele și distribuiți fiecărui participant (perechi) câte una. Apoi rugați să unească piesele de puzzle pentru a reconstitui imaginea și a vedea conținutul. Participanții vor lipi puzzle-ul creat, îl vor prezenta și acroșa la tablă.
+>
+> Tradiții specifice Ucrainei
+>
+> Tradiții specifice R. Moldova
+>
+> Debrifarea secvenței:
+>
+> - Ce/Cine este reprezentat în imagine?
+> - Ce obiceiuri sunt reprezentate în imaginile puzzle?
+> - Ce obiceiuri din localitatea ta cunoști?
+> - Ce obiceiuri se respectă în familia ta?
+> - Ce obiceiuri îți plac mai mult? De ce?
+> - Care dintre următoarele tradiții se respectă în localitatea sau în zona în care locuiești?
+> - Ce putem învăța studiind tradițiile altor comunități?
+> - Ce tradiție dintre cele ilustrate ai dori să cunoști mai îndeaproape? Argumentează răspunsul tău.
+> - Este importantă cunoașterea tradițiilor unei comunități? Explică răspunsul tău.
+> - Cum se transmit tradițiile unei comunități?
+
 ### 2. Meșteri populari
 
 *5+ ani · independent, frontal · p. 40*
@@ -47,11 +81,60 @@ Copiii umplu cu lut conturul unui vas, îl decorează cu scobitoarea și îl pic
 
 **Materiale:** lut (plastilină), scobitoare etc.
 
+![Conturul vasului](../imagini/p041-058-traditii-si-obiceiuri.webp)
+![Vas din lut decorat cu scobitoarea](../imagini/p041-059-traditii-si-obiceiuri.webp)
+![Conturul umplut cu lut](../imagini/p041-060-traditii-si-obiceiuri.webp)
+![Vasul pictat](../imagini/p041-061-traditii-si-obiceiuri.webp)
+
+> [!quote]- Textul integral din ghid (p. 40)
+>
+> Joc de creație: Meșteri populari
+>
+> Forma de organizare: independent, frontal
+>
+> Vârstă: 5+
+>
+> Materiale: lut (plastilină), scobitoare, etc.
+>
+> Olăritul este o tradiție moștenită și păstrată nemodificată din vremuri vechi. Vasele modelate din lut cu ajutorul unei roți, numită roata olarului, sunt decorate cu forme geometrice, florale sau animale.
+>
+> Etape de lucru:
+>
+> Desenați pe o coală conturul unui vas.
+>
+> Folosind o scobitoare, realizați modele decorative pe vas.
+>
+> Umpleți conturul cu lut.
+>
+> Lasați lucrarea să se usuce și pictați-o.
+>
+> Debrifarea secvenței. Analizarea, expunerea, prezentarea produselor. Aprecierea activității.
+>
+> - Cum te-ai simțit în timpul activității?
+> - Ce culori ai ales pentru a picta vasul? De ce
+> - Ce alte forme poți modela din lut?
+> - Ce materiale îți sunt necesare pentru modelaj?
+> - Ce vase tradiționale ai acasă?
+> - De unde le ai?
+> - Ce sentimente îți trezesc atunci când le vezi, utilizezi? De ce?
+
 ### Evaluare: Ghemul cu enunțuri
 
 *p. 41*
 
 Un ghem de ață trece prin cerc, iar copiii continuă enunțuri despre starea lor, culoarea zilei, dorințe și mesaje pentru colegi.
+
+> [!quote]- Textul integral din ghid (p. 41)
+>
+> Participanții stau în cerc aruncă un ghem de ață și răspund la întrebări.
+>
+> Continuați enunțul (sunt plasate pe poster/ecran):
+>
+> Astazi m-am simțit.....
+>
+> Culoarea zilei de astăzi este... deoarece... Astazi mi-a plăcut/nu mi-a plăcut... Aș dori la următoarele activități să... Mesajul pentru colegii mei este...
+>
+> Mesajul pentru pedagogul meu este...
 
 ## Legături
 

@@ -38,6 +38,28 @@ Vizionare și discuție despre ce au văzut, auzit și simțit copiii. Pedagogul
 
 **Resurse online:** [link](https://www.youtube.com/watch?v=9TXFQ8Okjhc)
 
+> [!quote]- Textul integral din ghid (p. 110)
+>
+> Forma de organizare: frontal.
+>
+> Vârsta: 5+
+>
+> - Participanții formează un cerc (covoraș).
+> - Se privește videoul Povestea bufniței (Poveste educativă pentru copii).
+> - Link: https://www.youtube.com/watch?v=9TXFQ8Okjhc
+>
+> Debrifarea secvenței - analizarea și concluzionarea activității în baza celor vizionate.
+>
+> - Despre cine se povestește în acest video?
+> - Unde are loc acțiunea?
+> - Ce ați văzut/ auzit /simțit?
+> - Ce ați aflat?
+> - Ce ați reținut?
+> - Cu ce este asociată bufnița?
+> - Etc.?
+>
+> Pedagogul: În lume sunt cunoscute peste 200 de specii de bufnițe, motiv pentru care o întâlnim în simbolistica multor popoare. Este asociată cu înțelepciunea și cunoașterea.
+
 ### 2. Confecționăm o bufniță
 
 *6+ ani · individual, frontal · p. 111*
@@ -46,11 +68,55 @@ Colaj din carton, ziar și hârtie colorată, în șase etape ilustrate.
 
 **Materiale:** carton pentru corp, ziar pentru pene, hârtie colorată pentru ochi și cioc, foarfecă, lipici, creioane colorate/tempera
 
+![Bufnița, etapa 1](../imagini/p111-164-animale-simbol-bufnita.webp)
+![Bufnița, etapa 2](../imagini/p111-165-animale-simbol-bufnita.webp)
+![Bufnița, etapa 3](../imagini/p111-166-animale-simbol-bufnita.webp)
+![Bufnița, etapa 4](../imagini/p111-167-animale-simbol-bufnita.webp)
+![Bufnița, etapa 5](../imagini/p111-168-animale-simbol-bufnita.webp)
+![Bufnița, etapa 6](../imagini/p111-169-animale-simbol-bufnita.webp)
+![Bufnița terminată](../imagini/p111-170-animale-simbol-bufnita.webp)
+
+> [!quote]- Textul integral din ghid (p. 111)
+>
+> Joc de creație: Haideți să confecționăm o bufniță!
+>
+> Forma de organizare: individual, frontal.
+>
+> Vârsta: 6+ Materiale didactice: carton pentru corp, ziar pentru pene, hârtie colorată pentru ochi și cioc, foarfecă, lipici, creioane colorate/tempera.
+>
+> Etape:
+>
+> 1
+>
+> 2
+>
+> 3
+>
+> 4
+>
+> 5
+>
+> 6
+>
+> Debrifarea secvenței - analizarea și aprecierea lucrărilor. Prezentarea produselor prin intermediul tehnicei Turul galeriei.
+
 ### 3. Spune a patra!
 
 *5+ ani · frontal · p. 111*
 
 Liderul numește trei animale, iar cel ales adaugă imediat un al patrulea. Dacă reușește, devine lider.
+
+> [!quote]- Textul integral din ghid (p. 111)
+>
+> Joc ludic: Spune a patra!
+>
+> Forma de organizare: frontal.
+>
+> Vârsta: 5+
+>
+> Unul dintre participanți este ales lider. El se adresează unui alt participant cu propunerea „Spune a patra!” și numește pe rând trei animale (păsări, insecte etc.). Participantul, căruia i se adresează, trebuie să reușească să rostească denumirea a patra îndată ce liderul va sfârși, fără a repeta ceea ce a spus el. Dacă răspunsul este dat la timp, atunci cel care a răspuns conduce mai departe jocul, iar dacă nu a reușit – rămâne să dirijeze activitatea același lider.
+>
+> Debrifarea secvenței - analizarea și aprecierea jocului.
 
 ### 4. Lapbook despre bufnițe
 
@@ -60,6 +126,20 @@ Copiii se documentează online și adună într-un lapbook informații și curio
 
 **Materiale:** computer, carton, hârtie colorată, foarfecă, lipici, creioane colorate/tempera
 
+> [!quote]- Textul integral din ghid (p. 111)
+>
+> Joc de creație: Lapbook
+>
+> Forma de organizare: frontal.
+>
+> Materiale didactice: computer, carton, hârtie colorată, foarfecă, lipici, creioane colorate/tempera.
+>
+> Vârsta: 5+
+>
+> - Navigați pe internet și aflați mai multe informații despre bufnițe: înfățișare, mod de hrănire, de înmulțire, bufnița ca simbol sau alte curiozități.
+>
+> Debrifarea secvenței - analizarea și aprecierea lucrărilor. Prezentarea produselor prin intermediul tehnicei Turul galeriei.
+
 ### Evaluare: Roata emoțiilor
 
 *p. 112*
@@ -67,6 +147,12 @@ Copiii se documentează online și adună într-un lapbook informații și curio
 Cu o săgeată, copilul indică emoția trăită într-un moment al activității.
 
 **Resurse online:** [model de roată](https://kristinamarcelli.wordpress.com/2014/03/02/feelings-check-in-wheel/)
+
+![Roata mică a emoțiilor](../imagini/p112-171-animale-simbol-bufnita.webp)
+
+> [!quote]- Textul integral din ghid (p. 112)
+>
+> Roata emoțiilor. Se confecționează roata emoțiilor (se poate de utilizat un pix, creion în loc de săgeată). Cu ajutorul săgeții, copilul indică starea emoțională pe care a trăit-o într-o anumită situație pe parcursul activității.
 
 ## Legături
 

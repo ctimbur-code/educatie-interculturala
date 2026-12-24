@@ -17,6 +17,8 @@ actualizat: "2026-12-24"
 
 **Grup-țintă:** copii refugiați și nerefugiați, 7–16 ani
 
+[Descarcă proiectul (PDF)](documente/proiect-didactic-2.pdf)
+
 ## Conținut
 
 Nouă etape cu durată, obiective, desfășurare, metode și materiale, plus o anexă vizuală pentru „Podul invizibil”. Le găsești prelucrate în scenariul [[scenariu-2-podul-prieteniei-dintre-culturi|Podul prieteniei dintre culturi]].

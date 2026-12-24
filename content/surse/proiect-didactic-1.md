@@ -17,6 +17,8 @@ actualizat: "2026-12-24"
 
 **Grup-țintă:** copii refugiați și nerefugiați, 6/7–17/18 ani
 
+[Descarcă proiectul (PDF)](documente/proiect-didactic-1.pdf)
+
 ## Conținut
 
 Nouă etape cu durată, obiective, desfășurare, metode și materiale. Le găsești prelucrate în scenariul [[scenariu-1-caciula-interculturala-a-lui-guguta|Căciula interculturală a lui Guguță]].

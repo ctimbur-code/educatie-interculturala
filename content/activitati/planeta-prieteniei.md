@@ -36,6 +36,22 @@ Prietenia ca valoare general-umană, cu un ritual simbolic de primire în grup.
 
 Pe rând, câte un copil bate la ușă ca un călător care vrea să trăiască pe Planeta prieteniei. Grupul îi cere trei cuvinte potrivite cu prietenia și îl primește în cerc; dacă un cuvânt nu este acceptat, mai încearcă. Jocul se termină când toți au fost primiți.
 
+> [!quote]- Textul integral din ghid (p. 30)
+>
+> Joc introductiv: Planeta prieteniei
+>
+> Forma de organizare: frontal
+>
+> Vârstă: 5+
+>
+> 1\. Participanții stau pe covoraș așezați în formă de cerc.
+>
+> 2\. Câte unul din ei va ieși pe hol (fiecare are dreptul la o singură ieșire). Apoi bate la ușă și intră în sală. Cei din cerc vor întreba toți într-un glas: „Cine ești?” (răspuns: „Un călător, poate un prieten”), „Ce dorești?” (răspuns: „Aș vrea să trăiesc și eu cu voi pe Planeta prieteniei”), „Știi trei cuvinte magice potrivite cu prietenia?” (exemplu/răspuns: „Încredere, Respect, Ajutor”). Dacă răspunsul călătorului este accesptat de grup, el va fi invitat să se așeze în interiorul cercului, aici imaginându-și că este Planeta Prieteniei. Dacă unul dintre cuvinte nu este acceptat, se spune călătorului să mai încerce o dată. Jocul se finalizează când fiecare participant bate la ușă și intră în sală (ajunge pe Planeta Prieteniei)
+>
+> 3\. La final participanții vor fi aplaudați pentru succesul lor de a fi ajuns pe Planeta prieteniei.
+>
+> Debrifarea secvenței - analizarea, interpretarea și aprecierea activității.
+
 ### 2. Stegulețele prieteniei
 
 *5+ ani · în grup, frontal · p. 31*
@@ -43,6 +59,34 @@ Pe rând, câte un copil bate la ușă ca un călător care vrea să trăiască 
 Echipele fac stegulețe cu porumbelul păcii și mesaje, le dăruiesc colegilor, părinților și oamenilor din localitate, apoi povestesc ce au simțit.
 
 **Materiale:** hârtie colorată, carioci, șablon porumbel
+
+![Porumbelul păcii](../imagini/p031-043-planeta-prieteniei.webp)
+![Șablon de porumbel pentru decupat](../imagini/p031-044-planeta-prieteniei.webp)
+![Exemple de răspunsuri la întrebarea de ce vrei să ai prieteni](../imagini/p031-045-planeta-prieteniei.webp)
+
+> [!quote]- Textul integral din ghid (p. 31)
+>
+> Proiect: Stegulețele prieteniei
+>
+> Forma de organizare: în grup, frontal
+>
+> Materiale: hârtie colorată, carioci, șablon porumel.
+>
+> Vârstă: 5+
+>
+> 1\. Se lucrează în echipă pentru a realiza stegulețe din hârtie colorată.
+>
+> 2\. Pe stegulețe se va desena porumbelul păcii (se vor oferi șabloane la necesitate și se va discuta despre porumbel ca simbol).
+>
+> 3\. Se solicită participanților să scrie masaje asemănătoare celor de mai jos.
+>
+> 4\. Se oferă colegilor de la centru (de la alte centre), părinților, oamenilor din localitate etc. Stegulețe în semn de prietenie.
+>
+> 5\. Se încurajează participanții să povestească ce au simțit când au creat stegulețul (când au oferit, ați făcut acest gest)?
+>
+> Debrifarea secvenței - analizarea, interpretarea și aprecierea activității.
+>
+> De ce vrei să ai prieteni?
 
 ### 3. Vrei să fii prietenul meu?
 
@@ -52,6 +96,40 @@ Fiecare completează „Eu sunt… și vreau să fiu prietenul tău pentru că�
 
 **Materiale:** cartonașe colorate
 
+> [!quote]- Textul integral din ghid (p. 31)
+>
+> Vrei să fii prietenul meu?
+>
+> Forma de organizare: individual, frontal Materiale didactice: cartonașe colorate
+>
+> Vârstă: 5+
+>
+> 1\. Fiecărui participant se distribuie cartonașe colorate pe care scrie: „Eu sunt... și vreau să fiu prietena ta/prietenul tău pentru că...”.
+>
+> 2\. Câte un participant, pe rând, va veni lângă panou (tabla) și va prezenta ceea ce a scris pe cartonaș.
+>
+> 3\. Dacă prietenul pe care la ales este în sală îl va îmbrațișa (îi va spune un compliment).
+>
+> 4\. Dacă prietenul pe care la ales nu este în sală, va transmite un mesaj/ o urare din departare pentru persoana respectivă (Să fie sănătoasă! Mult noroc! Succes! Etc.).
+>
+> 5\. După ce prezintă, lipește cartonașul pe una dintre coloanele unui panou asemănător cu cel de mai jos:
+>
+> Prietenul meu/Prietena mea este:
+>
+> Un coleg, o colegă
+>
+> Dna pedagog/psiholog/ bibliotecară etc
+>
+> Părinții
+>
+> Bunicii
+>
+> Frații, surorile, un verișor, o verișoară etc.
+>
+> Vecinii
+>
+> Debrifarea secvenței - analizarea, interpretarea și aprecierea activității.
+
 ### 4. Prețuiește prietenia!
 
 *5+ ani · frontal · p. 32*
@@ -60,11 +138,41 @@ Vizionarea unei parabole despre prietenie, discutată prin tehnica VAS.
 
 **Resurse online:** [link](https://www.youtube.com/watch?v=SwI011_kk-E)
 
+![Tehnica VAS: văd, aud, simt](../imagini/p032-047-planeta-prieteniei.webp)
+
+> [!quote]- Textul integral din ghid (p. 32)
+>
+> Hai la cinema! Prețuiește prietenia!
+>
+> Forma de organizare: frontal
+>
+> Vârstă: 5+
+>
+> Pedagogul propune spre vizionare filmulețul „Parabolă despre prietenie care te face să prețuiești mai mult prietenii adevărați (Link: https://www.youtube.com/watch?v=SwI011_kk-E
+>
+> 5\. Se inițiază o discuție în baza celor vizionate în tehnicei VAS (Văd/Aud/Simt). Participanții vor analiza și discuta în baza celor vizionate, menționând ce au văzut, auzit, simțit.
+>
+> - Ce înseamnă pentru tine o prietenie adevărată?
+
 ### 5. Un prieten ca mine
 
 *5+ ani · frontal · p. 32*
 
 Pauză dinamică pe piesa „Friend Like Me” din filmul „Aladdin”; copiii se mișcă liber și numesc alte filme despre prietenie.
+
+> [!quote]- Textul integral din ghid (p. 32)
+>
+> Pauză dinamică muzicală: Un prieten ca mine
+>
+> Forma de organizare: frontal
+>
+> Vârstă: 5+
+>
+> 1\. Se propune spre audiție piesa Friend Like Me (Un prieten ca mine), din filmul de desene animate Aladdin.
+>
+> 2\. Se încurajează participanții să execute mișcările care le vin prima oară în minte. Participanții sunt îndemnați să se miște liber pe muzică.
+>
+> - Ce alte desene animate/filme cunoașteți despre prietenie? Enumerați-le!
 
 ### 6. Test online „Despre prietenie”
 
@@ -74,6 +182,20 @@ Test Wordwall, urmat de discutarea răspunsurilor controversate.
 
 **Resurse online:** [link](https://wordwall.net/ro/resource/9309110/despre-prietenie)
 
+> [!quote]- Textul integral din ghid (p. 32)
+>
+> Joc online: Despre prietenie
+>
+> Forma de organizare: frontal
+>
+> Vârstă: 5+
+>
+> 3\. Se propune realizarea testului/ de pe platforma wordwall.net .
+>
+> 4\. Pedagogul va iniția discuții asupra răspunsurilor controversate (a opiniilor participanților) despre prietenie.
+>
+> Link: https://wordwall.net/ro/resource/9309110/despre-prietenie
+
 ### Evaluare: Sari în cerc dacă…
 
 *p. 33*
@@ -81,6 +203,27 @@ Test Wordwall, urmat de discutarea răspunsurilor controversate.
 Pedagogul citește enunțuri despre stări și comportamente, iar copiii sar în cercul propriu când li se potrivesc.
 
 **Materiale:** cercuri
+
+> [!quote]- Textul integral din ghid (p. 33)
+>
+> Bilanțul activității:
+>
+> Materiale didactice: cercuri Fiecare participant are un cerc.
+>
+> Indicațiile pedagogului: Sari în cerc dacă?
+>
+> - Te-ai simțit excelent astăzi.
+> - Te-ai simțit trist.
+> - Te-ai simțit îngândurat.
+> - Te-ai simțit curios.
+> - Te-ai simțit furios.
+> - Ai dovedit interes pentru activitate.
+> - Ai urmat instrucțiunile pedagogului.
+> - Ai dus activitățile până la capăt.
+> - Ți-ai spus părerea.
+> - Părerea ta nu a fost ascultată
+> - Ai cooperat cu ceilalți în activitățile de grup.
+> - Etc.
 
 ## Legături
 
