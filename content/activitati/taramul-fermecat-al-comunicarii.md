@@ -129,6 +129,14 @@ Fiecare colorează într-o inimă emoțiile zilei, pe suprafețe proporționale,
 >
 > Se discută despre ce a reprezentat fiecare dintre participanți în desene.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Cum a fost să răspunzi doar din mimică? Ce te-a ajutat să înțelegi?
+- **Înțelegem:** De ce avem nevoie și de vorbit, și de ascultat?
+- **Aplicăm:** Cum îi vei da timp unui coleg care își caută cuvintele?
+
 ## Legături
 
 **Concepte:** [[comunicare|Comunicare]] · [[ascultare-activa|Ascultare activă]] · [[emotii|Emoții]]

@@ -124,6 +124,14 @@ Pe o coală mare, fiecare se desenează și scrie emoția sub chip.
 >
 > Se solicită participanților să ia o coală de hârtie mare pe care fiecare desenează cum s-au simțit la activitate. Participanții vor scrie cu creioane colorate emoția sub chipul lor.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Unde s-a schimbat mesajul? Ce te-a ajutat să îl auzi bine?
+- **Înțelegem:** Ce se întâmplă când dăm mai departe ceva ce nu am înțeles?
+- **Aplicăm:** Ce întrebare poți pune ca să verifici dacă ai înțeles?
+
 ## Legături
 
 **Concepte:** [[ascultare-activa|Ascultare activă]] · [[comunicare|Comunicare]]

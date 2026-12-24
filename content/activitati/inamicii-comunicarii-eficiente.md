@@ -137,6 +137,14 @@ Fiecare completează un enunț despre cum se simte și de ce.
 > - Sunt ne/fericit(ă), pentru că astăzi ............
 > - Sunt relaxat(ă), pentru că astăzi ...........
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce mesaj a fost cel mai greu de reformulat? Ce s-a schimbat după ce l-ați spus altfel?
+- **Înțelegem:** Cum spui că ești supărat fără să jignești?
+- **Aplicăm:** Ce propoziție care începe cu „Eu simt…” vei folosi săptămâna aceasta?
+
 ## Legături
 
 **Concepte:** [[comunicare|Comunicare]] · [[ascultare-activa|Ascultare activă]] · [[rezolvarea-conflictelor|Rezolvarea conflictelor]] · [[respect|Respect]]

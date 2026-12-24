@@ -262,6 +262,7 @@ def pachet(cale: Path) -> str:
 {teorie(sectiuni, linkuri)}
 {tabel_materiale(sectiuni['Desfășurare'], linkuri)}
 <h2>Desfășurare</h2>{corp_html(sectiuni['Desfășurare'], linkuri)}
+<h2>Din joc în învățare</h2>{corp_html(sectiuni['Din joc în învățare'], linkuri)}
 {tehnici(sectiuni['Legături'], linkuri)}
 <div class="mentiune"><p>Sursa: Victoria Stratan, „Educație interculturală și conviețuire pașnică pentru copiii/tinerii refugiați din Ucraina. «Hai să colorăm Pacea!»”, Chișinău, 2023, p. {antet['pagini']}. Rezumatele și tabelul de materiale sunt ale redacției; „Textul integral din ghid” este extras automat din original.</p>
 <p>Ghidul complet: <a href="{SITE}/surse/documente/{GHID.name}">{SITE}/surse/documente/{GHID.name}</a></p>

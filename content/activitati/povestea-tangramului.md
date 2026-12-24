@@ -160,6 +160,14 @@ Fiecare alege chipul care arată cât este de mulțumit de propria participare.
 >
 > Autoevaluare. Alege chipul potrivit, în funcție de cât ești de mulțumit de prestația ta în timpul activității.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Câte figuri diferite au ieșit din aceleași piese? Cum ați lucrat în echipă?
+- **Înțelegem:** De ce poate o problemă să aibă mai multe soluții bune?
+- **Aplicăm:** Când vei cere și părerea altcuiva înainte să alegi o soluție?
+
 ## Legături
 
 **Concepte:** [[exprimare-artistica|Exprimare artistică]]

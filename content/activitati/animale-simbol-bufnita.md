@@ -159,6 +159,14 @@ Cu o săgeată, copilul indică emoția trăită într-un moment al activități
 >
 > Roata emoțiilor. Se confecționează roata emoțiilor (se poate de utilizat un pix, creion în loc de săgeată). Cu ajutorul săgeții, copilul indică starea emoțională pe care a trăit-o într-o anumită situație pe parcursul activității.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce știai despre bufniță și ce ai aflat nou? Au însemnat bufnițele același lucru pentru toți?
+- **Înțelegem:** De ce văd popoarele diferit același animal?
+- **Aplicăm:** Ce animal ai alege ca simbol al grupului nostru și de ce?
+
 ## Legături
 
 **Concepte:** [[exprimare-artistica|Exprimare artistică]] · [[diversitate|Diversitate]]

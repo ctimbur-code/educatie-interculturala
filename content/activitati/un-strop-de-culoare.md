@@ -156,6 +156,14 @@ Copiii își descriu și mimează starea pe baza unei imagini.
 >
 > Participanții vor descrie și mima starea emoțională, din cadrul activității, în baza figurii de mai jos.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce te-a mirat la experiment? Au ales toți aceleași obiecte pentru aceeași culoare?
+- **Înțelegem:** De ce poate o culoare să însemne lucruri diferite pentru oameni diferiți?
+- **Aplicăm:** Ce culoare ai adăuga azi în ziua unui coleg și cum?
+
 ## Legături
 
 **Concepte:** [[simbolistica-curcubeului|Simbolistica curcubeului]] · [[exprimare-artistica|Exprimare artistică]] · [[identitate|Identitate]]

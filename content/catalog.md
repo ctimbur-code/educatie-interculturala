@@ -81,7 +81,7 @@ Punctul de intrare pentru căutare: fiecare pagină, cu o descriere de un rând.
 - [[bratara-prieteniei|Brățara prieteniei]]: Prietenia prinde formă într-un obiect făcut cu mâna.
 - [[papadia|Păpădia]]: Activitatea de încheiere: numele florilor, uimirea și bucuria de a denumi lumea.
 
-## Concepte (28)
+## Concepte (29)
 
 - [[apartenenta-si-comunitate|Apartenență și comunitate]]: Apartenența locală, națională și europeană
 - [[ascultare-activa|Ascultare activă]]: Comportamentele care arată că asculți cu adevărat
@@ -92,6 +92,7 @@ Punctul de intrare pentru căutare: fiecare pagină, cu o descriere de un rând.
 - [[curaj|Curaj]]: Curajul de a vorbi, de a încerca și de a cere ajutor
 - [[diversitate|Diversitate]]: Diferențele dintre oameni și ce au ei în comun
 - [[drepturile-copilului|Drepturile copilului]]: Aceleași drepturi, indiferent de diferențe
+- [[educatia-nonformala|Educația nonformală, instrument al educației interculturale]]: Cum devin jocul, atelierul și proiectul mijloace de a învăța respectul și dialogul
 - [[educatie-interculturala|Educație interculturală]]: Definiția, scopul și principiile educației interculturale din ghid
 - [[egalitate-si-nediscriminare|Egalitate și nediscriminare]]: Aceleași drepturi și o șansă reală pentru fiecare copil, în lege și în clasă
 - [[emotii|Emoții]]: Numirea și exprimarea emoțiilor, prezente la finalul fiecărei activități

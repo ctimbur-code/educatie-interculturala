@@ -253,6 +253,14 @@ Copiii aleg steluța potrivită stării lor.
 >
 > La activitate m-am simțit...
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** De ce au făcut loc animalele în mănușă? Ce drept ați pus primul în carte?
+- **Înțelegem:** Când devine o diferență motiv de nedreptate?
+- **Aplicăm:** Ce drept din cartea noastră apărăm în fiecare zi și cum?
+
 ## Legături
 
 **Concepte:** [[diversitate|Diversitate]] · [[drepturile-copilului|Drepturile copilului]] · [[incluziunea-copiilor-refugiati|Incluziunea copiilor refugiați]] · [[respect|Respect]]

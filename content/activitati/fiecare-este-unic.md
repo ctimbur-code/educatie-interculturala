@@ -195,6 +195,14 @@ Copiii aleg imaginea potrivită emoțiilor lor.
 >
 > La activitate m-am simțit...
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce calitate, în afară de talent, ai descoperit la un coleg? A fost greu să o numești pe a ta?
+- **Înțelegem:** De ce nu trebuie să fim la fel ca să fim prieteni?
+- **Aplicăm:** Cum îi vei arăta unui coleg că este important?
+
 ## Legături
 
 **Concepte:** [[diversitate|Diversitate]] · [[identitate|Identitate]] · [[prietenie|Prietenie]]

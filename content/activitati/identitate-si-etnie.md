@@ -304,6 +304,14 @@ Pe o stea decupată, fiecare notează trei calități și două emoții din acti
 >
 > 2\. Lipiți steluțele tuturor participanților pe o foaie mare, albastră.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce ai avut în comun cu un coleg, fără să te aștepți? A fost ușor să alegi ce scrii despre tine?
+- **Înțelegem:** De ce nu putem ști cine este un om doar după nume, limbă sau înfățișare?
+- **Aplicăm:** Ce vei face când auzi o glumă despre o etnie?
+
 ## Legături
 
 **Concepte:** [[identitate|Identitate]] · [[traditii-si-etnii|Tradiții și etnii]] · [[diversitate|Diversitate]] · [[stereotipuri|Stereotipuri și egalitate de gen]]

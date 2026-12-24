@@ -162,6 +162,14 @@ Fiecare alege steluța care îi arată starea și argumentează.
 >
 > Pedagogul: Alegeți steluța care arată cum te-ai simțit în cadrul activității de astăzi. Argumentează.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce crezi că a simțit Albert? Ce ai observat când ai privit doar ochii?
+- **Înțelegem:** De ce nu înseamnă că un om știe puțin dacă vorbește greu o limbă?
+- **Aplicăm:** Ce poți face mâine ca un coleg să fie ascultat până la capăt?
+
 ## Legături
 
 **Concepte:** [[ascultare-activa|Ascultare activă]] · [[comunicare-nonverbala|Comunicare nonverbală]] · [[incluziunea-copiilor-refugiati|Incluziunea copiilor refugiați]] · [[empatie|Empatie]]

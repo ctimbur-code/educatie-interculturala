@@ -132,6 +132,14 @@ Copiii aleg emoția potrivită și argumentează.
 >
 > Pedagogul: Alegeți emoția care arată cum te-ai simțit în cadrul activității de astăzi. Argumentează.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce scenă de ajutor ți-a plăcut? Cum s-a simțit cel ajutat?
+- **Înțelegem:** Când este bine să ai grijă de tine și când este egoism?
+- **Aplicăm:** Ce poți împărți sau face pentru cineva, fără să aștepți ceva?
+
 ## Legături
 
 **Concepte:** [[solidaritate-si-altruism|Solidaritate și altruism]] · [[valori|Valori]] · [[apartenenta-si-comunitate|Apartenență și comunitate]]

@@ -272,6 +272,14 @@ Copiii completează oral un enunț ales de pe fișe galbene și pun fișa în p�
 > - Am fost creativ/creativă ...
 > - Am manifestat respect când...
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Cum ai știut că ai ajuns prea aproape de cineva? Cum a fost să spui „Roșu!”?
+- **Înțelegem:** De ce are fiecare alte limite?
+- **Aplicăm:** Ce vei spune când cineva trece peste limita ta?
+
 ## Legături
 
 **Concepte:** [[respect|Respect]] · [[prietenie|Prietenie]] · [[rezolvarea-conflictelor|Rezolvarea conflictelor]]

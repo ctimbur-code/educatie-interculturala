@@ -189,6 +189,14 @@ Pe două rânduri, copiii spun o îndatorire față de cineva și cât timp le c
 >
 > În călătoria sa, mingea va ajunge la fiecare. Când mingea e la tine, trebuie să spui ce ai făcut astăzi, de când te-ai trezit și până acum. Spune-i mingii și ce ți-a plăcut astăzi și ce nu ti-a plăcut, ce ai făcut bine, ce crezi că nu ți-a mers bine. Un minut și jumătate pentru răspunsul fiecărui copil. Cine reușeste să se încadreze primeste ecusonul „Timpul e de partea ta".
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce a simțit Tim când prietenii nu au avut timp? Ce pasiune a unui coleg te-a surprins?
+- **Înțelegem:** De ce este timpul un dar?
+- **Aplicăm:** Cui îi vei dărui zece minute săptămâna aceasta și ce veți face?
+
 ## Legături
 
 **Concepte:** [[prietenie|Prietenie]] · [[exprimare-artistica|Exprimare artistică]] · [[valori|Valori]]

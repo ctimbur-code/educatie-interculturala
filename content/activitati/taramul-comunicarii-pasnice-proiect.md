@@ -83,6 +83,14 @@ Fiecare desenează emoțiile trăite și le pune în borcan.
 >
 > Reprezentați printr-un desen emoțiile pe care le-ați trăit în cadrul desfășurării proiectului și puneți-l în borcanul emoțiilor.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce regulă au ales mai multe grupuri? Cum ați ajuns la un acord?
+- **Înțelegem:** De ce respectăm mai ușor regulile pe care le facem împreună?
+- **Aplicăm:** Ce regulă începem să folosim de azi și cum ne-o amintim?
+
 ## Legături
 
 **Concepte:** [[ascultare-activa|Ascultare activă]] · [[comunicare|Comunicare]] · [[convietuire-pasnica|Conviețuire pașnică]]

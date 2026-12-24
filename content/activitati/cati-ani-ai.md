@@ -209,6 +209,14 @@ Copiii își descriu starea pe baza unei imagini.
 >
 > Instrucțiuni Participanții vor descrie starea emoțională, din cadrul activității, în baza figurii de mai jos.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce preocupări au în comun vârstele diferite? Ce te-a surprins?
+- **Înțelegem:** De ce nu ne spune vârsta tot ce poate un om?
+- **Aplicăm:** Ce vei face împreună cu cineva mult mai mic sau mai mare decât tine?
+
 ## Legături
 
 **Concepte:** [[diversitate|Diversitate]] · [[familie-si-generatii|Familie și generații]] · [[respect|Respect]]

@@ -122,6 +122,14 @@ Fiecare colorează o caracatiță după starea sa și explică alegerea culorilo
 >
 > Participanții vor colora caracatița corespunzător stării emoționale din cadrul activității (figura alăturată). Vor descrie desenul (vor argumenta culorile selectate).
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce a făcut-o pe caracatiță să dea drumul ancorei? Cum a ajutat-o peștele?
+- **Înțelegem:** De ce este bine ca ajutorul să fie răbdător, nu grăbit?
+- **Aplicăm:** La ce ai nevoie de ajutor și cui i-l poți cere?
+
 ## Legături
 
 **Concepte:** [[curaj|Curaj]] · [[emotii|Emoții]] · [[exprimare-artistica|Exprimare artistică]]

@@ -181,6 +181,14 @@ Zâna atinge cu bagheta fiecare copil, care continuă un enunț; poate cere ajut
 > - Mi-a plăcut …
 > - Mi s-a părut greu ...
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce s-a schimbat pentru Pinocchio când a mințit? Ce proverb ți-a plăcut?
+- **Înțelegem:** Cum putem spune adevărul fără să rănim?
+- **Aplicăm:** Ce poți face când ai greșit și ți-e teamă să recunoști?
+
 ## Legături
 
 **Concepte:** [[valori|Valori]] · [[prietenie|Prietenie]]

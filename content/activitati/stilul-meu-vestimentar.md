@@ -192,6 +192,14 @@ Copiii își descriu starea pe baza unei imagini.
 >
 > Participanții vor descrie starea emoțională, din cadrul activității, în baza figurii de mai jos.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce ați aflat despre colegi în afară de haine? Cum a fost prezentarea de modă?
+- **Înțelegem:** De ce nu putem judeca un om după haine?
+- **Aplicăm:** Ce spui când auzi că cineva este luat în râs pentru cum se îmbracă?
+
 ## Legături
 
 **Concepte:** [[diversitate|Diversitate]] · [[respect|Respect]] · [[bullying|Bullying (hărțuire între copii)]] · [[identitate|Identitate]]

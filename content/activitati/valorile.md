@@ -303,6 +303,14 @@ Perechi sau grupuri mici vorbesc pe teme anunțate la fiecare 2–3 minute: lucr
 > - ce valorezi cel mai mult în viață;
 > - ce ți-a plăcut/nu ți-a plăcut la activitatea de astăzi.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce valori au apărut la mai mulți dintre noi? A fost greu să alegi?
+- **Înțelegem:** Cum se vede o valoare în ceea ce facem, nu doar în ce spunem?
+- **Aplicăm:** Ce valoare vrei să arăți săptămâna aceasta și prin ce faptă?
+
 ## Legături
 
 **Concepte:** [[valori|Valori]] · [[simbolistica-curcubeului|Simbolistica curcubeului]] · [[identitate|Identitate]]

@@ -128,6 +128,14 @@ Copiii extrag fișe și completează enunțuri despre prietenie, respect, colabo
 > - În prietenie, respectul ... .
 > - Colaborarea dintre prieteni înseamnă ... .
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce calitate ați pus cel mai des pe flori? Cum a fost să auzi ce apreciază un coleg la tine?
+- **Înțelegem:** Ce ajută doi prieteni să se împace?
+- **Aplicăm:** Ce vei face diferit la următoarea ceartă?
+
 ## Legături
 
 **Concepte:** [[prietenie|Prietenie]] · [[rezolvarea-conflictelor|Rezolvarea conflictelor]] · [[respect|Respect]]

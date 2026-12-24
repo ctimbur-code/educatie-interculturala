@@ -242,6 +242,14 @@ Fiecare scrie sau desenează cinci lucruri din țara, regiunea ori localitatea s
 > - Un mesaj pentru colegii mei..
 > - Un mesaj pentru cetățenii din localitatea ta...
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce loc descris de un coleg ai vrea să vezi? Ce au în comun locurile noastre?
+- **Înțelegem:** Ce face ca un loc să devină „acasă”?
+- **Aplicăm:** Ce putem face ca un copil nou să se simtă bine în localitatea noastră?
+
 ## Legături
 
 **Concepte:** [[apartenenta-si-comunitate|Apartenență și comunitate]] · [[identitate|Identitate]]

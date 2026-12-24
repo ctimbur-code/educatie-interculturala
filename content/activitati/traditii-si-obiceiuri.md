@@ -141,6 +141,14 @@ Un ghem de ață trece prin cerc, iar copiii continuă enunțuri despre starea l
 >
 > Mesajul pentru pedagogul meu este...
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Ce asemănări ai găsit între tradiții? Ce te-a surprins?
+- **Înțelegem:** De ce se schimbă tradițiile în timp?
+- **Aplicăm:** Ce obicei vrei să afli de la cineva din familie sau de la un vecin?
+
 ## Legături
 
 **Concepte:** [[traditii-si-etnii|Tradiții și etnii]] · [[apartenenta-si-comunitate|Apartenență și comunitate]] · [[diversitate|Diversitate]]

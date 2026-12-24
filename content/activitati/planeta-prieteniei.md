@@ -264,6 +264,14 @@ Pedagogul citește enunțuri despre stări și comportamente, iar copiii sar în
 > - Ai cooperat cu ceilalți în activitățile de grup.
 > - Etc.
 
+## Din joc în învățare
+
+Întrebări pentru discuția de la final, propuse de redacție. Alege două-trei și acceptă și răspunsul „trec peste”. De ce contează: [[educatia-nonformala|Educația nonformală]].
+
+- **Ne gândim:** Cum a fost să fii primit în grup? Dar să primești pe cineva?
+- **Înțelegem:** Ce diferență este între a fi prieteni și a ne purta frumos cu toți?
+- **Aplicăm:** Ce propoziție poți spune unui copil care stă singur?
+
 ## Legături
 
 **Concepte:** [[prietenie|Prietenie]] · [[respect|Respect]] · [[incluziunea-copiilor-refugiati|Incluziunea copiilor refugiați]]
