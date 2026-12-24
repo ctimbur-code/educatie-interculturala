@@ -22,7 +22,7 @@ La „Traista etniilor”, copiii caută proverbe care pot fi, de fapt, mituri �
 
 ## Concepte înrudite
 
-[[diversitate|Diversitate]] · [[identitate|Identitate]] · [[drepturile-copilului|Drepturile copilului]]
+[[stereotip-prejudecata-discriminare|Stereotip, prejudecată, discriminare]] · [[diversitate|Diversitate]] · [[identitate|Identitate]] · [[drepturile-copilului|Drepturile copilului]]
 
 ---
 

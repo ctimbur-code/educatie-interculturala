@@ -81,29 +81,33 @@ Punctul de intrare pentru căutare: fiecare pagină, cu o descriere de un rând.
 - [[bratara-prieteniei|Brățara prieteniei]]: Prietenia prinde formă într-un obiect făcut cu mâna.
 - [[papadia|Păpădia]]: Activitatea de încheiere: numele florilor, uimirea și bucuria de a denumi lumea.
 
-## Concepte (24)
+## Concepte (28)
 
 - [[apartenenta-si-comunitate|Apartenență și comunitate]]: Apartenența locală, națională și europeană
 - [[ascultare-activa|Ascultare activă]]: Comportamentele care arată că asculți cu adevărat
 - [[bullying|Bullying (hărțuire între copii)]]: Cum arată hărțuirea și pașii pe care îi propune ghidul
-- [[comunicare-nonverbala|Comunicare nonverbală]]: Gesturi, mimică, postură și voce, punte între limbi
 - [[comunicare|Comunicare]]: Ce înseamnă să comunici și ce blochează comunicarea
+- [[comunicare-nonverbala|Comunicare nonverbală]]: Gesturi, mimică, postură și voce, punte între limbi
 - [[convietuire-pasnica|Conviețuire pașnică]]: Pacea ca practică de zi cu zi: jocuri, simboluri și reguli comune
 - [[curaj|Curaj]]: Curajul de a vorbi, de a încerca și de a cere ajutor
 - [[diversitate|Diversitate]]: Diferențele dintre oameni și ce au ei în comun
 - [[drepturile-copilului|Drepturile copilului]]: Aceleași drepturi, indiferent de diferențe
 - [[educatie-interculturala|Educație interculturală]]: Definiția, scopul și principiile educației interculturale din ghid
+- [[egalitate-si-nediscriminare|Egalitate și nediscriminare]]: Aceleași drepturi și o șansă reală pentru fiecare copil, în lege și în clasă
 - [[emotii|Emoții]]: Numirea și exprimarea emoțiilor, prezente la finalul fiecărei activități
 - [[empatie|Empatie]]: A te pune în locul celuilalt și a arăta că îți pasă
+- [[etnie|Etnie]]: Ce este etnia, prin ce diferă de cetățenie și cum vorbim despre ea fără etichete
 - [[exprimare-artistica|Exprimare artistică]]: Arta ca limbaj comun
 - [[familie-si-generatii|Familie și generații]]: Istoria familiei, numele, jocurile și sărbătorile
 - [[identitate|Identitate]]: Ce numim identitate și cum o explorează copiii
 - [[incluziunea-copiilor-refugiati|Incluziunea copiilor refugiați]]: Cum sprijină materialele primirea copiilor refugiați din Ucraina în grup
+- [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]]: Pași scurți înainte, în timpul și după activitate
 - [[prietenie|Prietenie]]: Prietenia ca valoare general-umană și punte între culturi
 - [[respect|Respect]]: Respectul explicat copiilor: ascultare, acceptare, spațiu personal
 - [[rezolvarea-conflictelor|Rezolvarea conflictelor]]: Cinci strategii în conflict și dialogul respectuos
 - [[simbolistica-curcubeului|Simbolistica curcubeului]]: Mascota ghidului și culorile modulelor
 - [[solidaritate-si-altruism|Solidaritate și altruism]]: Definițiile solidarității, altruismului și comportamentului prosocial
+- [[stereotip-prejudecata-discriminare|Stereotip, prejudecată, discriminare]]: Cum trecem de la o etichetă la o nedreptate și cum oprim acest drum
 - [[stereotipuri|Stereotipuri și egalitate de gen]]: Idei preconcepute despre gen și etnii, puse la îndoială
 - [[traditii-si-etnii|Tradiții și etnii]]: Etniile din Republica Moldova și tradițiile puse în dialog
 - [[valori|Valori]]: Valori materiale și spirituale, valoare și nonvaloare

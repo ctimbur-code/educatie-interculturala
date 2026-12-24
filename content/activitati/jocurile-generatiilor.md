@@ -35,6 +35,40 @@ Jocul ca limbaj comun între copii, părinți și bunici, și ca exercițiu de r
 - Identificarea caracteristicilor unei societăți interculturale
 - Demonstrarea unor comportamente amicale, de susținere și respect reciproc
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Jocul este un limbaj comun: îl înțeleg copii cu limbi diferite, părinți și bunici.
+
+**Teoria pe scurt.** În joc, copiii exersează reguli, așteptarea rândului, cooperarea și împăcarea. Sunt chiar abilitățile de care are nevoie [[convietuire-pasnica|conviețuirea pașnică]]. O [[familie-si-generatii|generație]] cuprinde oameni născuți cam în aceeași perioadă. Un joc învățat de la bunici este și o tradiție vie. Multe jocuri au variante asemănătoare în țări diferite, iar copiii pot compara regulile.
+
+**Egalitate și nediscriminare**
+
+- Alege jocuri cu reguli care pot fi **arătate**, nu doar explicate. Astfel, copilul care învață limba pornește de la egal.
+- Adaptează mișcarea pentru toți: distanță mai mică, rol de arbitru doar dacă îl dorește copilul, joc pe scaune.
+- Nu toți copiii au bunici aproape. Invită „un adult drag” sau un bunic pentru tot grupul.
+- Rotește echipele și căpitanii. Evită alegerea în care un copil rămâne ultimul.
+
+**La ce să fii atent**
+
+- **Avionul Păcii:** pentru un copil care a trăit bombardamente, avionul poate aminti de pericol. Pregătește alternativa: porumbel, barcă sau zmeu.
+- **Podul de piatră:** prinderea între brațe poate speria. Copilul poate alege să cânte sau să fie „podul”.
+- **Mimează situația:** „un copil nou vrea să intre în joc” este momentul potrivit ca să exersați propoziția „Vino cu noi, îți arăt!”.
+- **Interviul:** discută cu invitații dinainte, ca poveștile să nu ajungă la război.
+
+**O întrebare grea: „De ce să mă joc cu el, dacă nu știe regulile?”** Răspuns posibil: „Și tu ai învățat cândva regulile de la cineva. Arată-i prima rundă fără puncte. Apoi îl rugăm să ne învețe și el un joc.”
+
+*Text al redacției; definițiile și sursele sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Când ne jucăm, ne înțelegem și fără multe cuvinte. Arăt cu mâna: «Tu, apoi eu!» Bunica s-a jucat și ea când era mică. Azi învățăm un joc de la ea.”
+
+**8–11 ani.** „Un joc are nevoie de reguli și de oameni care le respectă. Regulile sunt corecte când sunt la fel de clare pentru toți. Poți juca bine împreună cu cineva care vorbește altă limbă: arăți, privești, încerci. Bunicii și părinții știu jocuri fără telefon și fără baterii. Și tu îi poți învăța ceva.”
+
+**Întrebare de discuție.** Cum îi arăți regulile unui copil care nu îți înțelege limba?
+
+**12 ani și peste.** Ce joc din copilăria părinților ar merita readus și ce regulă i-ai schimba?
+
 ## Desfășurare
 
 ### 1. Avionul Păcii

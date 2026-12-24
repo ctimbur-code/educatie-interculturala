@@ -34,6 +34,39 @@ Prietenia ca valoare general-umană, cu un ritual simbolic de primire în grup.
 - Determinarea caracteristicilor prieteniei ca valoare general-umană
 - Recunoașterea necesității cunoașterii celuilalt pentru asigurarea respectului reciproc
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Prietenia începe cu un gest de primire. Pe planeta noastră, fiecare călător are loc.
+
+**Teoria pe scurt.** [[prietenie|Prietenia]] este o relație aleasă liber, bazată pe încredere și ajutor reciproc. Nu poate fi impusă. **Primirea în grup** este altceva: este un drept al tuturor și nu depinde de simpatie. Activitatea lucrează cu amândouă: grupul îi primește pe toți, iar fiecare își alege prietenii. Un ritual de primire îl ajută pe copilul nou să simtă că locul lui este sigur.
+
+**Egalitate și nediscriminare**
+
+- **Nimeni nu poate fi refuzat pe Planetă.** În joc, grupul judecă cele trei cuvinte. Schimbă regula: grupul poate cere un cuvânt în plus sau poate ajuta, dar primește pe toată lumea.
+- Acceptă cuvintele în orice limbă, un gest sau un desen.
+- Un copil refugiat poate asocia ușa și întrebarea „Cine ești?” cu verificările de la graniță. Pentru el, jocul poate începe direct în cerc, cu rolul de gazdă.
+- La **Vrei să fii prietenul meu?**, unii copii pot să nu fie aleși de nimeni. Trage la sorți un coleg pentru fiecare compliment.
+
+**La ce să fii atent**
+
+- **Contactul fizic** este la alegere: îmbrățișare, bătut palma, plecăciune sau zâmbet.
+- **Stegulețele prieteniei:** folosește simboluri ale prieteniei, nu drapele de țări, dacă tema războiului este apăsătoare.
+- **Testul online:** discută răspunsurile controversate fără să arăți cine le-a dat.
+
+**O întrebare grea: „Eu nu vreau să fiu prieten cu el. Trebuie?”** Răspuns posibil: „Prietenii îi alegi tu. Pe Planeta prieteniei cerem altceva: să ne purtăm frumos cu toți și să nu lăsăm pe nimeni afară.”
+
+*Text al redacției; definițiile și sursele sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Vine un călător pe planeta noastră. Poate vorbește altfel. Poate este puțin speriat. Noi îi zâmbim și îi facem loc. Așa începe o prietenie.”
+
+**8–11 ani.** „Pe Planeta prieteniei nu trebuie să fii la fel ca ceilalți ca să intri. Trebuie doar să ai grijă de ceilalți, iar ei să aibă grijă de tine. Nu putem fi cei mai buni prieteni cu toată lumea, dar putem face loc tuturor. Un prieten nou poate avea altă limbă și același râs.”
+
+**Întrebare de discuție.** Ce ai vrea să îți spună cineva în prima zi într-un loc nou?
+
+**12 ani și peste.** Ce diferență este între a fi acceptat într-un grup și a aparține lui?
+
 ## Desfășurare
 
 ### 1. Planeta prieteniei

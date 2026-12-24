@@ -35,6 +35,39 @@ Sărbătorile familiei sunt punctul de plecare pentru a descoperi ce au în comu
 - Cooperarea cu ceilalți pentru exemplificarea unor sărbători de familie
 - Dezvoltarea sentimentului propriei identități în raport cu cea a familiei proprii și a etniilor conlocuitoare
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Familiile sărbătoresc diferit, dar multe sărbători au în comun oameni dragi, mâncare, muzică și daruri.
+
+**Teoria pe scurt.** [[traditii-si-etnii|Tradiția]] este un obicei transmis între generații. O sărbătoare poate fi religioasă, națională, locală sau doar a familiei. Aceeași sărbătoare poate avea date și obiceiuri diferite. [[etnie|Etnia]] poate influența sărbătorile, dar nu le hotărăște: două familii din aceeași etnie pot sărbători complet diferit, iar unele nu sărbătoresc deloc.
+
+**Egalitate și nediscriminare**
+
+- Nu numi o sărbătoare „normală” și alta „ciudată”. Spune „cunoscută mie” și „nouă pentru mine”.
+- Nu lega un copil de o sărbătoare după etnie sau religie. Întreabă: „Cine vrea să povestească?”
+- Unii copii nu țin zile de naștere sau sărbători religioase. Oferă un rol neutru: fotograf, muzician, designer.
+- Nu cere copiilor să compare daruri sau mese festive. Situația materială diferă.
+
+**La ce să fii atent**
+
+- **Soarele răsare peste…:** ghidul are un enunț despre copiii veniți cu mama sau tata. Înlocuiește-l cu „cei care au venit cu cineva drag sau cu un prieten”.
+- **Pictură murală:** o sărbătoare poate aminti de cineva absent. Permite și desenul unei zile inventate.
+- **„La mulți ani”:** cântați în toate limbile din grup și învățați o strofă scurtă din fiecare. Nimeni nu cântă singur dacă nu dorește.
+
+**O întrebare grea: „De ce ei nu au Crăciunul în aceeași zi cu noi?”** Răspuns posibil: „Oamenii folosesc uneori calendare diferite, iar unii nu sărbătoresc Crăciunul. Nicio zi nu este greșită. Vrei să aflăm ce este important pentru fiecare?”
+
+*Text al redacției; definițiile și sursele sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „La sărbători stăm cu oameni dragi. Unii aprind lumânări. Alții cântă sau dansează. Fiecare familie are felul ei. Al tău cum este?”
+
+**8–11 ani.** „O sărbătoare este o zi în care ne oprim din treabă și ne bucurăm de ceva important. Unele sărbători țin de religie, altele de țară, altele doar de familia ta. Oamenii pot sărbători în zile diferite sau deloc, și este în regulă. Când afli despre sărbătoarea cuiva, întreabă ce înseamnă pentru el.”
+
+**Întrebare de discuție.** Ce sărbătoare ați inventa pentru tot grupul și ce ați face în acea zi?
+
+**12 ani și peste.** Cum ar trebui să arate calendarul unei școli în care copiii au sărbători diferite?
+
 ## Desfășurare
 
 ### 1. Soarele răsare peste…

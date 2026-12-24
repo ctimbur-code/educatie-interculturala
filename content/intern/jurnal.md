@@ -28,3 +28,11 @@ Se adaugă doar la final. Format: `## [AAAA-LL-ZZ] operație | titlu`.
 - Fiecare activitate are un buton care descarcă un ZIP: ghidul profesorului, fișele de tipărit, ilustrațiile de proiectat, paginile din ghidul original (cerut de Tudor).
 - Câmp nou în frontmatter: `fise`. Pachetele se generează la publicare, din paginile vaultului.
 - Fotografiile cu copii și imaginile altor titulari sunt înlocuite în paginile originale cu o trimitere la ghidul complet.
+
+## [2026-12-24] teorie | Noțiuni de bază și Modulul 1
+
+- Cerut de Cristina: teorie pentru profesori și pe înțelesul copiilor, cu atenție la egalitate și nediscriminare.
+- Patru pagini noi în `concepte/` (etnie; stereotip, prejudecată, discriminare; egalitate și nediscriminare; pregătirea unei activități) și zece completate.
+- Cele șapte activități din modulul 1 au secțiunile „Pentru profesor” și „Pe înțelesul copiilor”, incluse și în pachete.
+- De urmărit: Legea nr. 121/2012 are în 2026 un proiect de modificare; definiția bullyingului este citată din versiunea Codului educației din septembrie 2023.
+- Rămas de făcut: modulele 2–7, scenariile, celelalte 14 concepte, dicționarul pentru copii.

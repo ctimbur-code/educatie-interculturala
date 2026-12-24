@@ -40,6 +40,8 @@ IMAGINI_OMISE = {
     65: {"Image335.jpg"},
 }
 
+SECTIUNI_TEORIE = ("Pentru profesor: înainte de activitate", "Pe înțelesul copiilor")
+
 IMAGINE = re.compile(r"!\[([^\]]*)\]\(\.\./imagini/([^)\s]+)\)")
 WIKILINK = re.compile(r"\[\[([^\]|#\\]+)(?:#[^\]|\\]*)?(?:\\?\|([^\]]*))?\]\]")
 
@@ -143,6 +145,13 @@ def tabel_materiale(desfasurare: str, linkuri: dict[str, str]) -> str:
     return (
         "<h2>De pregătit</h2><table><thead><tr><th>Secvența</th><th>Materiale</th></tr></thead>"
         f"<tbody>{''.join(randuri)}</tbody></table>"
+    )
+
+
+def teorie(sectiuni: dict[str, str], linkuri: dict[str, str]) -> str:
+    """Secțiunile de pregătire; activitățile care nu le au încă rămân fără ele."""
+    return "".join(
+        f"<h2>{html.escape(titlu)}</h2>{corp_html(sectiuni[titlu], linkuri)}" for titlu in SECTIUNI_TEORIE if titlu in sectiuni
     )
 
 
@@ -250,6 +259,7 @@ def pachet(cale: Path) -> str:
 <p><strong>Pagina activității:</strong> <a href="{linkuri[nume]}">{linkuri[nume]}</a></p></div>
 <h2>Ce conține pachetul</h2><ul>{lista}</ul>
 <h2>Competențe vizate</h2>{corp_html(sectiuni['Competențe vizate'], linkuri)}
+{teorie(sectiuni, linkuri)}
 {tabel_materiale(sectiuni['Desfășurare'], linkuri)}
 <h2>Desfășurare</h2>{corp_html(sectiuni['Desfășurare'], linkuri)}
 {tehnici(sectiuni['Legături'], linkuri)}

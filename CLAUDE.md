@@ -39,6 +39,7 @@ Limba de lucru: română, cu diacritice corecte (ș, ț cu virgulă).
 - Activitățile au în plus `modul`, `ore`, `varsta_minima`, `pagini`, `surse`.
 - Opțional, `fise`: imaginile din pagină care se tipăresc sau se decupează. Intră în pachet la „fișe de tipărit”; celelalte intră la „ilustrații de proiectat”.
 - Sub caseta „Pe scurt”, fiecare activitate are butonul `[Descarcă pachetul activității (ZIP)](https://ctimbur-code.github.io/educatie-interculturala/static/pachete/<nume-fisier>.zip)` și un rând cu ce conține. Pachetul se generează din pagină la publicare (`scripts/pachete.py`); nu se încarcă manual. Imaginile din ghid care nu se redistribuie sunt în `IMAGINI_OMISE`, în același script.
+- Teoria: activitatea are, înainte de „Desfășurare”, secțiunile `## Pentru profesor: înainte de activitate` și `## Pe înțelesul copiilor` (5–7 ani, 8–11 ani, întrebare de discuție). Intră și în pachet, cu aceste titluri exacte. Teoria completă stă în `concepte/`: definiție, ce înseamnă, ce nu este, egalitate și nediscriminare, ce face profesorul, pe înțelesul copiilor, o întrebare grea, surse deschise și citate cu link.
 - Paginile publice nu trimit către `intern/`.
 
 ## Operații

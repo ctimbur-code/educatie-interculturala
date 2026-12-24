@@ -34,6 +34,39 @@ Activitatea de deschidere: copiii se prezintă, descoperă prin ce sunt unici ș
 - Manifestarea unor atitudini pozitive față de sine și față de celălalt
 - Recunoașterea importanței unei coexistențe amiabile, armonioase în grupuri interculturale
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Fiecare copil este unic și are loc în grup. Diferențele nu ne despart, ci ne completează, ca niște culori.
+
+**Teoria pe scurt.** [[identitate|Identitatea]] este înțelesul pe care îl are o persoană despre cine este ea. Are mai multe părți: nume, familie, limbă, gusturi, talente. [[diversitate|Diversitatea]] înseamnă că oamenii dintr-un grup sunt diferiți, inclusiv în lucruri care nu se văd. La prima întâlnire, copiii caută răspuns la două întrebări: „Sunt în siguranță aici?” și „Mă place cineva?”. De aceea, primul câștig este siguranța, nu cantitatea de informații aflate.
+
+**Egalitate și nediscriminare**
+
+- Învață dinainte numele copiilor și pronunția lor. Nu le traduce și nu le scurta fără acord.
+- La culorile în limba maternă, scrie toate limbile pe aceeași tablă, cu litere la fel de mari. Nicio limbă nu este „principală”.
+- Trei minute pe „Covorul roșu” pot fi prea mult. Permite un desen, o singură propoziție sau un coleg care traduce.
+- Laudă însușiri diferite, nu doar talentele care se văd pe scenă.
+
+**La ce să fii atent**
+
+- **Dicționarul nostru:** întrebările despre frați și locul nașterii pot fi dureroase. Copilul alege la ce răspunde.
+- **Planeta mea:** un copil poate desena casa pierdută sau pacea. Primește desenul fără să ceri detalii.
+- **Povestea curcubeului:** discuția pornește de la ceartă. Subliniază că nicio culoare nu câștigă.
+
+**O întrebare grea: „Eu nu sunt bun la nimic. Ce să spun?”** Răspuns posibil: „Unic nu înseamnă cel mai bun. Poate fi ceva ce îți place, ceva ce te face să râzi sau felul în care ai grijă de cineva. Vrei să te gândești și revenim la tine?”
+
+*Text al redacției; definițiile și sursele sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Uite curcubeul! Are multe culori. Nicio culoare nu este mai importantă. Și noi suntem diferiți. Împreună suntem frumoși ca un curcubeu.”
+
+**8–11 ani.** „Fiecare dintre noi este unic: nu există altcineva cu exact același nume, aceleași gânduri, aceeași poveste și aceleași visuri. Unele lucruri se văd, altele le aflăm doar dacă întrebăm și ascultăm. Într-un grup bun nu trebuie să fim la fel. Trebuie să aibă fiecare loc.”
+
+**Întrebare de discuție.** Ce culoare ai fi azi și de ce?
+
+**12 ani și peste.** Ce ai vrea să știe oamenii despre tine înainte să te judece?
+
 ## Desfășurare
 
 ### 1. Povestea curcubeului

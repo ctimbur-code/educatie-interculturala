@@ -34,6 +34,40 @@ Activități de cunoaștere reciprocă și de coeziune, cu accent pe locul fiec�
 - Manifestarea unor atitudini și comportamente de deschidere, respect și toleranță în activități, în cotidian
 - Identificarea diferențelor în baza unor exemple concrete
 
+## Pentru profesor: înainte de activitate
+
+**Ideea de bază.** Grupul este puternic când niciun copil nu rămâne pe dinafară. Fiecare poate face ceva pentru asta.
+
+**Teoria pe scurt.** [[respect|Respectul]] recunoaște demnitatea fiecăruia. **Excluderea** înseamnă să lași pe cineva constant în afara jocului sau a discuției. Când se repetă, cu intenție și cu un dezechilibru de putere, este [[bullying|bullying]]. **Incluziunea** cere mai mult decât prezența: copilul participă și este ascultat. La dizabilitate, multe piedici nu vin de la corp, ci din jur: o treaptă, un joc fără adaptare, o poreclă. Pe acestea le putem schimba.
+
+**Egalitate și nediscriminare**
+
+- La **Problematizare**, prezintă colegul din poveste ca pe un copil cu nume, gusturi și talente, nu ca pe „cel fără mâini”.
+- Întrebarea bună este „Ce schimbăm în joc ca să poată participa?”, nu „Cum îl ajutăm pe bietul coleg?”.
+- Dacă în grup este un copil cu dizabilitate, vorbește dinainte cu el și cu familia. Folosește altă situație dacă nu se simte bine.
+- La **Tricoul favorit**, permite și un desen. Hainele arată diferențe de bani.
+
+**La ce să fii atent**
+
+- **Legături:** verifică să primească fiecare o calitate adevărată. Ai pregătite câteva pentru copiii despre care ceilalți tac.
+- **Tăierea pânzei** poate aminti de despărțiri. Poți doar să lași sfoara mai moale și apoi să o întindeți din nou.
+- **Îmbrățișări muzicale:** oferă alegerea: îmbrățișare, bătut palma sau semn cu mâna.
+- Porecla „Ciudatul” apare în textul din ghid. Spune clar că este jignitoare și nu o transforma în glumă.
+
+**O întrebare grea: „Dar dacă ne încurcă la joc?”** Răspuns posibil: „Jocul e făcut de noi, deci îl putem schimba. Căutați o regulă nouă cu care jocul rămâne distractiv pentru toți. Întrebați-l și pe el, poate are cea mai bună idee.”
+
+*Text al redacției; definițiile și sursele sunt în paginile noțiunilor. Vezi și [[pregatirea-unei-activitati-interculturale|Cum mă pregătesc de o activitate interculturală]].*
+
+## Pe înțelesul copiilor
+
+**5–7 ani.** „Într-un cerc este loc pentru toți. Dacă cineva stă singur, îl chemăm. Poți spune: «Vino cu noi!» Un joc bun are loc pentru fiecare.”
+
+**8–11 ani.** „Un grup este ca o plasă din sfoară: dacă un fir lipsește, plasa are o gaură. Uneori un copil este ocolit pentru că arată, vorbește sau se mișcă altfel. Nu este vina lui. Putem schimba regulile jocului, putem opri porecla și îl putem întreba ce i-ar plăcea. Un singur coleg care spune «vino cu noi» poate schimba ziua cuiva.”
+
+**Întrebare de discuție.** Ce joc al nostru putem schimba ca să participe toți?
+
+**12 ani și peste.** De ce tac uneori colegii când văd că cineva este ocolit?
+
 ## Desfășurare
 
 ### 1. Tricoul favorit
